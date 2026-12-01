@@ -19,46 +19,6 @@ DTSTART:20250101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261201
-DTSTAMP:20260910T214501Z
-CREATED:20260910T214501Z
-LAST-MODIFIED:20260910T214501Z
-UID:10000732-1793491200-1796083199@hatefreetogether.org
-SUMMARY:UC Davis Multicultural Calendar - November 2026
-DESCRIPTION:The Multicultural Calendar is a valuable tool for enhancing understanding\, and respect for religious and cultural observances.  It serves as a resource for students\, staff\, and faculty to plan events\, activities\, meetings\, retreats\, and courses throughout the year. Developed by the Office of Campus and Community Relations through research and community input\, we welcome contributions from community members to ensure its accuracy and comprehensiveness.  \nFor the list\, visit: https://excellence.ucdavis.edu/events/multicultural-calendar-november-2026.
-URL:https://hatefreetogether.org/event/uc-davis-multicultural-calendar-november-2026/
-LOCATION:CA
-ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Candle.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261201
-DTSTAMP:20261028T183709Z
-CREATED:20261028T181142Z
-LAST-MODIFIED:20261028T183709Z
-UID:10000896-1793491200-1796083199@hatefreetogether.org
-SUMMARY:Native American Heritage Month
-DESCRIPTION:Native American Heritage Month recognizes the histories\, cultures\, contributions\, and continuing presence of Native American\, Alaska Native\, and Indigenous peoples. It is an opportunity to learn from Indigenous communities\, celebrate their diverse traditions\, and recognize their enduring connections to their lands and cultures. \nLearn more at the Smithsonian Institution.
-URL:https://hatefreetogether.org/event/native-american-heritage-month/
-LOCATION:CA
-CATEGORIES:Season of Connection
-ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Native-American-Heritage-Month.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=UTC:20261130T150000
-DTEND;TZID=UTC:20261130T160000
-DTSTAMP:20261022T223936Z
-CREATED:20261022T200822Z
-LAST-MODIFIED:20261022T223936Z
-UID:10000825-1796050800-1796054400@hatefreetogether.org
-SUMMARY:Yolo County Library: English Conversation Group
-DESCRIPTION:Join the Yolo County Davis Branch Library’s adult Conversation Group to practice your English in a fun and relaxed way with help from a group facilitator. Drop in visitors are welcome! For adults 18+. Location is the Mary L. Stephens Library’ Blanchard Room on Monday’s at 3:00 p.m. until the end of 2026.
-URL:https://hatefreetogether.org/event/mary-l-stephens-davis-library-english-conversation-group/2026-11-30/
-LOCATION:Mary L Stephens Davis Branch Library\, 315 E 14th Street\, Davis\, CA\, 95616\, United States
-ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Mary-L.-Stephens-Davis-Library-scaled.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 DTSTAMP:20261028T184808Z
@@ -68,7 +28,6 @@ UID:10000903-1796083200-1796169599@hatefreetogether.org
 SUMMARY:World AIDS Day
 DESCRIPTION:World AIDS Day honors the lives lost to AIDS-related illnesses\, supports people living with HIV\, and raises awareness about prevention\, treatment\, and access to care. It is an opportunity to challenge stigma\, share accurate information\, and promote compassion and dignity for everyone affected by HIV. \nLearn more at the World Health Organization.
 URL:https://hatefreetogether.org/event/world-aids-day/
-LOCATION:CA
 CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/world-aids-day.png
 END:VEVENT
@@ -109,7 +68,6 @@ UID:10000904-1796256000-1796342399@hatefreetogether.org
 SUMMARY:International Day of Persons with Disabilities
 DESCRIPTION:This international observance promotes the rights\, inclusion\, and well-being of people with disabilities. It reminds us to identify and remove barriers\, improve accessibility\, and recognize the leadership\, experiences\, and contributions of disabled people in building more equitable communities. \nLearn more at the United Nations.
 URL:https://hatefreetogether.org/event/international-day-of-persons-with-disabilities/
-LOCATION:CA
 CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/en-logo2019-day-of-persons-with-disabilities.jpg
 END:VEVENT
@@ -163,7 +121,6 @@ UID:10000905-1796342400-1797119999@hatefreetogether.org
 SUMMARY:Hanukkah
 DESCRIPTION:Hanukkah is an eight-day Jewish holiday commemorating the rededication of the Second Temple in Jerusalem. Families and communities mark the celebration by lighting the menorah\, sharing traditional foods\, and gathering together. Learning about Hanukkah is an opportunity to celebrate Jewish culture and promote understanding and respect for Jewish communities. \nLearn more at My Jewish Learning.
 URL:https://hatefreetogether.org/event/hanukkah-2/
-LOCATION:CA
 CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Hanukkah.png
 END:VEVENT
@@ -245,7 +202,6 @@ UID:10000906-1796688000-1796774399@hatefreetogether.org
 SUMMARY:Bodhi Day
 DESCRIPTION:Bodhi Day is observed by many Buddhists in remembrance of Siddhartha Gautama’s enlightenment\, which\, according to Buddhist tradition\, he attained while meditating under the Bodhi tree. Through meditation\, reflection\, and acts of kindness\, practitioners honor the Buddhist path toward wisdom and compassion. This observance invites us to learn about Buddhist traditions and reflect on how mindfulness and compassion can strengthen our communities. \n  \nLearn more at Tricycle: The Buddhist Review.
 URL:https://hatefreetogether.org/event/bodhi-day/
-LOCATION:CA
 CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Buddha.png
 END:VEVENT
@@ -312,7 +268,6 @@ UID:10000907-1796860800-1796947199@hatefreetogether.org
 SUMMARY:Human Rights Day
 DESCRIPTION:Human Rights Day commemorates the adoption of the Universal Declaration of Human Rights and affirms that everyone deserves dignity\, freedom\, equality\, and protection from discrimination. It is an opportunity to reflect on our shared responsibility to challenge injustice\, stand against hate\, and help create communities where every person can belong. \nLearn more at the United Nations.
 URL:https://hatefreetogether.org/event/human-rights-day/
-LOCATION:CA
 CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/peace-education-c-rawpixel.com-Shuttersock.jpg.webp
 END:VEVENT
@@ -424,5 +379,45 @@ URL:https://hatefreetogether.org/event/together-again-1960-2026-perspectives-fro
 LOCATION:Jan Shrem and Maria Manetti Shrem Museum of Art at UC Davis\, 254 Old Davis Road\, Davis\, CA\, 95616\, United States
 CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=UTC:20261216T160000
+DTEND;TZID=UTC:20261216T170000
+DTSTAMP:20261022T211320Z
+CREATED:20261022T211320Z
+LAST-MODIFIED:20261022T211320Z
+UID:10000839-1797436800-1797440400@hatefreetogether.org
+SUMMARY:Yolo County Library: Craft Wednesdays
+DESCRIPTION:Join the Knights Landing Branch Library for different crafts every Wednesday at 4:00p.m.! All supplies will be provided.
+URL:https://hatefreetogether.org/event/yolo-county-library-craft-wednesdays/2026-12-16/
+LOCATION:Knights Landing Branch Library\, 42351 3rd St\, Knights Landing\, CA\, 95645\, United States
+ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Knights-Landing-Branch-Library-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=UTC:20261217T100000
+DTEND;TZID=UTC:20261217T170000
+DTSTAMP:20261028T183745Z
+CREATED:20261028T180021Z
+LAST-MODIFIED:20261028T183745Z
+UID:10000887-1797501600-1797526800@hatefreetogether.org
+SUMMARY:Manetti Shrem Museum: Together Again\, 1960–2026\, Perspectives from UC Davis’ Fine Arts Collection
+DESCRIPTION:Together Again inaugurates the Manetti Shrem Museum’s ongoing collection galleries. This exhibition highlighting the collection will be on long-term view\, accompanied by temporary exhibitions each fall and winter. \nThe ongoing collection galleries trace a history of art forged from UC Davis and throughout Northern California. By focusing on relationships of many kinds\, this presentation proposes that in order to understand an artwork in all its fullness\, chance encounters and long-standing friendships often matter as much as formal affiliations. UC Davis legends such as Wayne Thiebaud\, Deborah Butterfield and Bruce Nauman are exhibited alongside important regional voices that were once overlooked\, and the exhibition extends to the artists shaping Northern California today\, including Sadie Barnette\, Woody De Othello and Ruby Neri. Together Again builds bridges between who we were and who we are becoming at UC Davis\, and affirms the Manetti Shrem Museum as home to the complex story of Northern California art — rich in legacy and always in the process of becoming. \nThe collection will be open Wednesdays to Sundays\, 10 a.m. to 5 p.m. The location is the Jan Shrem and Maria Manetti Shrem Museum of Art at UC Davis. Admission is free.
+URL:https://hatefreetogether.org/event/together-again-1960-2026-perspectives-from-uc-davis-fine-arts-collection/2026-12-17/
+LOCATION:Jan Shrem and Maria Manetti Shrem Museum of Art at UC Davis\, 254 Old Davis Road\, Davis\, CA\, 95616\, United States
+CATEGORIES:Season of Connection
+ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=UTC:20261217T183000
+DTEND;TZID=UTC:20261217T200000
+DTSTAMP:20260424T163204Z
+CREATED:20260424T163204Z
+LAST-MODIFIED:20260424T163204Z
+UID:10000373-1797532200-1797537600@hatefreetogether.org
+SUMMARY:Davis City Council Meetings
+DESCRIPTION:The Davis City Council provides policy direction\, establishes goals\, and sets priorities for City government. City Council holds regular meetings beginning at 6:30 p.m. on Tuesdays. Most commonly\, meetings are held on the first and third Tuesdays of the month\, with additional meetings scheduled as needed. The City Council meeting schedule is subject to change. \n  \nThe Davis City Council meets in the Community Chambers at City Hall\, 23 Russell Boulevard. All regular meeting materials are posted at least 72 hours in advance and special meeting materials at least 24 hours in advance. \n  \nVisit the City Council site for information on agenda\, special meetings\, and more.
+URL:https://hatefreetogether.org/event/davis-city-council-meetings/2026-12-17/
+LOCATION:City Hall Community Chambers\, 23 Russell Blvd\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/newmayor_ci_EVERETT_SMITH-scaled-e1777048191300.webp
 END:VEVENT
 END:VCALENDAR

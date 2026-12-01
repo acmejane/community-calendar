@@ -49,34 +49,6 @@ DTSTART:20271107T090000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261106T193000
-DTEND;TZID=America/Los_Angeles:20261129T220000
-DTSTAMP:20260811T230832Z
-CREATED:20260810T225751Z
-LAST-MODIFIED:20260811T230832Z
-UID:10014640-1793993400-1795989600@visityolo.com
-SUMMARY:Davis Musical Theatre Presents Mean Girls
-DESCRIPTION:Davis Musical Theatre Presents Mean Girls \nCady Heron may have grown up on an African savanna\, but nothing prepared her for the wild and vicious ways of her strange new home: suburban Illinois. When Cady encounters The Plastics—a trio of powerful frenemies led by the charming but ruthless Regina George—she becomes caught in the school’s popularity hierarchy. Cady and her new friends devise a “Revenge Party” to end Regina’s reign\, but Cady soon learns that taking down a queen bee can come at a cost—and that losing yourself is far more dangerous than losing a popularity contest. \n*Mean Girls contains mature themes and language*
-URL:https://visityolo.com/event/davis-musical-theatre-presents-mean-girls/2026-11-06/
-LOCATION:Davis Musical Theatre Company (DMTC)\, The Jean Henderson Performing Arts Center\, 607 Pena Drive\, Davis
-ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/mean-girls.jpg
-ORGANIZER;CN="Davis Musical Theatre Company (DMTC)":MAILTO:info@dmtc.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261130T113000
-DTEND;TZID=America/Los_Angeles:20261130T170000
-DTSTAMP:20261023T162643Z
-CREATED:20261023T162643Z
-LAST-MODIFIED:20261023T162643Z
-UID:10015344-1796038200-1796058000@visityolo.com
-SUMMARY:Pence Gallery Holiday Market
-DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
-URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-11-30/
-LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
-ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
-ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261201T113000
 DTEND;TZID=America/Los_Angeles:20261201T170000
 DTSTAMP:20260928T180906Z
@@ -131,6 +103,20 @@ URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-02/
 LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
 ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
 ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261202T120000
+DTEND;TZID=America/Los_Angeles:20261202T140000
+DTSTAMP:20261130T214759Z
+CREATED:20261130T214759Z
+LAST-MODIFIED:20261130T214759Z
+UID:10016117-1796212800-1796220000@visityolo.com
+SUMMARY:Beginner Yoga at the Vineyard
+DESCRIPTION:Beginner Yoga at the Vineyard in Davis Wednesday\, December 2 | 12-1 PMTicket Includes: Yoga ClassEnjoy fresh air\, gentle movement\, and beautiful vineyard views!Join us for a relaxing outdoor yoga class designed for all experience levels\, especially those new to yoga. Our professional instructors will guide you through the fundamentals with gentle stretches\, basic poses\, and mindful movement in a welcoming\, supportive setting.Surrounded by our organic vineyard\, wildflowers\, and peaceful morning scenery\, it’s the perfect way to stretch\, breathe\, and relax.What to Bring:• Yoga mat• Towel• WaterCome stretch\, breathe\, and relax the Great Bear way!
+URL:https://visityolo.com/event/beginner-yoga-at-the-vineyard-13/
+LOCATION:Great Bear Vineyards\, Great Bear Vineyards  24800 Co Rd 101A\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled.jpg
+ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261202T173000
@@ -188,6 +174,20 @@ ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postc
 ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261203T170000
+DTEND;TZID=America/Los_Angeles:20261203T200000
+DTSTAMP:20261130T215257Z
+CREATED:20261130T215257Z
+LAST-MODIFIED:20261130T215257Z
+UID:10016111-1796317200-1796328000@visityolo.com
+SUMMARY:Wine & Chocolate Paired Tasting
+DESCRIPTION:Wine & Chocolate Pairing Experience at Great Bear Vineyards in Davis \n\nThursday\, December 3 | 5–8pmFriday\, December 4 | 12–5pmSaturday\, December 5 | 11:30am–5pm\n\n‘Tis the season for a little indulgence! Join us at Great Bear Vineyards for a decadent Wine & Chocolate Pairing Experience\, featuring our handcrafted wines paired with silky\, delicious Lindt chocolates.\nWe’ve put together four irresistible pairings designed to bring out the best in both wine and chocolate. From creamy white chocolate and sparkling wine to rich dark chocolate and luscious dessert wines\, each combination is a little taste of holiday magic!\n\n LET THE PAIRINGS BEGIN!\n White Chocolate + Sparkling BrutCreamy white chocolate meets the crisp\, refreshing bubbles of our Méthode Champenoise Sparkling Brut. Smooth\, elegant\, and oh-so-delicious!\n Caramel Chocolate + MalbecRich caramel chocolate paired with ripe cherry\, blackberry\, plum\, and baking spice. A match made for chocolate lovers!\n Pistachio Chocolate + White Port-Style Dessert WineNutty\, aromatic pistachio meets a silky\, honeyed dessert wine. A wonderfully smooth and indulgent combination.\n 70% Dark Chocolate + Ruby Port-Style Dessert WineDeep\, intense dark chocolate paired with our rich Ruby Port-Style Dessert Wine. The perfect decadent finish!\n MORE OF A BUBBLY FAN?No problem! You can opt for two flutes of our Sparkling Brut (Méthode Champenoise) instead of the chocolate pairings.\n\nA FEW THINGS TO KNOW:\nThe tasting experience takes approximately 45 minutes.\nThursday guests should arrive by 7:15pm at the latest.\nFriday & Saturday guests should arrive by 4:15pm at the latest.\nWhether you’re planning a fun outing with friends\, a festive date\, or simply looking for an excuse to enjoy wine and chocolate (as if you needed one!)\, we’d love to have you join us!\nGather your favorite people\, raise a glass\, unwrap a little chocolate\, and indulge in a deliciously festive experience at Great Bear Vineyards.\nBecause wine and chocolate make everything a little sweeter!
+URL:https://visityolo.com/event/wine-chocolate-paired-tasting-2/2026-12-03/
+LOCATION:Great Bear Vineyards\, Great Bear Vineyards  24800 Co Rd 101A\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Highway128PressTrip_GreatBearVineyards_2024_MaxWhittaker_12-Copy-scaled.jpg
+ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261203T180000
 DTEND;TZID=America/Los_Angeles:20261203T200000
 DTSTAMP:20261113T203856Z
@@ -242,6 +242,20 @@ ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postc
 ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261204T120000
+DTEND;TZID=America/Los_Angeles:20261204T170000
+DTSTAMP:20261130T215257Z
+CREATED:20261130T215257Z
+LAST-MODIFIED:20261130T215257Z
+UID:10016112-1796385600-1796403600@visityolo.com
+SUMMARY:Wine & Chocolate Paired Tasting
+DESCRIPTION:Wine & Chocolate Pairing Experience at Great Bear Vineyards in Davis \n\nThursday\, December 3 | 5–8pmFriday\, December 4 | 12–5pmSaturday\, December 5 | 11:30am–5pm\n\n‘Tis the season for a little indulgence! Join us at Great Bear Vineyards for a decadent Wine & Chocolate Pairing Experience\, featuring our handcrafted wines paired with silky\, delicious Lindt chocolates.\nWe’ve put together four irresistible pairings designed to bring out the best in both wine and chocolate. From creamy white chocolate and sparkling wine to rich dark chocolate and luscious dessert wines\, each combination is a little taste of holiday magic!\n\n LET THE PAIRINGS BEGIN!\n White Chocolate + Sparkling BrutCreamy white chocolate meets the crisp\, refreshing bubbles of our Méthode Champenoise Sparkling Brut. Smooth\, elegant\, and oh-so-delicious!\n Caramel Chocolate + MalbecRich caramel chocolate paired with ripe cherry\, blackberry\, plum\, and baking spice. A match made for chocolate lovers!\n Pistachio Chocolate + White Port-Style Dessert WineNutty\, aromatic pistachio meets a silky\, honeyed dessert wine. A wonderfully smooth and indulgent combination.\n 70% Dark Chocolate + Ruby Port-Style Dessert WineDeep\, intense dark chocolate paired with our rich Ruby Port-Style Dessert Wine. The perfect decadent finish!\n MORE OF A BUBBLY FAN?No problem! You can opt for two flutes of our Sparkling Brut (Méthode Champenoise) instead of the chocolate pairings.\n\nA FEW THINGS TO KNOW:\nThe tasting experience takes approximately 45 minutes.\nThursday guests should arrive by 7:15pm at the latest.\nFriday & Saturday guests should arrive by 4:15pm at the latest.\nWhether you’re planning a fun outing with friends\, a festive date\, or simply looking for an excuse to enjoy wine and chocolate (as if you needed one!)\, we’d love to have you join us!\nGather your favorite people\, raise a glass\, unwrap a little chocolate\, and indulge in a deliciously festive experience at Great Bear Vineyards.\nBecause wine and chocolate make everything a little sweeter!
+URL:https://visityolo.com/event/wine-chocolate-paired-tasting-2/2026-12-04/
+LOCATION:Great Bear Vineyards\, Great Bear Vineyards  24800 Co Rd 101A\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Highway128PressTrip_GreatBearVineyards_2024_MaxWhittaker_12-Copy-scaled.jpg
+ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261204T160000
 DTEND;TZID=America/Los_Angeles:20261204T210000
 DTSTAMP:20261105T214454Z
@@ -253,6 +267,20 @@ DESCRIPTION:Winters lights up with the town’s annual Downtown Tree Lighting Ce
 URL:https://visityolo.com/event/winters-holiday-tree-lighting-and-holiday-market/
 LOCATION:Downtown Winters\, Main Street\, Winters\, CA\, 95694\, United States
 ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/DSC01044-1.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T200000
+DTSTAMP:20261130T215126Z
+CREATED:20261130T215126Z
+LAST-MODIFIED:20261130T215126Z
+UID:10016114-1796403600-1796414400@visityolo.com
+SUMMARY:Pop-Up Live Music & Food Truck Friday!
+DESCRIPTION:Pop-Up Live Music & Food Truck Friday in Davis  Friday\, December 4 | 5–8 PM\n\nSurprise! We’re adding a little extra magic to your Friday night! Join us at Great Bear Vineyards for a special pop-up evening featuring award-winning wines\, live jazz piano\, beautiful vineyard views\, and a food truck to satisfy those dinner cravings.\n\nGrab your friends\, pour yourself a glass of wine\, settle in\, and let the smooth sounds of jazz set the mood for the weekend!\n LIVE MUSIC | John Wilder | 6–7:30 PM\n\nWe’re thrilled to welcome the incredibly talented John Wilder to Great Bear for an evening of traditional jazz piano!\nJohn has spent an extraordinary eight decades in show business\, and what a career it’s been! Starting as a child actor in 1940s Hollywood\, he worked alongside Ronald Reagan\, appeared in Singin’ in the Rain\, and even voiced one of the Raccoon Twins in Disney’s Peter Pan.\n\nHe later moved behind the camera\, becoming an accomplished television writer and producer. His credits include The Rifleman\, Peyton Place\, The Streets of San Francisco (earning two Emmy nominations)\, Spenser: For Hire\, The Yellow Rose\, and the epic miniseries Centennial.\n\nNow he’s bringing a lifetime of creativity and storytelling to the piano for an evening of traditional jazz at Great Bear. Having entertained audiences since he was just four years old\, John certainly knows how to put on a show!\n\n FOOD | Food Truck TBA | 5–8 PM\nWe’re bringing in a local food truck to keep you fueled for the evening! Stay tuned for the big reveal of who’s joining us. Trust us\, you’ll want to come hungry!\n\n YOUR TICKET INCLUDES:\nOne glass of Great Bear wine\nLive jazz piano with John Wilder\nA relaxing evening at the vineyard\nGather your friends\, enjoy a little jazz\, sip some award-winning wine\, and kick off your weekend in style.\nA little wine\, a little jazz\, and a whole lot of Friday-night charm. We’ll see you at the vineyard!
+URL:https://visityolo.com/event/pop-up-live-music-food-truck-friday/
+LOCATION:Great Bear Vineyards\, Great Bear Vineyards  24800 Co Rd 101A\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/VD-Great-Bear-Vineyards-155-scaled-e1747859960495.jpg
+ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261204T190000
@@ -307,6 +335,20 @@ DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each
 URL:https://visityolo.com/event/davis-farmers-market-2/2026-12-05/
 LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
 ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Small_CapayCarrots-002.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261205T090000
+DTEND;TZID=America/Los_Angeles:20261205T100000
+DTSTAMP:20261130T214551Z
+CREATED:20261130T214551Z
+LAST-MODIFIED:20261130T214551Z
+UID:10016118-1796461200-1796464800@visityolo.com
+SUMMARY:Tai Chi Basics
+DESCRIPTION:Tai Chi Basics Course in Davis Saturday\, December 5 | 9–10amSlow down\, breathe deep\, and start your Saturday with some mindful movement at the vineyard! Join us for Tai Chi Basics\, a beginner-friendly introduction to this beautiful\, slow-moving martial art. Tai Chi focuses on balance\, leg strength\, coordination\, and fluid movement\, making it a wonderful way to get your body moving while calming the mind. This introductory class focuses on fundamental drills and postures that provide the foundation for deeper Tai Chi practice and its many benefits. Whether you’re completely new to Tai Chi or looking to strengthen your fundamentals\, you’re welcome to join us! Meet Your Instructor: Daniel PfisterDaniel has practiced Tai Chi for nearly 30 years\, including five years of intensive training while living in Taiwan. He later completed his master’s thesis researching the effects of Tai Chi stance training on blood pressure. Come stretch\, move\, breathe\, and enjoy a peaceful morning surrounded by the vineyard.  Ticket Includes: Tai Chi Class Saturday\, December 5 9–10am Great Bear VineyardsStart your weekend feeling refreshed\, balanced\, and ready for the day!
+URL:https://visityolo.com/event/tai-chi-basics-2/
+LOCATION:Great Bear Vineyards\, Great Bear Vineyards  24800 Co Rd 101A\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled.jpg
+ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261205T100000
@@ -377,82 +419,45 @@ ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Eunyoung-Park
 ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261205T140000
-DTEND;TZID=America/Los_Angeles:20261205T160000
-DTSTAMP:20260811T230720Z
-CREATED:20260810T224818Z
-LAST-MODIFIED:20260811T230720Z
-UID:10014657-1796479200-1796486400@visityolo.com
-SUMMARY:Davis Musical Theatre Presents The Lion King Jr
-DESCRIPTION:Davis Musical Theatre Company Presents: Disney’s The Lion King Jr. \nIn the Pride Lands of the African savanna\, an adventurous lion cub named Simba is destined to succeed his father\, Mufasa\, as king. When Simba’s jealous uncle Scar causes Mufasa’s death\, he manipulates Simba into believing he is responsible. Overcome with guilt\, Simba flees his home\, leaving Scar to seize control of the kingdom. \nYears later\, Simba must confront his past and decide whether he is ready to accept his identity\, return to the Pride Lands\, and fulfill his responsibilities. Featuring beloved songs including “Circle of Life\,” “I Just Can’t Wait to Be King\,” “Hakuna Matata\,” and “Can You Feel the Love Tonight\,” Disney’s The Lion King JR. is a vibrant story of family\, courage\, identity\, and discovering one’s place in the world. \nRecommended for audiences of all ages.
-URL:https://visityolo.com/event/disneys-the-lion-king-jr/2026-12-05/
-LOCATION:Davis Musical Theatre Company (DMTC)\, The Jean Henderson Performing Arts Center\, 607 Pena Drive\, Davis
-ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Lion-King.jpg
-ORGANIZER;CN="Davis Musical Theatre Company (DMTC)":MAILTO:info@dmtc.org
+DTSTART;TZID=America/Los_Angeles:20261205T113000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+DTSTAMP:20261130T214910Z
+CREATED:20261130T214910Z
+LAST-MODIFIED:20261130T214910Z
+UID:10016116-1796470200-1796490000@visityolo.com
+SUMMARY:Holiday Gifts & Crafts Event
+DESCRIPTION:Holiday Gifts & Crafts at Great Bear Vineyards in Davis Saturday\, December 5 | 11:30am–5pm\n\n‘Tis the season to shop\, sip\, and spread a little holiday cheer! Join us at Great Bear Vineyards for a festive afternoon of holiday shopping\, local goodies\, delicious treats\, and\, of course\, a glass of your favorite estate-grown wine!\n\nBrowse local gift vendors featuring unique finds for everyone on your nice list. From sparkling jewelry and to sweet chocolate treats from The Chocolate Bar Davis\, you’re sure to discover something special (and maybe a little something for yourself\, too!).\n\n HOLIDAY GIFTING MADE EASY!\nLooking for the perfect gift without the holiday shopping headache? We’ve got you covered! Stop by our selection of beautifully wrapped holiday wine and olive oil gift bundles. They’re delicious\, thoughtful\, and ready to go straight under the tree!\n\n WHAT’S IN STORE?\nUnique holiday gifts\nBeautiful jewelry\nDelicious chocolate treats from The Chocolate Bar Davis\nEstate-grown wines to sip and enjoy\nSpecial holiday wine and olive oil gift bundles\, beautifully wrapped and ready to give!\nBring your friends\, enjoy a glass of wine\, support local small businesses\, and knock a few more names off your holiday shopping list.\nBecause holiday shopping is always better with wine!\nWe can’t wait to celebrate the season with you at the vineyard!
+URL:https://visityolo.com/event/holiday-gifts-crafts-event/
+LOCATION:Great Bear Vineyards\, Great Bear Vineyards  24800 Co Rd 101A\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/VD-Great-Bear-Vineyards-155-scaled-e1747859960495.jpg
+ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261205T140000
-DTEND;TZID=America/Los_Angeles:20261205T210000
-DTSTAMP:20261105T212810Z
-CREATED:20261105T212810Z
-LAST-MODIFIED:20261105T212810Z
-UID:10016088-1796479200-1796504400@visityolo.com
-SUMMARY:Winters Tractor Parade
-DESCRIPTION:Winters’ signature holiday tradition returns for its 11th year\, December 5\, 2026. The Holiday Market runs from 2 to 9 p.m. at Rotary Park and along Main Street\, meet Santa and Mrs. Claus 4-5:30 p.m. followed by the nostalgic Tractor Parade at 6 p.m.\, rolling from Main Street and 4th Street to Morgan and Main Street. \nFor more information\, click here.
-URL:https://visityolo.com/event/winters-tractor-parade/
-LOCATION:Downtown Winters\, Main Street\, Winters\, CA\, 95694\, United States
-ATTACH;FMTTYPE=image/png:https://visityolo.com/wp-content/uploads/Winters-Tractor-Parade-Turkovich-Family-Wines.png
+DTSTART;TZID=America/Los_Angeles:20261205T113000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+DTSTAMP:20261130T215257Z
+CREATED:20261130T215257Z
+LAST-MODIFIED:20261130T215257Z
+UID:10016113-1796470200-1796490000@visityolo.com
+SUMMARY:Wine & Chocolate Paired Tasting
+DESCRIPTION:Wine & Chocolate Pairing Experience at Great Bear Vineyards in Davis \n\nThursday\, December 3 | 5–8pmFriday\, December 4 | 12–5pmSaturday\, December 5 | 11:30am–5pm\n\n‘Tis the season for a little indulgence! Join us at Great Bear Vineyards for a decadent Wine & Chocolate Pairing Experience\, featuring our handcrafted wines paired with silky\, delicious Lindt chocolates.\nWe’ve put together four irresistible pairings designed to bring out the best in both wine and chocolate. From creamy white chocolate and sparkling wine to rich dark chocolate and luscious dessert wines\, each combination is a little taste of holiday magic!\n\n LET THE PAIRINGS BEGIN!\n White Chocolate + Sparkling BrutCreamy white chocolate meets the crisp\, refreshing bubbles of our Méthode Champenoise Sparkling Brut. Smooth\, elegant\, and oh-so-delicious!\n Caramel Chocolate + MalbecRich caramel chocolate paired with ripe cherry\, blackberry\, plum\, and baking spice. A match made for chocolate lovers!\n Pistachio Chocolate + White Port-Style Dessert WineNutty\, aromatic pistachio meets a silky\, honeyed dessert wine. A wonderfully smooth and indulgent combination.\n 70% Dark Chocolate + Ruby Port-Style Dessert WineDeep\, intense dark chocolate paired with our rich Ruby Port-Style Dessert Wine. The perfect decadent finish!\n MORE OF A BUBBLY FAN?No problem! You can opt for two flutes of our Sparkling Brut (Méthode Champenoise) instead of the chocolate pairings.\n\nA FEW THINGS TO KNOW:\nThe tasting experience takes approximately 45 minutes.\nThursday guests should arrive by 7:15pm at the latest.\nFriday & Saturday guests should arrive by 4:15pm at the latest.\nWhether you’re planning a fun outing with friends\, a festive date\, or simply looking for an excuse to enjoy wine and chocolate (as if you needed one!)\, we’d love to have you join us!\nGather your favorite people\, raise a glass\, unwrap a little chocolate\, and indulge in a deliciously festive experience at Great Bear Vineyards.\nBecause wine and chocolate make everything a little sweeter!
+URL:https://visityolo.com/event/wine-chocolate-paired-tasting-2/2026-12-05/
+LOCATION:Great Bear Vineyards\, Great Bear Vineyards  24800 Co Rd 101A\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Highway128PressTrip_GreatBearVineyards_2024_MaxWhittaker_12-Copy-scaled.jpg
+ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261205T200000
-DTEND;TZID=America/Los_Angeles:20261205T220000
-DTSTAMP:20261005T164454Z
-CREATED:20261005T164454Z
-LAST-MODIFIED:20261005T164454Z
-UID:10015285-1796500800-1796508000@visityolo.com
-SUMMARY:Look Sharp! Live @ The Melon Ball
-DESCRIPTION:Live music in Davis! \nMaking their second appearance at Watermelon Music\, Look Sharp! covers Joe Jackson’s 1979 debut album in it’s entirety\, plus a few other tunes this time around.  Lead man Mark Burgess is one of the best electric guitar players to ever grace the Melon Ball stage.  He is joined by Watermelon Music’s own Eric Wellington on drumset and James Heydon on bass.  Their first show was a sizzling smash\, don’t miss out this time around! \n$20 General Admission\nDoors 7:30pm\nShow 8:00pm \nCash or Venmo at the door only (no Credit Card) \nThis is a BYOB event!
-URL:https://visityolo.com/event/look-sharp-live-the-melon-ball/
-LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
-ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/LookSharp120526-1.jpg
-ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261206T090000
-DTEND;TZID=America/Los_Angeles:20261206T120000
-DTSTAMP:20260601T173457Z
-CREATED:20260601T173457Z
-LAST-MODIFIED:20260601T173457Z
-UID:10013868-1796547600-1796558400@visityolo.com
-SUMMARY:City of Davis Wetlands Tour
-DESCRIPTION:The Davis Wetlands is a managed\, native California wetland ecosystem that includes oak riparian woodlands and native grasslands. The group will caravan along the hard-packed gravel roads of the auto tour route. Several stops will be made along the way providing guests with a closer look at the many species of birds that utilize the more than 400 acres of reconstructed wetlands. \nMeet at the City of Davis Wastewater Treatment Plant. 45400 County Rd 28H\, Davis\, CA 95616. There is no access to restrooms in the City of Davis Wetlands; please arrange for this before arriving. Tours run rain or shine at 9:00 a.m. on the first Sunday of each month\, except in the instances of flooding. Registration required.
-URL:https://visityolo.com/event/city-of-davis-wetlands-tour/2026-12-06/
-LOCATION:45400 County Road 28H\, Davis\, CA\, 45400 County Road 28H\, Davis\, 95616\, United States
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261206T100000
-DTEND;TZID=America/Los_Angeles:20261206T120000
-DTSTAMP:20261105T211102Z
-CREATED:20261105T211102Z
-LAST-MODIFIED:20261105T211102Z
-UID:10016086-1796551200-1796558400@visityolo.com
-SUMMARY:Winter Wreath Workshop at Park Winters
-DESCRIPTION:Join Rafael in our Flower Barn and brighten your home with a festive and fragrant Holiday Wreath. Using a mix of aromatic fresh greenery including Douglas\, Shore\, Princess and Noble pines\, cedar\, juniper\, lemon leaf you will assemble everything on a grapevine base adding a natural\, rustic charm. Hang it on the front door to welcome guests or bring it indoors to add to your holiday decor. \nHot tea and water will be provided. \n$110 per person \nWorkshop is offered: \n\n12/5 10AM-12PM\n12/5 2PM-4PM\n12/6 10AM-12PM\n12/6 2PM-4PM
-URL:https://visityolo.com/event/winter-wreath-workshop-at-park-winters/2026-12-06/
-LOCATION:Park Winters\, Park Winters\, 27850 County Road 26 Winters\, CA 95694
-ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Seasonal-Wreath-from-Park-Winters.jpeg
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261206T100000
-DTEND;TZID=America/Los_Angeles:20261206T160000
-DTSTAMP:20261105T205739Z
-CREATED:20261105T205048Z
-LAST-MODIFIED:20261105T205739Z
-UID:10016081-1796551200-1796572800@visityolo.com
-SUMMARY:Capay Valley Grown Holiday Gift Trail
-DESCRIPTION:We invite you to do your holiday shopping at farms and small businesses throughout the Capay Valley and get some of the best gifts and treats around to share with friends and family or keep for yourself. Shop small\, shop local\, and experience the Capay Valley during one of its most magical seasons. \nThis is a self-directed event\, where you will be able to choose your itinerary and decide which and how many stops to visit. A ticket is not required to visit the locations. However\, we kindly ask that you RSVP. Guests who RSVP will receive a digital map via email at least 1 week prior to the event with a complete list of open locations. \nItems for sale include but are not limited to:  \nOlive Oil\, Lavender Products\, Jam\, Dried Fruit\, Wine\, Balsamic Vinegars\, Dried Floral Wreaths\, Hot Sauce\, Almonds\, Walnuts\, Oil Paintings & Prints \nParticipating locations:  \nCapay Valley Lavender \nCapay Valley Vineyards \nCasa Rosa Farms \nFull Belly Farm \nGrumpy Goats Farm \nMoonrise Grove \nPasture 42 \nSéka Hills \nSongbird’s Farm \nVitis & Ovis Farm \nAnd more! \nPlease note that farms will not be conducting tours as part of this event. \nTIPS FOR THE TRAILS \n\nThe trail will happen rain or shine! Please be aware of the weather forecast and dress appropriately.\nWe recommend printing the map and directions\, and/or taking screenshots on your phone\, prior to departing for your tours as cell reception is not reliable in some rural areas. Some sites have hidden driveaway or turnoffs that come up quick on Hwy-16. Drive slow and alert!\nBring cash for locations that are cash-only.\nBring a water bottle to stay hydrated and bring layers and protection for the sun or inclement weather.\nBring a cooler and basket or bag for purchases. Please carry out anything you bring with you.\nPlease keep an eye on children at all times.\nPlease drive slowly\, especially on dirt roads.\nPlease no smoking or vaping.\nPlease leave your pets at home. Bonafide service animals excepted.
-URL:https://visityolo.com/event/capay-valley-grown-holiday-gift-trail-2/
-LOCATION:CA
-ATTACH;FMTTYPE=image/png:https://visityolo.com/wp-content/uploads/Screenshot-2026-11-05-124937.png
+DTSTART;TZID=America/Los_Angeles:20261205T120000
+DTEND;TZID=America/Los_Angeles:20261205T140000
+DTSTAMP:20261130T215007Z
+CREATED:20261130T215007Z
+LAST-MODIFIED:20261130T215007Z
+UID:10016115-1796472000-1796479200@visityolo.com
+SUMMARY:Paint n' Sip
+DESCRIPTION:Holiday Paint & Sip at Great Bear Vineyards in Davis Saturday\, December 5 | 12–2pm\n\nAdd a little creativity and holiday cheer to your December! Join us at Great Bear Vineyards for a festive afternoon of painting\, wine sipping\, and fun with friends.\nWhether you’re a seasoned artist or haven’t picked up a paintbrush since grade school\, this is your chance to unleash your inner artist! Enjoy a glass of your favorite Great Bear wine while creating a beautiful holiday-inspired painting to take home and proudly display (or gift to someone special!).\n\n THE CREATIVE FUN\nOur talented local artists\, Anne Bennett and Pooja Sreekakula\, will guide you step-by-step through the painting process. No experience necessary! Just bring your imagination\, enjoy the company\, and let the creativity flow.\n\n YOUR TICKET INCLUDES:\nA guided holiday painting class\nAll painting supplies\, including paints and canvas\nYour very first glass of Great Bear wine\nYour finished masterpiece to take home!\nTicket Price: $60\nWant to keep the wine flowing? Additional glasses and bottles will be available for purchase.\n\n MEET YOUR INSTRUCTORS\nPooja Sreekakula and Anne Bennett are the creative minds behind Children Create\, a local Davis mobile art studio offering fun\, engaging art experiences. They’re bringing their artistic talents to the vineyard for a special holiday edition!\n\nLearn more about their classes at www.childrencreate.org.\nGather your friends\, grab a paintbrush\, and toast to a little holiday creativity! No artistic talent required—just a love of wine\, good company\, and a willingness to have some fun!\nLet’s make something beautiful together!
+URL:https://visityolo.com/event/paint-n-sip-2/
+LOCATION:Great Bear Vineyards\, Great Bear Vineyards  24800 Co Rd 101A\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Great-Bear-Vineyards_23GBV-drone-scaled.jpg
+ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
 END:VEVENT
 END:VCALENDAR

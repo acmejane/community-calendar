@@ -49,17 +49,180 @@ DTSTART:20271107T090000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261106T193000
-DTEND;TZID=America/Los_Angeles:20261129T220000
-DTSTAMP:20261106T173049Z
-CREATED:20260831T183058Z
-LAST-MODIFIED:20261106T173049Z
-UID:10003036-1793993400-1795989600@visitdavis.org
-SUMMARY:Davis Musical Theatre Presents Mean Girls
-DESCRIPTION:Davis Musical Theatre Presents Mean Girls \nCady Heron may have grown up on an African savanna\, but nothing prepared her for the wild and vicious ways of her strange new home: suburban Illinois. When Cady encounters The Plastics—a trio of powerful frenemies led by the charming but ruthless Regina George—she becomes caught in the school’s popularity hierarchy. Cady and her new friends devise a “Revenge Party” to end Regina’s reign\, but Cady soon learns that taking down a queen bee can come at a cost—and that losing yourself is far more dangerous than losing a popularity contest. \n*Mean Girls contains mature themes and language*
-URL:https://visitdavis.org/event/davis-musical-theatre-presents-mean-girls/
-LOCATION:Davis Musical Theatre Company (DMTC)\, The Jean Henderson Performing Arts Center\, 607 Pena Drive\, Davis
-ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/mean-girls-95fY5Z.jpg
-ORGANIZER;CN="Davis Musical Theatre Company (DMTC)":MAILTO:info@dmtc.org
+DTSTART;TZID=America/Los_Angeles:20261203T180000
+DTEND;TZID=America/Los_Angeles:20261203T200000
+DTSTAMP:20261130T183044Z
+CREATED:20261113T183050Z
+LAST-MODIFIED:20261130T183044Z
+UID:10003107-1796320800-1796328000@visitdavis.org
+SUMMARY:Davis Candlelight Parade\, Tree Lighting and Winter Wonderland
+DESCRIPTION:The City of Davis invites the community to attend the 45th annual Candlelight Parade\, Community Tree Lighting and Winter Wonderland celebration on Thursday\, Dec. 3\, from 6-8 p.m. \nSanta and Mrs. Claus are returning this year to lead the Candlelight Parade\, which will start promptly at 6 p.m.\, from the Davis Food Co-op parking lot (620 G Street) and conclude at the E Street Plaza. Families and residents of all ages interested in participating in the Parade should arrive before 5:45 p.m. in the Co-op parking lot. Parade parking will not be available in the Food Co-op parking lot. Rolling street closures will be occurring for the parade through downtown Davis\, including at Fifth Street. As a result\, drivers in this area should expect delays up to 20 minutes from 6-6:30 p.m. \nOnce the parade arrives at the E Street Plaza\, there will be a countdown for the lighting of the community tree led by the Davis City Council at 6:30 p.m. After the tree lighting\, everyone is encouraged to head over to G Street\, between Second and Third Streets\, for musical performances\, snow fall\, activities showcasing the diversity of the season led by a local nonprofit\, photos with Santa on the antique fire engine and more. \nAdditional activities include: \n\nFree horse and carriage rides at G Street\, sponsored by City of Davis employee groups\, PASEA\, DPOA\, Local 3494 and DCEA\nRoaming mascot characters\nFree showings of the short film “Olaf’s Frozen Adventure” at 6 p.m.\, 6:40 p.m. and 7:20 p.m. at the Varsity Theatre\, sponsored by Valley Clean Energy and the Varsity Theatre\nSinging by the “Grace Valley Carolers” in front of the Varsity Theatre\nMusic by the quartet “All About Trombones” on the patio of the Hunt Boyer Mansion\n\n 
+URL:https://visitdavis.org/event/davis-candlelight-parade-tree-lighting-and-winter-wonderland/
+LOCATION:Davis Food Co-op\, 620 G Street\, Davis\, 95616\, United States
+ATTACH;FMTTYPE=image/png:https://visitdavis.org/wp-content/uploads/639294048196400000-oTsnHQ.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261204T193000
+DTEND;TZID=America/Los_Angeles:20261204T213000
+DTSTAMP:20261130T183024Z
+CREATED:20261113T183031Z
+LAST-MODIFIED:20261130T183024Z
+UID:10003104-1796412600-1796419800@visitdavis.org
+SUMMARY:Live Music @ The Melon Ball
+DESCRIPTION:Live music at The Melon Ball in Davis! \nReptile Expo is an Indie/alt Rock band from Solano County\, eager to prove themselves with high energy\, dynamic live shows. Known for putting everything they have into their music\, they enjoy sharing it with other people more than anything in the world.  Reptile Expo will be releasing their new EP the same night as the show.  Come support local music and pick up their new CD (with 3 exclusive bonus tracks) and enjoy the show! \nReptile Expo Instagram \nStoneface is an up-and-coming youth band based out of Fairfield\, CA. They have been actively making waves in the Northern California and East Bay punk/ska and alternative live music scenes \nStoneface Instagram \nstudygroup is a four-piece emo/alt band from Fairfield\, CA.  They are looking to bring the emo sound and music into the 707 community as well as their neighbors in Yolo Co! \nstudygroup Instagram \nDoors open at 7:00pm\nShow starts at 7:30pm \n$15 Gen Adm\n$10 Students (with ID in-store\, phone\, or at the door only) \nNo Alcohol Allowed \nCash or Venmo at the door only (no Credit Card) \nDAY OF SHOW:  Tickets Available Online until 6:30pm\, in-store or by phone until 7:00pm\, and at the door from 7:00 onward.
+URL:https://visitdavis.org/event/live-music-the-melon-ball-2/
+LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/reptile_web_new-1-IM5cZS.jpg
+ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261205T080000
+DTEND;TZID=America/Los_Angeles:20261205T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002940-1796457600-1796475600@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2026-12-05/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261205T113000
+DTEND;TZID=America/Los_Angeles:20261205T170000
+DTSTAMP:20261130T183022Z
+CREATED:20261106T173020Z
+LAST-MODIFIED:20261130T183022Z
+UID:10003102-1796470200-1796490000@visitdavis.org
+SUMMARY:Tiny Show at The Pence Gallery
+DESCRIPTION:Tiny Show at the Pence Gallery in Davis \nExhibit: December 5-30\, 2026 \nReception: Friday\, December 11\, 6-9 PM (Free) \n  \nThe Tiny Show returns to the Pence\, celebrating artists who have created work at a small scale. Continuing in the spirit of our last Tiny Show\, which was held in 2025\, this exhibit highlights the enormous talent behind tiny works of art. From pocket-size paintings to delicate sculptures\, every work of art encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. Participating artists include José Arenas\, Federica Armstrong\, Jody Barbuta\, Alaine Blase\, LeeAnne Chappell\, Manuel Fernando Rios\, Marsha Schindler\, Carrie Ziser\, and many others. \n  \nThis exhibit is sponsored by Joe & Haven DePietro. \n  \nImage: Eunyoung Park\, “Woody Collage”
+URL:https://visitdavis.org/event/tiny-show-at-the-pence-gallery/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Eunyoung-Park-Woody-Collage-copy-ikKAeM.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261205T200000
+DTEND;TZID=America/Los_Angeles:20261205T220000
+DTSTAMP:20261130T183018Z
+CREATED:20261005T173112Z
+LAST-MODIFIED:20261130T183018Z
+UID:10003087-1796500800-1796508000@visitdavis.org
+SUMMARY:Look Sharp! Live @ The Melon Ball
+DESCRIPTION:Live music in Davis! \nMaking their second appearance at Watermelon Music\, Look Sharp! covers Joe Jackson’s 1979 debut album in it’s entirety\, plus a few other tunes this time around.  Lead man Mark Burgess is one of the best electric guitar players to ever grace the Melon Ball stage.  He is joined by Watermelon Music’s own Eric Wellington on drumset and James Heydon on bass.  Their first show was a sizzling smash\, don’t miss out this time around! \n$20 General Admission\nDoors 7:30pm\nShow 8:00pm \nCash or Venmo at the door only (no Credit Card) \nThis is a BYOB event!
+URL:https://visitdavis.org/event/look-sharp-live-the-melon-ball/
+LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/LookSharp120526-1-UzKIO8.jpg
+ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261206T130000
+DTEND;TZID=America/Los_Angeles:20261206T150000
+DTSTAMP:20261130T183022Z
+CREATED:20261031T180030Z
+LAST-MODIFIED:20261130T183022Z
+UID:10003100-1796562000-1796569200@visitdavis.org
+SUMMARY:Art in Action: Terrific Tiny Treasures
+DESCRIPTION:Art in Action: Terrific Tiny Treasures in Davis \nSunday\, December 6\, 1-3 PM \n$5 Members\, $10 Non-Members (per person\, all materials included) \nSculpt your favorite animal out of clay – in miniature! Based on all of the small-scale works of art in the Tiny Show\, fashion a tiny animal treasure using sculpting tools and a variety of colorful polymer clay. \n  \nHow it works: \nArt in Action engages kids in art projects that are fun\, creative\, and collaborative with their family members. This is a drop-in program for ages 5-12. No registration in advance is required\, but space and supplies are limited to the first 25 participants and are available on a first come\, first served basis. When you arrive\, pay with cash or card at the front desk. A parent or adult caregiver is required to stay\, but only has to pay for the project for themselves if they are also doing art. Stay as long or as short as you like over the two hour period.  \n  \nWe have a different Art in Action family workshop every month. Learn more at https://pencegallery.org/art-in-action/. \n  \nThis monthly program is generously sponsored by Mary Stephens DeWall & Les DeWall.
+URL:https://visitdavis.org/event/art-in-action-terrific-tiny-treasures/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Art-in-Action-logo-20-3pUzPU.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261211T180000
+DTEND;TZID=America/Los_Angeles:20261211T210000
+DTSTAMP:20261130T183025Z
+CREATED:20261124T180027Z
+LAST-MODIFIED:20261130T183025Z
+UID:10003109-1797012000-1797022800@visitdavis.org
+SUMMARY:2nd Friday ArtAbout at the Pence Gallery
+DESCRIPTION:Join us at the Pence Gallery in Davis for our 2nd Friday ArtAbout reception on December 11th\, 6-9 PM. Enjoy browsing new exhibits\, complimentary wine\, a pop-up matcha cart by Cha House Café\, live music by Sammy & Lauren Leverone\, and shopping in our Holiday Market. Free admission! \nHoliday Market | Nov. 13 – Dec. 24 \nShop from a treasure trove of handcrafted items created by 50+ regional artists and artisans\, perfect for holiday gift giving. Browse unique ceramics\, cozy scarves\, handmade jewelry\, amazing paintings\, and more! \n  \nDayton Claudio: Abstraction Meets Tactile Reality | Dec. 11 – Feb. 3 \nDayton Claudio creates three-dimensional\, clay-formed canvases that bridge the liminal space between nature and abstraction. He translates the expressive brushwork of the historic Bay Area Figurative Movement into deep surface relief. \n  \nTiny Show | Dec. 5 – Dec. 30 \nFrom pocket-size paintings to delicate sculptures\, every work of art in this group show encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. \n  \nBev Barnett: Passages in Paper | Nov. 20 – Dec. 30 \nBev Barnett presents dimensional works in hand-formed paper that explore texture as a gateway to quiet reflection. She transforms locally foraged plant fibers\, traditional pulps\, and paper scraps into ordered\, abstract compositions. View along the stairway. \n  \n— \n  \nVisit the Pence and other venues in Downtown Davis for the 2nd Friday ArtAbout art walk. We will have printed ArtAbout guides available that week. Follow the ArtAbout’s Facebook page for more information: https://www.facebook.com/davisartabout. \n  \nImages: \nDayton Claudio\, “Slate 3” \nMichelle Ngo\, “Make Time” \nBev Barnett\, “Fertile Ground for Wild Thoughts” \nHoliday Market 2026
+URL:https://visitdavis.org/event/2nd-friday-artabout-at-the-pence-gallery-20/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Pence-Reception-Banners-1-4-iYvzoT.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261211T193000
+DTEND;TZID=America/Los_Angeles:20261211T213000
+DTSTAMP:20261130T183025Z
+CREATED:20261113T183048Z
+LAST-MODIFIED:20261130T183025Z
+UID:10003106-1797017400-1797024600@visitdavis.org
+SUMMARY:Hattie Craven Live @ The Melon Bal
+DESCRIPTION:We are absolutely thrilled to welcome back Hattie Craven to The Melon Ball in Davis! \nHattie Craven is a Northern California singer-songwriter\, multi-instrumentalist\, and session vocalist whose music blends folk\, jazz\, soul\, bluegrass\, and pop. She grew up in a musical family in the Davis\, California area\, performing and touring from a young age with her father\, award-winning multi-instrumentalist Joe Craven \nHattie last appeared at the Melon Ball in the first week of August and put on one of the most beautiful and entrancing performances we have witnessed in our venue! \nWebsite\nLinkTree \n$25 General Admission\nDoors open at 7:00pm \nCash or Venmo at the door only (no Credit Card) \nDAY OF SHOW:  Tickets Available Online until 6:30pm\, in-store or by phone until 7:00pm\, and at the door from 7:00 onward.
+URL:https://visitdavis.org/event/hattie-craven-live-the-melon-bal/
+LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Hattie_121126_Web-gWCZvo.jpg
+ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261212T080000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002941-1797062400-1797080400@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2026-12-12/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261212T200000
+DTEND;TZID=America/Los_Angeles:20261212T220000
+DTSTAMP:20261130T183018Z
+CREATED:20261124T180017Z
+LAST-MODIFIED:20261130T183018Z
+UID:10003108-1797105600-1797112800@visitdavis.org
+SUMMARY:Acoustik Krampus: A Gothic Celebration Live @ The Melon Ball
+DESCRIPTION:Join us for Acoustik Krampus: A Gothic Celebration featuring Dog Party\, Bobby Jordan\, and Danielle Judith. Acoustik Krampus is a live musical project and holiday showcase featuring local and touring acts performing acoustic sets. \nDoors open at 7:30pm\n$20 General Admission\nCash or Venmo at the door only (no Credit Card). \nThis is a BYOB event! \nDAY OF SHOW:  Tickets Available Online until 6:30pm\, in-store or by phone until 7:00pm\, and at the door from 7:00 onward. Cash or Venmo at the door only (no Credit Card). \nPresented by Left of the Dial Live! and KDRT 95.7 fm
+URL:https://visitdavis.org/event/acoustik-krampus-a-gothic-celebration-live-the-melon-ball/
+LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Krampus_NewWeb2-1-fzk0Eq.jpg
+ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261218T193000
+DTEND;TZID=America/Los_Angeles:20261218T213000
+DTSTAMP:20261130T183024Z
+CREATED:20261113T183033Z
+LAST-MODIFIED:20261130T183024Z
+UID:10003105-1797622200-1797629400@visitdavis.org
+SUMMARY:LabRats Live @ The Melon Ball
+DESCRIPTION:Your Favorite Rapper’s Favorite Band in Davis! \nLabRats is a dynamic group of multi-instrumentalists specializing in many forms of popular American music. A year after the band’s formation\, the band has proven itself to be an integral part of their hometown music scene. LabRats\, performing all over Sacramento and the Bay Area\, has their growing fanbase clamoring for more of their smooth yet psychedelic sounds. \nWebsite\nYouTube Channel \n“LabRats – an extremely versatile jazz/hip hop fusion band that is both a stand-alone act and a favored companion to vocalists and instrumentalists of all genres.”\n– Jennifer Reason\, Capadio \n$25 General Admission\nDoors open at 7:00pm\nCash or Venmo only at the door \n 
+URL:https://visitdavis.org/event/labrats-live-the-melon-ball/
+LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/LabRats_Web-76hhXi.jpg
+ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261219T080000
+DTEND;TZID=America/Los_Angeles:20261219T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002942-1797667200-1797685200@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2026-12-19/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261226T080000
+DTEND;TZID=America/Los_Angeles:20261226T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002943-1798272000-1798290000@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2026-12-26/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
 END:VEVENT
 END:VCALENDAR
