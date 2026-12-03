@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T18:39:09.869421",
+  "generated": "2026-12-03T22:23:21.792165",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -34999,6 +34999,10 @@
             {
               "date": "2026-12-02",
               "count": 1
+            },
+            {
+              "date": "2026-12-03",
+              "count": 1
             }
           ]
         },
@@ -36074,6 +36078,10 @@
             },
             {
               "date": "2026-12-02",
+              "count": 30
+            },
+            {
+              "date": "2026-12-03",
               "count": 30
             }
           ]
@@ -37151,6 +37159,10 @@
             {
               "date": "2026-12-02",
               "count": 0
+            },
+            {
+              "date": "2026-12-03",
+              "count": 0
             }
           ]
         },
@@ -38226,6 +38238,10 @@
             },
             {
               "date": "2026-12-02",
+              "count": 9
+            },
+            {
+              "date": "2026-12-03",
               "count": 9
             }
           ]
@@ -39303,6 +39319,10 @@
             {
               "date": "2026-12-02",
               "count": 10
+            },
+            {
+              "date": "2026-12-03",
+              "count": 10
             }
           ]
         },
@@ -40378,6 +40398,10 @@
             },
             {
               "date": "2026-12-02",
+              "count": 10
+            },
+            {
+              "date": "2026-12-03",
               "count": 10
             }
           ]
@@ -41455,6 +41479,10 @@
             {
               "date": "2026-12-02",
               "count": 0
+            },
+            {
+              "date": "2026-12-03",
+              "count": 0
             }
           ]
         },
@@ -42530,6 +42558,10 @@
             },
             {
               "date": "2026-12-02",
+              "count": 0
+            },
+            {
+              "date": "2026-12-03",
               "count": 0
             }
           ]
@@ -43607,6 +43639,10 @@
             {
               "date": "2026-12-02",
               "count": 10
+            },
+            {
+              "date": "2026-12-03",
+              "count": 10
             }
           ]
         },
@@ -44682,6 +44718,10 @@
             },
             {
               "date": "2026-12-02",
+              "count": 0
+            },
+            {
+              "date": "2026-12-03",
               "count": 0
             }
           ]
@@ -45759,6 +45799,10 @@
             {
               "date": "2026-12-02",
               "count": 0
+            },
+            {
+              "date": "2026-12-03",
+              "count": 0
             }
           ]
         },
@@ -46835,6 +46879,10 @@
             {
               "date": "2026-12-02",
               "count": 22
+            },
+            {
+              "date": "2026-12-03",
+              "count": 21
             }
           ]
         },
@@ -47911,6 +47959,10 @@
             {
               "date": "2026-12-02",
               "count": 30
+            },
+            {
+              "date": "2026-12-03",
+              "count": 30
             }
           ]
         }
@@ -47918,35 +47970,35 @@
       "categories": [
         {
           "category": "Arts / Culture",
-          "count": 27
+          "count": 25
         },
         {
           "category": "Community / Social",
-          "count": 19
+          "count": 20
         },
         {
           "category": "Education / Workshops",
-          "count": 15
-        },
-        {
-          "category": "Health / Wellness",
-          "count": 11
-        },
-        {
-          "category": "Music / Concerts",
-          "count": 11
+          "count": 17
         },
         {
           "category": "Food / Drink",
-          "count": 11
+          "count": 12
         },
         {
-          "category": "Government / Civic",
-          "count": 6
+          "category": "Health / Wellness",
+          "count": 10
+        },
+        {
+          "category": "Music / Concerts",
+          "count": 10
         },
         {
           "category": "Religion / Spirituality",
           "count": 5
+        },
+        {
+          "category": "Government / Civic",
+          "count": 4
         },
         {
           "category": "Family / Kids",
@@ -47955,11 +48007,15 @@
         {
           "category": "Dance / Performance",
           "count": 2
+        },
+        {
+          "category": "Nature / Outdoors / Recreation",
+          "count": 1
         }
       ],
       "images": {
-        "total": 110,
-        "with_image": 72,
+        "total": 109,
+        "with_image": 70,
         "by_source": [
           {
             "source": "Hate-Free Together",
@@ -47969,12 +48025,12 @@
           {
             "source": "Visityolo Event",
             "total": 20,
-            "with_image": 20
+            "with_image": 19
           },
           {
             "source": "Visit Davis",
-            "total": 12,
-            "with_image": 12
+            "total": 11,
+            "with_image": 11
           },
           {
             "source": "Visit Davis, Visityolo Event",
@@ -47984,9 +48040,9 @@
         ]
       },
       "url_quality": {
-        "total_with_url": 109,
-        "total_events": 110,
-        "unique_urls": 109,
+        "total_with_url": 108,
+        "total_events": 109,
+        "unique_urls": 108,
         "generic_count": 0,
         "generic_domains": [],
         "http_count": 0,
@@ -48006,8 +48062,8 @@
           },
           {
             "source": "Visit Davis",
-            "events": 12,
-            "unique_urls": 12,
+            "events": 11,
+            "unique_urls": 11,
             "specificity_pct": 100
           },
           {
@@ -48017,13 +48073,13 @@
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Yolo County Board Game Gathering",
+            "source": "Meetup Mindful Embodied Spirituality",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Mindful Embodied Spirituality",
+            "source": "Meetup Yolo County Board Game Gathering",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
