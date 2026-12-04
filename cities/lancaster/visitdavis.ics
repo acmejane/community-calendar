@@ -49,33 +49,6 @@ DTSTART:20271107T090000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261203T170000
-DTEND;TZID=America/Los_Angeles:20261203T200000
-DTSTAMP:20261203T173018Z
-CREATED:20261201T183026Z
-LAST-MODIFIED:20261203T173018Z
-UID:10003110-1796317200-1796328000@visitdavis.org
-SUMMARY:Wine & Chocolate Paired Tasting
-DESCRIPTION:Wine & Chocolate Pairing Experience at Great Bear Vineyards in Davis \n\nThursday\, December 3 | 5–8pmFriday\, December 4 | 12–5pmSaturday\, December 5 | 11:30am–5pm\n\n‘Tis the season for a little indulgence! Join us at Great Bear Vineyards for a decadent Wine & Chocolate Pairing Experience\, featuring our handcrafted wines paired with silky\, delicious Lindt chocolates.\nWe’ve put together four irresistible pairings designed to bring out the best in both wine and chocolate. From creamy white chocolate and sparkling wine to rich dark chocolate and luscious dessert wines\, each combination is a little taste of holiday magic!\n\n LET THE PAIRINGS BEGIN!\n White Chocolate + Sparkling BrutCreamy white chocolate meets the crisp\, refreshing bubbles of our Méthode Champenoise Sparkling Brut. Smooth\, elegant\, and oh-so-delicious!\n Caramel Chocolate + MalbecRich caramel chocolate paired with ripe cherry\, blackberry\, plum\, and baking spice. A match made for chocolate lovers!\n Pistachio Chocolate + White Port-Style Dessert WineNutty\, aromatic pistachio meets a silky\, honeyed dessert wine. A wonderfully smooth and indulgent combination.\n 70% Dark Chocolate + Ruby Port-Style Dessert WineDeep\, intense dark chocolate paired with our rich Ruby Port-Style Dessert Wine. The perfect decadent finish!\n MORE OF A BUBBLY FAN?No problem! You can opt for two flutes of our Sparkling Brut (Méthode Champenoise) instead of the chocolate pairings.\n\nA FEW THINGS TO KNOW:\nThe tasting experience takes approximately 45 minutes.\nThursday guests should arrive by 7:15pm at the latest.\nFriday & Saturday guests should arrive by 4:15pm at the latest.\nWhether you’re planning a fun outing with friends\, a festive date\, or simply looking for an excuse to enjoy wine and chocolate (as if you needed one!)\, we’d love to have you join us!\nGather your favorite people\, raise a glass\, unwrap a little chocolate\, and indulge in a deliciously festive experience at Great Bear Vineyards.\nBecause wine and chocolate make everything a little sweeter!
-URL:https://visitdavis.org/event/wine-chocolate-paired-tasting/
-LOCATION:Great Bear Vineyards\, Great Bear Vineyards 24800 Co Rd 101A\, Davis\, CA 95616
-ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Highway128PressTrip_GreatBearVineyards_2024_MaxWhittaker_12-Copy-scaled-OoIRnT.jpg
-ORGANIZER;CN="Great Bear Vineyards":MAILTO:greatbearvineyards@gmail.com
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261203T180000
-DTEND;TZID=America/Los_Angeles:20261203T200000
-DTSTAMP:20261203T173028Z
-CREATED:20261113T183050Z
-LAST-MODIFIED:20261203T173028Z
-UID:10003107-1796320800-1796328000@visitdavis.org
-SUMMARY:Davis Candlelight Parade\, Tree Lighting and Winter Wonderland
-DESCRIPTION:The City of Davis invites the community to attend the 45th annual Candlelight Parade\, Community Tree Lighting and Winter Wonderland celebration on Thursday\, Dec. 3\, from 6-8 p.m. \nSanta and Mrs. Claus are returning this year to lead the Candlelight Parade\, which will start promptly at 6 p.m.\, from the Davis Food Co-op parking lot (620 G Street) and conclude at the E Street Plaza. Families and residents of all ages interested in participating in the Parade should arrive before 5:45 p.m. in the Co-op parking lot. Parade parking will not be available in the Food Co-op parking lot. Rolling street closures will be occurring for the parade through downtown Davis\, including at Fifth Street. As a result\, drivers in this area should expect delays up to 20 minutes from 6-6:30 p.m. \nOnce the parade arrives at the E Street Plaza\, there will be a countdown for the lighting of the community tree led by the Davis City Council at 6:30 p.m. After the tree lighting\, everyone is encouraged to head over to G Street\, between Second and Third Streets\, for musical performances\, snow fall\, activities showcasing the diversity of the season led by a local nonprofit\, photos with Santa on the antique fire engine and more. \nAdditional activities include: \n\nFree horse and carriage rides at G Street\, sponsored by City of Davis employee groups\, PASEA\, DPOA\, Local 3494 and DCEA\nRoaming mascot characters\nFree showings of the short film “Olaf’s Frozen Adventure” at 6 p.m.\, 6:40 p.m. and 7:20 p.m. at the Varsity Theatre\, sponsored by Valley Clean Energy and the Varsity Theatre\nSinging by the “Grace Valley Carolers” in front of the Varsity Theatre\nMusic by the quartet “All About Trombones” on the patio of the Hunt Boyer Mansion\n\n 
-URL:https://visitdavis.org/event/davis-candlelight-parade-tree-lighting-and-winter-wonderland/
-LOCATION:Davis Food Co-op\, 620 G Street\, Davis\, 95616\, United States
-ATTACH;FMTTYPE=image/png:https://visitdavis.org/wp-content/uploads/639294048196400000-oTsnHQ.png
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261204T170000
 DTEND;TZID=America/Los_Angeles:20261204T200000
 DTSTAMP:20261203T173018Z

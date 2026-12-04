@@ -19,19 +19,6 @@ DTSTART:20250101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261028T185012Z
-CREATED:20261028T185012Z
-LAST-MODIFIED:20261028T185012Z
-UID:10000904-1796256000-1796342399@hatefreetogether.org
-SUMMARY:International Day of Persons with Disabilities
-DESCRIPTION:This international observance promotes the rights\, inclusion\, and well-being of people with disabilities. It reminds us to identify and remove barriers\, improve accessibility\, and recognize the leadership\, experiences\, and contributions of disabled people in building more equitable communities. \nLearn more at the United Nations.
-URL:https://hatefreetogether.org/event/international-day-of-persons-with-disabilities/
-CATEGORIES:Season of Connection
-ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/en-logo2019-day-of-persons-with-disabilities.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261213
 DTSTAMP:20261028T185252Z
@@ -420,5 +407,18 @@ DESCRIPTION:Join the Knights Landing Branch Library for different crafts every W
 URL:https://hatefreetogether.org/event/yolo-county-library-craft-wednesdays/2026-12-23/
 LOCATION:Knights Landing Branch Library\, 42351 3rd St\, Knights Landing\, CA\, 95645\, United States
 ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Knights-Landing-Branch-Library-scaled.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=UTC:20261223T170000
+DTEND;TZID=UTC:20261223T180000
+DTSTAMP:20261022T223727Z
+CREATED:20261022T211844Z
+LAST-MODIFIED:20261022T223727Z
+UID:10000845-1798045200-1798048800@hatefreetogether.org
+SUMMARY:Yolo County Library: Mandarin Conversation Group
+DESCRIPTION:Join the Yolo County Davis Branch Library’s adult Conversation Group to practice Mandarin Chinese in a fun and relaxed way with help from a group facilitator. Drop in visitors are welcome! For adults 18+. Location is the Mary L. Stephens Library’ Small Conference Room on Wednesday at 5:00 p.m.
+URL:https://hatefreetogether.org/event/davis-branch-library-mandarin-conversation-group-4/
+LOCATION:Mary L Stephens Davis Branch Library\, 315 E 14th Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Mary-L.-Stephens-Davis-Library-scaled.jpg
 END:VEVENT
 END:VCALENDAR
