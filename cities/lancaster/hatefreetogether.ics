@@ -32,20 +32,6 @@ CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Hanukkah.png
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=UTC:20261206T160000
-DTEND;TZID=UTC:20261206T180000
-DTSTAMP:20261029T205631Z
-CREATED:20261029T205502Z
-LAST-MODIFIED:20261029T205631Z
-UID:10000919-1796572800-1796580000@hatefreetogether.org
-SUMMARY:West Sac Kids Give Back Care Package Event
-DESCRIPTION:West Sac Kids Give Back invites families and community groups to its Annual Care Package Creation Event on Sunday\, December 6\, 2026\, from 4:00 to 6:00 p.m. at the West Sacramento City Hall Galleria\, 1100 West Capitol Avenue\, West Sacramento. Participants will work together to create more than 1\,000 care packages for local neighbors in need\, with donations benefiting nonprofit organizations serving the community. \nChildren of all ages\, parents\, families\, Scout troops\, sports teams\, classrooms\, and friend groups are welcome to participate. The festive event will feature face painting\, holiday treats\, balloon animals\, music\, arts and crafts\, and appearances by Mr. and Mrs. Santa Claus and their elves. This community celebration encourages children and families to practice service\, kindness\, and care for their neighbors during the holiday season.
-URL:https://hatefreetogether.org/event/west-sac-kids-give-back-care-package-event/
-LOCATION:West Sacaramento City Hall\, 1100 West Capitol Avenue\, West Sacramento\, CA\, 95691\, United States
-CATEGORIES:Season of Connection
-ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/West-Sac-Kids-Give-Back-Care-Package-Event.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=UTC:20261207T150000
 DTEND;TZID=UTC:20261207T160000
 DTSTAMP:20261022T223936Z
@@ -419,5 +405,19 @@ DESCRIPTION:Christmas is a Christian holiday celebrating the birth of Jesus Chri
 URL:https://hatefreetogether.org/event/christmas/
 CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Christmas-Tree.png
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=UTC:20261225T100000
+DTEND;TZID=UTC:20261225T170000
+DTSTAMP:20261028T183745Z
+CREATED:20261028T180021Z
+LAST-MODIFIED:20261028T183745Z
+UID:10000892-1798192800-1798218000@hatefreetogether.org
+SUMMARY:Manetti Shrem Museum: Together Again\, 1960–2026\, Perspectives from UC Davis’ Fine Arts Collection
+DESCRIPTION:Together Again inaugurates the Manetti Shrem Museum’s ongoing collection galleries. This exhibition highlighting the collection will be on long-term view\, accompanied by temporary exhibitions each fall and winter. \nThe ongoing collection galleries trace a history of art forged from UC Davis and throughout Northern California. By focusing on relationships of many kinds\, this presentation proposes that in order to understand an artwork in all its fullness\, chance encounters and long-standing friendships often matter as much as formal affiliations. UC Davis legends such as Wayne Thiebaud\, Deborah Butterfield and Bruce Nauman are exhibited alongside important regional voices that were once overlooked\, and the exhibition extends to the artists shaping Northern California today\, including Sadie Barnette\, Woody De Othello and Ruby Neri. Together Again builds bridges between who we were and who we are becoming at UC Davis\, and affirms the Manetti Shrem Museum as home to the complex story of Northern California art — rich in legacy and always in the process of becoming. \nThe collection will be open Wednesdays to Sundays\, 10 a.m. to 5 p.m. The location is the Jan Shrem and Maria Manetti Shrem Museum of Art at UC Davis. Admission is free.
+URL:https://hatefreetogether.org/event/together-again-1960-2026-perspectives-from-uc-davis-fine-arts-collection/2026-12-25/
+LOCATION:Jan Shrem and Maria Manetti Shrem Museum of Art at UC Davis\, 254 Old Davis Road\, Davis\, CA\, 95616\, United States
+CATEGORIES:Season of Connection
+ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
 END:VEVENT
 END:VCALENDAR
