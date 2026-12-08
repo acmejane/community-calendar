@@ -49,34 +49,6 @@ DTSTART:20271107T090000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261206T190000
-DTEND;TZID=America/Los_Angeles:20261206T210000
-DTSTAMP:20260811T230720Z
-CREATED:20260810T224818Z
-LAST-MODIFIED:20260811T230720Z
-UID:10014658-1796583600-1796590800@visityolo.com
-SUMMARY:Davis Musical Theatre Presents The Lion King Jr
-DESCRIPTION:Davis Musical Theatre Company Presents: Disney’s The Lion King Jr. \nIn the Pride Lands of the African savanna\, an adventurous lion cub named Simba is destined to succeed his father\, Mufasa\, as king. When Simba’s jealous uncle Scar causes Mufasa’s death\, he manipulates Simba into believing he is responsible. Overcome with guilt\, Simba flees his home\, leaving Scar to seize control of the kingdom. \nYears later\, Simba must confront his past and decide whether he is ready to accept his identity\, return to the Pride Lands\, and fulfill his responsibilities. Featuring beloved songs including “Circle of Life\,” “I Just Can’t Wait to Be King\,” “Hakuna Matata\,” and “Can You Feel the Love Tonight\,” Disney’s The Lion King JR. is a vibrant story of family\, courage\, identity\, and discovering one’s place in the world. \nRecommended for audiences of all ages.
-URL:https://visityolo.com/event/disneys-the-lion-king-jr/2026-12-06/
-LOCATION:Davis Musical Theatre Company (DMTC)\, The Jean Henderson Performing Arts Center\, 607 Pena Drive\, Davis
-ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Lion-King.jpg
-ORGANIZER;CN="Davis Musical Theatre Company (DMTC)":MAILTO:info@dmtc.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261207T113000
-DTEND;TZID=America/Los_Angeles:20261207T170000
-DTSTAMP:20261023T162643Z
-CREATED:20261023T162643Z
-LAST-MODIFIED:20261023T162643Z
-UID:10015351-1796643000-1796662800@visityolo.com
-SUMMARY:Pence Gallery Holiday Market
-DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
-URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-07/
-LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
-ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
-ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261208T113000
 DTEND;TZID=America/Los_Angeles:20261208T170000
 DTSTAMP:20260928T180906Z
@@ -464,5 +436,32 @@ URL:https://visityolo.com/event/disneys-the-lion-king-jr/2026-12-12/
 LOCATION:Davis Musical Theatre Company (DMTC)\, The Jean Henderson Performing Arts Center\, 607 Pena Drive\, Davis
 ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Lion-King.jpg
 ORGANIZER;CN="Davis Musical Theatre Company (DMTC)":MAILTO:info@dmtc.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261212T200000
+DTEND;TZID=America/Los_Angeles:20261212T220000
+DTSTAMP:20261123T182403Z
+CREATED:20261123T182403Z
+LAST-MODIFIED:20261123T182403Z
+UID:10016101-1797105600-1797112800@visityolo.com
+SUMMARY:Acoustik Krampus: A Gothic Celebration Live @ The Melon Ball
+DESCRIPTION:Join us for Acoustik Krampus: A Gothic Celebration featuring Dog Party\, Bobby Jordan\, and Danielle Judith. Acoustik Krampus is a live musical project and holiday showcase featuring local and touring acts performing acoustic sets. \nDoors open at 7:30pm\n$20 General Admission\nCash or Venmo at the door only (no Credit Card). \nThis is a BYOB event! \nDAY OF SHOW:  Tickets Available Online until 6:30pm\, in-store or by phone until 7:00pm\, and at the door from 7:00 onward. Cash or Venmo at the door only (no Credit Card). \nPresented by Left of the Dial Live! and KDRT 95.7 fm
+URL:https://visityolo.com/event/acoustik-krampus-a-gothic-celebration-live-the-melon-ball/
+LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Krampus_NewWeb2-1.jpg
+ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20261213T110000
+DTEND;TZID=America/Los_Angeles:20261213T160000
+DTSTAMP:20261008T210142Z
+CREATED:20261008T210142Z
+LAST-MODIFIED:20261008T210142Z
+UID:10015301-1797159600-1797177600@visityolo.com
+SUMMARY:9th Annual Big Holiday Market
+DESCRIPTION:The Old Sugar Mill presents the 9th Annual Big Holiday Market December 13th. Your holiday shopping just got a whole lot more fun. Join us for the 9th Annual Big Holiday Market! Great Wine\, Local Makers\, Live Music\, Gift Wrapping\, and Santa all in one place. Bring the family and make it a holiday tradition.
+URL:https://visityolo.com/event/9th-annual-big-holiday-market/
+LOCATION:old sugar mill\, 35265 Willow Ave\, Clarksburg\, 95612\, United States
+ATTACH;FMTTYPE=image/png:https://visityolo.com/wp-content/uploads/Holiday-Market-1-.png
 END:VEVENT
 END:VCALENDAR

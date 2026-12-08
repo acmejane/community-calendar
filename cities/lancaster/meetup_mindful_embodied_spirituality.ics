@@ -25,38 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event_317476724@meetup.com
-SEQUENCE:1
-DTSTAMP:20261207T044509Z
-DTSTART;TZID=America/Los_Angeles:20261207T180000
-DTEND;TZID=America/Los_Angeles:20261207T200000
-SUMMARY:Conscious Conversations & Somatic Practices  
-DESCRIPTION:Iama Embodied Community\nThis is a spiritual community that ho
- nors the body’s wisdom and lived experience. Whether you’re healing fr
- om religious trauma\, deconstructing beliefs\, exploring spirituality\, or
-  just want to be with other conscious persons\, this space is for you.\n\n
- Expect conscious conversations\, meditation\, breathwork\, sound healing\,
-  and other somatic practices to help reconnect with ourselves and each oth
- er.\n\nwe share a potluck dinner every last Monday of the month.\n\n📅 *
- *Date & Time**: Mondays 6-8 PM\n📍 **Location**: 727 T St. Sacramento\, 
- Ca\, 95811\n💜 **All our events are free\, donations supported.**\n✨ *
- *No prior experience or spiritual beliefs necessary.**\n📩 **RSVP/ Quest
- ions? Reach out at** embody.iama@gmail.com\n🔗 **Follow us on Instagram:
- ** [@embody.iama](https://www.instagram.com/embody.iama)\n\nPS: we meet in
-  the social hall of Parkview Presbyterian Church. Please find us through t
- he back entrance\, the brown gate on Solons alley. You may park in the bac
- k\, move the orange post to park and please return it when you leave.
-URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
- 317476724/
-STATUS:CONFIRMED
-CREATED:20261118T020807Z
-LAST-MODIFIED:20261118T020807Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:event_317484892@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261208T100000
 DTEND;TZID=America/Los_Angeles:20261208T110000
 SUMMARY:Gentle yoga
@@ -78,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317522031@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261210T180000
 DTEND;TZID=America/Los_Angeles:20261210T190000
 SUMMARY:Free Yoga Practice
@@ -103,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317574876@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261214T180000
 DTEND;TZID=America/Los_Angeles:20261214T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -132,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317582575@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261215T100000
 DTEND;TZID=America/Los_Angeles:20261215T110000
 SUMMARY:Gentle yoga
@@ -154,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317613694@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T190000
 SUMMARY:Free Yoga Practice
@@ -179,7 +150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317666720@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261221T180000
 DTEND;TZID=America/Los_Angeles:20261221T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -208,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317675459@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261222T100000
 DTEND;TZID=America/Los_Angeles:20261222T110000
 SUMMARY:Gentle yoga
@@ -230,7 +201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317710090@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261224T180000
 DTEND;TZID=America/Los_Angeles:20261224T190000
 SUMMARY:Free Yoga Practice
@@ -253,9 +224,9 @@ LAST-MODIFIED:20261205T021556Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:event_bgfpxtyjcqblc@meetup.com
+UID:event_317741355@meetup.com
 SEQUENCE:1
-DTSTAMP:20261207T044509Z
+DTSTAMP:20261208T084340Z
 DTSTART;TZID=America/Los_Angeles:20261228T180000
 DTEND;TZID=America/Los_Angeles:20261228T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -275,10 +246,32 @@ DESCRIPTION:Iama Embodied Community\nThis is a spiritual community that ho
  he back entrance\, the brown gate on Solons alley. You may park in the bac
  k\, move the orange post to park and please return it when you leave.
 URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
- bgfpxtyjcqblc/
+ 317741355/
 STATUS:CONFIRMED
-CREATED:20260521T032327Z
-LAST-MODIFIED:20260521T032327Z
+CREATED:20261207T221049Z
+LAST-MODIFIED:20261207T221049Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:event_ftxfcvyjcqbmc@meetup.com
+SEQUENCE:1
+DTSTAMP:20261208T084340Z
+DTSTART;TZID=America/Los_Angeles:20261229T100000
+DTEND;TZID=America/Los_Angeles:20261229T110000
+SUMMARY:Gentle yoga
+DESCRIPTION:Iama Embodied Community\nThis is a slow and mindful practice t
+ hat emphasizes deep breathing\, body awareness\, and nervous system regula
+ tion. This class is accessible to all abilities\, providing a supportive a
+ nd trauma-informed space to reconnect with the body.\n\nSessions alternate
+  between floor yoga and chair yoga (on the 2nd and 4th Tuesday). Stay a bi
+ t longer on the last Tuesday of the month and join us for coffee or tea af
+ terward!\n\nLike all our events\, this class is free\, donations are welco
+ me.
+URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
+ ftxfcvyjcqbmc/
+STATUS:CONFIRMED
+CREATED:20261130T190249Z
+LAST-MODIFIED:20261130T190249Z
 CLASS:PUBLIC
 END:VEVENT
 X-ORIGINAL-URL:https://www.meetup.com/mindful-embodied-spirituality/events
