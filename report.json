@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T08:03:59.258315",
+  "generated": "2026-12-10T11:38:48.414290",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35027,6 +35027,10 @@
             {
               "date": "2026-12-09",
               "count": 1
+            },
+            {
+              "date": "2026-12-10",
+              "count": 0
             }
           ]
         },
@@ -36130,6 +36134,10 @@
             },
             {
               "date": "2026-12-09",
+              "count": 29
+            },
+            {
+              "date": "2026-12-10",
               "count": 29
             }
           ]
@@ -37235,6 +37243,10 @@
             {
               "date": "2026-12-09",
               "count": 0
+            },
+            {
+              "date": "2026-12-10",
+              "count": 0
             }
           ]
         },
@@ -38338,6 +38350,10 @@
             },
             {
               "date": "2026-12-09",
+              "count": 6
+            },
+            {
+              "date": "2026-12-10",
               "count": 6
             }
           ]
@@ -39443,6 +39459,10 @@
             {
               "date": "2026-12-09",
               "count": 10
+            },
+            {
+              "date": "2026-12-10",
+              "count": 10
             }
           ]
         },
@@ -40546,6 +40566,10 @@
             },
             {
               "date": "2026-12-09",
+              "count": 10
+            },
+            {
+              "date": "2026-12-10",
               "count": 10
             }
           ]
@@ -41651,6 +41675,10 @@
             {
               "date": "2026-12-09",
               "count": 0
+            },
+            {
+              "date": "2026-12-10",
+              "count": 0
             }
           ]
         },
@@ -42754,6 +42782,10 @@
             },
             {
               "date": "2026-12-09",
+              "count": 0
+            },
+            {
+              "date": "2026-12-10",
               "count": 0
             }
           ]
@@ -43859,6 +43891,10 @@
             {
               "date": "2026-12-09",
               "count": 10
+            },
+            {
+              "date": "2026-12-10",
+              "count": 10
             }
           ]
         },
@@ -44962,6 +44998,10 @@
             },
             {
               "date": "2026-12-09",
+              "count": 0
+            },
+            {
+              "date": "2026-12-10",
               "count": 0
             }
           ]
@@ -46067,6 +46107,10 @@
             {
               "date": "2026-12-09",
               "count": 0
+            },
+            {
+              "date": "2026-12-10",
+              "count": 0
             }
           ]
         },
@@ -47171,6 +47215,10 @@
             {
               "date": "2026-12-09",
               "count": 10
+            },
+            {
+              "date": "2026-12-10",
+              "count": 9
             }
           ]
         },
@@ -48275,6 +48323,10 @@
             {
               "date": "2026-12-09",
               "count": 30
+            },
+            {
+              "date": "2026-12-10",
+              "count": 30
             }
           ]
         }
@@ -48298,7 +48350,7 @@
         },
         {
           "category": "Health / Wellness",
-          "count": 9
+          "count": 8
         },
         {
           "category": "Music / Concerts",
@@ -48310,7 +48362,7 @@
         },
         {
           "category": "Government / Civic",
-          "count": 4
+          "count": 3
         },
         {
           "category": "Family / Kids",
@@ -48318,11 +48370,11 @@
         },
         {
           "category": "Dance / Performance",
-          "count": 2
+          "count": 3
         }
       ],
       "images": {
-        "total": 97,
+        "total": 96,
         "with_image": 62,
         "by_source": [
           {
@@ -48332,13 +48384,13 @@
           },
           {
             "source": "Visityolo Event",
-            "total": 23,
-            "with_image": 23
+            "total": 24,
+            "with_image": 24
           },
           {
             "source": "Visit Davis, Visityolo Event",
-            "total": 7,
-            "with_image": 7
+            "total": 6,
+            "with_image": 6
           },
           {
             "source": "Visit Davis",
@@ -48349,7 +48401,7 @@
       },
       "url_quality": {
         "total_with_url": 96,
-        "total_events": 97,
+        "total_events": 96,
         "unique_urls": 96,
         "generic_count": 0,
         "generic_domains": [],
@@ -48364,18 +48416,18 @@
           },
           {
             "source": "Visityolo Event",
-            "events": 23,
-            "unique_urls": 23,
+            "events": 24,
+            "unique_urls": 24,
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Yolo County Board Game Gathering",
+            "source": "Meetup Mindful Embodied Spirituality",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Mindful Embodied Spirituality",
+            "source": "Meetup Yolo County Board Game Gathering",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
@@ -48388,8 +48440,8 @@
           },
           {
             "source": "Visit Davis, Visityolo Event",
-            "events": 7,
-            "unique_urls": 7,
+            "events": 6,
+            "unique_urls": 6,
             "specificity_pct": 100
           },
           {
@@ -50142,6 +50194,14 @@
       "date": "2026-12-05",
       "city": "lancaster",
       "feed": "visityolo_event"
+    },
+    {
+      "type": "zero_events",
+      "message": "Feed returned 0 events (was 1)",
+      "severity": "high",
+      "date": "2026-12-10",
+      "city": "lancaster",
+      "feed": "gcal_davisbikeclubwww"
     }
   ],
   "errors": []
