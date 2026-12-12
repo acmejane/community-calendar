@@ -49,34 +49,6 @@ DTSTART:20271107T090000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261211T180000
-DTEND;TZID=America/Los_Angeles:20261211T210000
-DTSTAMP:20261210T173027Z
-CREATED:20261124T180027Z
-LAST-MODIFIED:20261210T173027Z
-UID:10003109-1797012000-1797022800@visitdavis.org
-SUMMARY:2nd Friday ArtAbout at the Pence Gallery
-DESCRIPTION:Join us at the Pence Gallery in Davis for our 2nd Friday ArtAbout reception on December 11th\, 6-9 PM. Enjoy browsing new exhibits\, complimentary wine\, a pop-up matcha cart by Cha House Café\, live music by Sammy & Lauren Leverone\, and shopping in our Holiday Market. Free admission! \nHoliday Market | Nov. 13 – Dec. 24 \nShop from a treasure trove of handcrafted items created by 50+ regional artists and artisans\, perfect for holiday gift giving. Browse unique ceramics\, cozy scarves\, handmade jewelry\, amazing paintings\, and more! \n  \nDayton Claudio: Abstraction Meets Tactile Reality | Dec. 11 – Feb. 3 \nDayton Claudio creates three-dimensional\, clay-formed canvases that bridge the liminal space between nature and abstraction. He translates the expressive brushwork of the historic Bay Area Figurative Movement into deep surface relief. \n  \nTiny Show | Dec. 5 – Dec. 30 \nFrom pocket-size paintings to delicate sculptures\, every work of art in this group show encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. \n  \nBev Barnett: Passages in Paper | Nov. 20 – Dec. 30 \nBev Barnett presents dimensional works in hand-formed paper that explore texture as a gateway to quiet reflection. She transforms locally foraged plant fibers\, traditional pulps\, and paper scraps into ordered\, abstract compositions. View along the stairway. \n  \n— \n  \nVisit the Pence and other venues in Downtown Davis for the 2nd Friday ArtAbout art walk. We will have printed ArtAbout guides available that week. Follow the ArtAbout’s Facebook page for more information: https://www.facebook.com/davisartabout. \n  \nImages: \nDayton Claudio\, “Slate 3” \nMichelle Ngo\, “Make Time” \nBev Barnett\, “Fertile Ground for Wild Thoughts” \nHoliday Market 2026
-URL:https://visitdavis.org/event/2nd-friday-artabout-at-the-pence-gallery-20/
-LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
-ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Pence-Reception-Banners-1-4-iYvzoT.jpg
-ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/Los_Angeles:20261211T193000
-DTEND;TZID=America/Los_Angeles:20261211T213000
-DTSTAMP:20261210T173027Z
-CREATED:20261113T183048Z
-LAST-MODIFIED:20261210T173027Z
-UID:10003106-1797017400-1797024600@visitdavis.org
-SUMMARY:Hattie Craven Live @ The Melon Bal
-DESCRIPTION:We are absolutely thrilled to welcome back Hattie Craven to The Melon Ball in Davis! \nHattie Craven is a Northern California singer-songwriter\, multi-instrumentalist\, and session vocalist whose music blends folk\, jazz\, soul\, bluegrass\, and pop. She grew up in a musical family in the Davis\, California area\, performing and touring from a young age with her father\, award-winning multi-instrumentalist Joe Craven \nHattie last appeared at the Melon Ball in the first week of August and put on one of the most beautiful and entrancing performances we have witnessed in our venue! \nWebsite\nLinkTree \n$25 General Admission\nDoors open at 7:00pm \nCash or Venmo at the door only (no Credit Card) \nDAY OF SHOW:  Tickets Available Online until 6:30pm\, in-store or by phone until 7:00pm\, and at the door from 7:00 onward.
-URL:https://visitdavis.org/event/hattie-craven-live-the-melon-bal/
-LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
-ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Hattie_121126_Web-gWCZvo.jpg
-ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261212T080000
 DTEND;TZID=America/Los_Angeles:20261212T130000
 DTSTAMP:20260624T184342Z
@@ -92,9 +64,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261212T200000
 DTEND;TZID=America/Los_Angeles:20261212T220000
-DTSTAMP:20261210T173026Z
+DTSTAMP:20261211T173017Z
 CREATED:20261124T180017Z
-LAST-MODIFIED:20261210T173026Z
+LAST-MODIFIED:20261211T173017Z
 UID:10003108-1797105600-1797112800@visitdavis.org
 SUMMARY:Acoustik Krampus: A Gothic Celebration Live @ The Melon Ball
 DESCRIPTION:Join us for Acoustik Krampus: A Gothic Celebration featuring Dog Party\, Bobby Jordan\, and Danielle Judith. Acoustik Krampus is a live musical project and holiday showcase featuring local and touring acts performing acoustic sets. \nDoors open at 7:30pm\n$20 General Admission\nCash or Venmo at the door only (no Credit Card). \nThis is a BYOB event! \nDAY OF SHOW:  Tickets Available Online until 6:30pm\, in-store or by phone until 7:00pm\, and at the door from 7:00 onward. Cash or Venmo at the door only (no Credit Card). \nPresented by Left of the Dial Live! and KDRT 95.7 fm
@@ -106,9 +78,9 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261218T193000
 DTEND;TZID=America/Los_Angeles:20261218T213000
-DTSTAMP:20261210T173027Z
+DTSTAMP:20261211T173024Z
 CREATED:20261113T183033Z
-LAST-MODIFIED:20261210T173027Z
+LAST-MODIFIED:20261211T173024Z
 UID:10003105-1797622200-1797629400@visitdavis.org
 SUMMARY:LabRats Live @ The Melon Ball
 DESCRIPTION:Your Favorite Rapper’s Favorite Band in Davis! \nLabRats is a dynamic group of multi-instrumentalists specializing in many forms of popular American music. A year after the band’s formation\, the band has proven itself to be an integral part of their hometown music scene. LabRats\, performing all over Sacramento and the Bay Area\, has their growing fanbase clamoring for more of their smooth yet psychedelic sounds. \nWebsite\nYouTube Channel \n“LabRats – an extremely versatile jazz/hip hop fusion band that is both a stand-alone act and a favored companion to vocalists and instrumentalists of all genres.”\n– Jennifer Reason\, Capadio \n$25 General Admission\nDoors open at 7:00pm\nCash or Venmo only at the door \n 
