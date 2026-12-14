@@ -7,6 +7,23 @@ X-WR-CALNAME:Lancaster Community Calendar
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-14/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261214T113000
+DTEND;TZID=America/Los_Angeles:20261214T170000
+DTSTAMP:20261023T162643Z
+CREATED:20261023T162643Z
+LAST-MODIFIED:20261023T162643Z
+UID:10015358-1797247800-1797267600@visityolo.com
+SUMMARY:Pence Gallery Holiday Market
+DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
+URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-14/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/mary-l-stephens-davis-library-english-conversation-group/2026-12-14/"}
 X-SOURCE-ID:hatefreetogether
 X-SOURCE:Hate-Free Together
@@ -28,7 +45,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317574876@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261214T180000
 DTEND;TZID=America/Los_Angeles:20261214T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -60,7 +77,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317582575@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261215T100000
 DTEND;TZID=America/Los_Angeles:20261215T110000
 SUMMARY:Gentle yoga
@@ -80,6 +97,57 @@ LAST-MODIFIED:20261125T181246Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-15/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261215T113000
+DTEND;TZID=America/Los_Angeles:20261215T170000
+DTSTAMP:20260928T180906Z
+CREATED:20260928T180906Z
+LAST-MODIFIED:20260928T180906Z
+UID:10014969-1797334200-1797354000@visityolo.com
+SUMMARY:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill
+DESCRIPTION:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill at Pence Gallery in Davis \nExhibit: October 9 – November 29\, 2026 \nReception: Friday\, October 9\, 6-9 PM (Free) \nArtist Talk: Sunday\, November 8\, 2-3:30 PM (Free) \n  \nInterdisciplinary artist Gioia Fonda has long collected colorful toys\, both for their intrinsic charm and as creative inspiration. As a student at California College of the Arts\, she arranged small collectibles into still-life compositions\, captured them on film\, and processed the photos at a local drugstore. Captivated by these arrangements\, her advisor\, Charlie Gill\, painted spare compositions based on her photographs—works that now hang alongside hers. For this exhibition\, Fonda has created a series of new paintings featuring similar arrangements of toys and found objects. She is also offering an opportunity for members of the public to exhibit their own small works on paper\, riffing on some of her recent photos. Artists may add to this display throughout the duration of the show.  \n  \nSponsored by the Pence Community Curatorial Fund. \n  \nImage: Gioia Fonda\, “Holding It Together”
+URL:https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-15/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Gioia-Fonda-Holding-It-Together-copy.jpeg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-15/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261215T113000
+DTEND;TZID=America/Los_Angeles:20261215T170000
+DTSTAMP:20261023T162643Z
+CREATED:20261023T162643Z
+LAST-MODIFIED:20261023T162643Z
+UID:10015359-1797334200-1797354000@visityolo.com
+SUMMARY:Pence Gallery Holiday Market
+DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
+URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-15/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-15/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261215T113000
+DTEND;TZID=America/Los_Angeles:20261215T170000
+DTSTAMP:20261105T204409Z
+CREATED:20261105T204409Z
+LAST-MODIFIED:20261105T204409Z
+UID:10015754-1797334200-1797354000@visityolo.com
+SUMMARY:Tiny Show at The Pence Gallery
+DESCRIPTION:Tiny Show at the Pence Gallery in Davis \nExhibit: December 5-30\, 2026 \nReception: Friday\, December 11\, 6-9 PM (Free) \n  \nThe Tiny Show returns to the Pence\, celebrating artists who have created work at a small scale. Continuing in the spirit of our last Tiny Show\, which was held in 2025\, this exhibit highlights the enormous talent behind tiny works of art. From pocket-size paintings to delicate sculptures\, every work of art encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. Participating artists include José Arenas\, Federica Armstrong\, Jody Barbuta\, Alaine Blase\, LeeAnne Chappell\, Manuel Fernando Rios\, Marsha Schindler\, Carrie Ziser\, and many others. \n  \nThis exhibit is sponsored by Joe & Haven DePietro. \n  \nImage: Eunyoung Park\, “Woody Collage”
+URL:https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-15/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Eunyoung-Park-Woody-Collage-copy.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/together-again-1960-2026-perspectives-from-uc-davis-fine-arts-collection/2026-12-16/"}
 X-SOURCE-ID:hatefreetogether
 X-SOURCE:Hate-Free Together
@@ -95,6 +163,57 @@ URL:https://hatefreetogether.org/event/together-again-1960-2026-perspectives-fro
 LOCATION:Jan Shrem and Maria Manetti Shrem Museum of Art at UC Davis\, 254 Old Davis Road\, Davis\, CA\, 95616\, United States
 CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-16/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261216T113000
+DTEND;TZID=America/Los_Angeles:20261216T170000
+DTSTAMP:20260928T180906Z
+CREATED:20260928T180906Z
+LAST-MODIFIED:20260928T180906Z
+UID:10014970-1797420600-1797440400@visityolo.com
+SUMMARY:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill
+DESCRIPTION:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill at Pence Gallery in Davis \nExhibit: October 9 – November 29\, 2026 \nReception: Friday\, October 9\, 6-9 PM (Free) \nArtist Talk: Sunday\, November 8\, 2-3:30 PM (Free) \n  \nInterdisciplinary artist Gioia Fonda has long collected colorful toys\, both for their intrinsic charm and as creative inspiration. As a student at California College of the Arts\, she arranged small collectibles into still-life compositions\, captured them on film\, and processed the photos at a local drugstore. Captivated by these arrangements\, her advisor\, Charlie Gill\, painted spare compositions based on her photographs—works that now hang alongside hers. For this exhibition\, Fonda has created a series of new paintings featuring similar arrangements of toys and found objects. She is also offering an opportunity for members of the public to exhibit their own small works on paper\, riffing on some of her recent photos. Artists may add to this display throughout the duration of the show.  \n  \nSponsored by the Pence Community Curatorial Fund. \n  \nImage: Gioia Fonda\, “Holding It Together”
+URL:https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-16/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Gioia-Fonda-Holding-It-Together-copy.jpeg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-16/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261216T113000
+DTEND;TZID=America/Los_Angeles:20261216T170000
+DTSTAMP:20261023T162643Z
+CREATED:20261023T162643Z
+LAST-MODIFIED:20261023T162643Z
+UID:10015360-1797420600-1797440400@visityolo.com
+SUMMARY:Pence Gallery Holiday Market
+DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
+URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-16/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-16/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261216T113000
+DTEND;TZID=America/Los_Angeles:20261216T170000
+DTSTAMP:20261105T204409Z
+CREATED:20261105T204409Z
+LAST-MODIFIED:20261105T204409Z
+UID:10015755-1797420600-1797440400@visityolo.com
+SUMMARY:Tiny Show at The Pence Gallery
+DESCRIPTION:Tiny Show at the Pence Gallery in Davis \nExhibit: December 5-30\, 2026 \nReception: Friday\, December 11\, 6-9 PM (Free) \n  \nThe Tiny Show returns to the Pence\, celebrating artists who have created work at a small scale. Continuing in the spirit of our last Tiny Show\, which was held in 2025\, this exhibit highlights the enormous talent behind tiny works of art. From pocket-size paintings to delicate sculptures\, every work of art encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. Participating artists include José Arenas\, Federica Armstrong\, Jody Barbuta\, Alaine Blase\, LeeAnne Chappell\, Manuel Fernando Rios\, Marsha Schindler\, Carrie Ziser\, and many others. \n  \nThis exhibit is sponsored by Joe & Haven DePietro. \n  \nImage: Eunyoung Park\, “Woody Collage”
+URL:https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-16/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Eunyoung-Park-Woody-Collage-copy.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/yolo-county-library-craft-wednesdays/2026-12-16/"}
@@ -118,7 +237,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_317600948@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261216T170000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -145,6 +264,23 @@ LAST-MODIFIED:20261127T011257Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/live-music-at-carbonis-ristorante-2/2026-12-16/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261216T173000
+DTEND;TZID=America/Los_Angeles:20261216T203000
+DTSTAMP:20260813T194113Z
+CREATED:20260813T194113Z
+LAST-MODIFIED:20260813T194113Z
+UID:10014729-1797442200-1797453000@visityolo.com
+SUMMARY:Live Music at Carboni's Ristorante
+DESCRIPTION:Enjoy live music at Carboni’s Ristorante in Historic Downtown Winters. \nFor more information: https://www.hotelwinters.com/calendar/
+URL:https://visityolo.com/event/live-music-at-carbonis-ristorante-2/2026-12-16/
+LOCATION:Carboni’s Ristorante\, 316 Railroad Ave\, Winters\, CA\, 95694\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HWICarbonis-32-scaled.jpg
+ORGANIZER;CN="Hotel Winters":MAILTO:info@visityolo.com
+END:VEVENT
+BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/together-again-1960-2026-perspectives-from-uc-davis-fine-arts-collection/2026-12-17/"}
 X-SOURCE-ID:hatefreetogether
 X-SOURCE:Hate-Free Together
@@ -162,12 +298,63 @@ CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
 END:VEVENT
 BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-17/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261217T113000
+DTEND;TZID=America/Los_Angeles:20261217T170000
+DTSTAMP:20260928T180906Z
+CREATED:20260928T180906Z
+LAST-MODIFIED:20260928T180906Z
+UID:10014971-1797507000-1797526800@visityolo.com
+SUMMARY:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill
+DESCRIPTION:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill at Pence Gallery in Davis \nExhibit: October 9 – November 29\, 2026 \nReception: Friday\, October 9\, 6-9 PM (Free) \nArtist Talk: Sunday\, November 8\, 2-3:30 PM (Free) \n  \nInterdisciplinary artist Gioia Fonda has long collected colorful toys\, both for their intrinsic charm and as creative inspiration. As a student at California College of the Arts\, she arranged small collectibles into still-life compositions\, captured them on film\, and processed the photos at a local drugstore. Captivated by these arrangements\, her advisor\, Charlie Gill\, painted spare compositions based on her photographs—works that now hang alongside hers. For this exhibition\, Fonda has created a series of new paintings featuring similar arrangements of toys and found objects. She is also offering an opportunity for members of the public to exhibit their own small works on paper\, riffing on some of her recent photos. Artists may add to this display throughout the duration of the show.  \n  \nSponsored by the Pence Community Curatorial Fund. \n  \nImage: Gioia Fonda\, “Holding It Together”
+URL:https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-17/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Gioia-Fonda-Holding-It-Together-copy.jpeg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-17/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261217T113000
+DTEND;TZID=America/Los_Angeles:20261217T170000
+DTSTAMP:20261023T162643Z
+CREATED:20261023T162643Z
+LAST-MODIFIED:20261023T162643Z
+UID:10015361-1797507000-1797526800@visityolo.com
+SUMMARY:Pence Gallery Holiday Market
+DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
+URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-17/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-17/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261217T113000
+DTEND;TZID=America/Los_Angeles:20261217T170000
+DTSTAMP:20261105T204409Z
+CREATED:20261105T204409Z
+LAST-MODIFIED:20261105T204409Z
+UID:10015756-1797507000-1797526800@visityolo.com
+SUMMARY:Tiny Show at The Pence Gallery
+DESCRIPTION:Tiny Show at the Pence Gallery in Davis \nExhibit: December 5-30\, 2026 \nReception: Friday\, December 11\, 6-9 PM (Free) \n  \nThe Tiny Show returns to the Pence\, celebrating artists who have created work at a small scale. Continuing in the spirit of our last Tiny Show\, which was held in 2025\, this exhibit highlights the enormous talent behind tiny works of art. From pocket-size paintings to delicate sculptures\, every work of art encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. Participating artists include José Arenas\, Federica Armstrong\, Jody Barbuta\, Alaine Blase\, LeeAnne Chappell\, Manuel Fernando Rios\, Marsha Schindler\, Carrie Ziser\, and many others. \n  \nThis exhibit is sponsored by Joe & Haven DePietro. \n  \nImage: Eunyoung Park\, “Woody Collage”
+URL:https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-17/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Eunyoung-Park-Woody-Collage-copy.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 X-SOURCE-URLS:{"Meetup Mindful Embodied Spirituality": "https://www.meetup.com/mindful-embodied-spirituality/events/317613694/"}
 X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317613694@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T190000
 SUMMARY:Free Yoga Practice
@@ -223,6 +410,73 @@ CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
 END:VEVENT
 BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/sip-yolo-with-yolo-county-wines/2026-12-18/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261218T110000
+DTEND;TZID=America/Los_Angeles:20261218T180000
+DTSTAMP:20251117T171126Z
+CREATED:20251117T171126Z
+LAST-MODIFIED:20251117T171126Z
+UID:10013342-1797591600-1797616800@visityolo.com
+SUMMARY:Sip Yolo with Yolo County Wines
+DESCRIPTION:Discover the charm of Yolo County’s wine country this season by visiting our Yolo Wines wineries. From cozy tasting rooms to stunning vineyard views\, each tasting room offers award-winning wines\, hometown hospitality\, and wines perfect for gifting.  Gather your friends\, sip something new\, and make this season a little more delicious. \nVisit https://www.yolocountywines.com/events to see holiday winery events and to plan your wine trail! \n@berryessagapvineyards @collinadebella @elevationten @fjordoakwinery @greatbearvineyards @grindstonewines @heringerestates @juliettawinery @matchbookwines @sekahills @siltwineco @taberranch @turkovichwines  \n 
+URL:https://visityolo.com/event/sip-yolo-with-yolo-county-wines/2026-12-18/
+LOCATION:Yolo County Vineyard and Winery Association\, 13 winery locations!
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/yolo-county-wines.jpeg
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-18/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261218T113000
+DTEND;TZID=America/Los_Angeles:20261218T170000
+DTSTAMP:20260928T180906Z
+CREATED:20260928T180906Z
+LAST-MODIFIED:20260928T180906Z
+UID:10014972-1797593400-1797613200@visityolo.com
+SUMMARY:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill
+DESCRIPTION:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill at Pence Gallery in Davis \nExhibit: October 9 – November 29\, 2026 \nReception: Friday\, October 9\, 6-9 PM (Free) \nArtist Talk: Sunday\, November 8\, 2-3:30 PM (Free) \n  \nInterdisciplinary artist Gioia Fonda has long collected colorful toys\, both for their intrinsic charm and as creative inspiration. As a student at California College of the Arts\, she arranged small collectibles into still-life compositions\, captured them on film\, and processed the photos at a local drugstore. Captivated by these arrangements\, her advisor\, Charlie Gill\, painted spare compositions based on her photographs—works that now hang alongside hers. For this exhibition\, Fonda has created a series of new paintings featuring similar arrangements of toys and found objects. She is also offering an opportunity for members of the public to exhibit their own small works on paper\, riffing on some of her recent photos. Artists may add to this display throughout the duration of the show.  \n  \nSponsored by the Pence Community Curatorial Fund. \n  \nImage: Gioia Fonda\, “Holding It Together”
+URL:https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-18/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Gioia-Fonda-Holding-It-Together-copy.jpeg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-18/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261218T113000
+DTEND;TZID=America/Los_Angeles:20261218T170000
+DTSTAMP:20261023T162643Z
+CREATED:20261023T162643Z
+LAST-MODIFIED:20261023T162643Z
+UID:10015362-1797593400-1797613200@visityolo.com
+SUMMARY:Pence Gallery Holiday Market
+DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
+URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-18/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-18/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261218T113000
+DTEND;TZID=America/Los_Angeles:20261218T170000
+DTSTAMP:20261105T204409Z
+CREATED:20261105T204409Z
+LAST-MODIFIED:20261105T204409Z
+UID:10015757-1797593400-1797613200@visityolo.com
+SUMMARY:Tiny Show at The Pence Gallery
+DESCRIPTION:Tiny Show at the Pence Gallery in Davis \nExhibit: December 5-30\, 2026 \nReception: Friday\, December 11\, 6-9 PM (Free) \n  \nThe Tiny Show returns to the Pence\, celebrating artists who have created work at a small scale. Continuing in the spirit of our last Tiny Show\, which was held in 2025\, this exhibit highlights the enormous talent behind tiny works of art. From pocket-size paintings to delicate sculptures\, every work of art encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. Participating artists include José Arenas\, Federica Armstrong\, Jody Barbuta\, Alaine Blase\, LeeAnne Chappell\, Manuel Fernando Rios\, Marsha Schindler\, Carrie Ziser\, and many others. \n  \nThis exhibit is sponsored by Joe & Haven DePietro. \n  \nImage: Eunyoung Park\, “Woody Collage”
+URL:https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-18/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Eunyoung-Park-Woody-Collage-copy.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/yolo-county-library-english-conversation-group-2/2026-12-18/"}
 X-SOURCE-ID:hatefreetogether
 X-SOURCE:Hate-Free Together
@@ -237,6 +491,75 @@ DESCRIPTION:Practice speaking English with other learners in a relaxed and comfo
 URL:https://hatefreetogether.org/event/yolo-county-library-english-conversation-group-2/2026-12-18/
 LOCATION:Arthur F Turner Community Library\, 1212 Merkley Avenue\, West Sacramento\, CA\, 95691\, United States
 ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Arthur-F-Turner-Library.jpg
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/park-winters-presents-holiday-farm-dinner-concert-2/2026-12-18/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261218T163000
+DTEND;TZID=America/Los_Angeles:20261218T210000
+DTSTAMP:20260923T225543Z
+CREATED:20260923T225543Z
+LAST-MODIFIED:20260923T225543Z
+UID:10014907-1797611400-1797627600@visityolo.com
+SUMMARY:Park Winters Presents: Holiday Farm Dinner Concert
+DESCRIPTION:Celebrate the Festive season with Todd Murray’s rich\, velvety baritone in a dazzling live concert filled with beloved holiday classics\, swinging seasonal favorites\, and original songs. Heard regularly on SiriusXM’s Seriously Sinatra and hailed as “The Real Deal” and “Impeccable” by The New York Times\, Todd commands the stage with warmth\, wit\, and effortless style—delivering a festive evening of joyful surprises\, and plenty of Christmas cheer.
+URL:https://visityolo.com/event/park-winters-presents-holiday-farm-dinner-concert-2/2026-12-18/
+LOCATION:Park Winters\, Park Winters\, 27850 County Road 26 Winters\, CA 95694
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/DJI_0496-11.jpg
+ORGANIZER;CN="Park Winters":MAILTO:info@parkwinters.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/winters-open-mic/2026-12-18/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261218T180000
+DTEND;TZID=America/Los_Angeles:20261218T220000
+DTSTAMP:20261029T154535Z
+CREATED:20261029T154535Z
+LAST-MODIFIED:20261029T154535Z
+UID:10015735-1797616800-1797631200@visityolo.com
+SUMMARY:Winters Open Mic
+DESCRIPTION:Live musicians and poets ranging from new to well-seasoned performers. Come eat\, drink\, and enjoy local artists. Sign up to be on stage\, and become one of our supportive\, collaborative community members. \n\nFree entry\, donations encouraged\nAll ages welcome\nAll genres and instruments welcome\nSign-ups start at 5:30 PM\nEvent starts at 6:00 PM\nEveryone who signs up\, plays\nEach time slot is 10 minutes\, or 2 pieces\, whichever is shorter\nWhen time allows\, artists can sign up for a second time slot (once announced by the event leader)\nVolunteers needed! Contact wintersopenmic@gmail.com if interested in learning how to contributed\n\nWinters Open Mic is a 501(c)3 Non-profit organization with the simple mission of encouraging and providing space for performers to perform. \nFor any questions\, contact wintersopenmic@gmail.com
+URL:https://visityolo.com/event/winters-open-mic/2026-12-18/
+LOCATION:Winters Opera House\, 13 Main Street\, Winters\, 95694\, United States
+ATTACH;FMTTYPE=image/png:https://visityolo.com/wp-content/uploads/fb.png
+ORGANIZER;CN="Winters Open Mic":MAILTO:wintersopenmic@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visit Davis": "https://visitdavis.org/event/labrats-live-the-melon-ball/", "Visityolo Event": "https://visityolo.com/event/labrats-live-the-melon-ball/"}
+X-SOURCE-URLS:{"Visit Davis": "https://visitdavis.org/event/labrats-live-the-melon-ball/"}
+X-SOURCE-ID:visitdavis
+X-SOURCE:Visit Davis, Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261218T193000
+DTEND;TZID=America/Los_Angeles:20261218T213000
+DTSTAMP:20261213T180029Z
+CREATED:20261113T183033Z
+LAST-MODIFIED:20261213T180029Z
+UID:10003105-1797622200-1797629400@visitdavis.org
+SUMMARY:LabRats Live @ The Melon Ball
+DESCRIPTION:Your Favorite Rapper’s Favorite Band in Davis! \nLabRats is a dynamic group of multi-instrumentalists specializing in many forms of popular American music. A year after the band’s formation\, the band has proven itself to be an integral part of their hometown music scene. LabRats\, performing all over Sacramento and the Bay Area\, has their growing fanbase clamoring for more of their smooth yet psychedelic sounds. \nWebsite\nYouTube Channel \n“LabRats – an extremely versatile jazz/hip hop fusion band that is both a stand-alone act and a favored companion to vocalists and instrumentalists of all genres.”\n– Jennifer Reason\, Capadio \n$25 General Admission\nDoors open at 7:00pm\nCash or Venmo only at the door \n 
+URL:https://visitdavis.org/event/labrats-live-the-melon-ball/
+LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/LabRats_Web-76hhXi.jpg
+ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visit Davis": "https://visitdavis.org/event/davis-farmers-market-88/2026-12-19/", "Visityolo Event": "https://visityolo.com/event/davis-farmers-market-2/2026-12-19/"}
+X-SOURCE-URLS:{"Visit Davis": "https://visitdavis.org/event/davis-farmers-market-88/2026-12-19/"}
+X-SOURCE-ID:visitdavis
+X-SOURCE:Visit Davis, Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261219T080000
+DTEND;TZID=America/Los_Angeles:20261219T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002942-1797667200-1797685200@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2026-12-19/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
 END:VEVENT
 BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/together-again-1960-2026-perspectives-from-uc-davis-fine-arts-collection/2026-12-19/"}
@@ -256,42 +579,71 @@ CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
 END:VEVENT
 BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317635307/"}
-X-SOURCE-ID:meetup_mosaics
-X-SOURCE:Meetup: Mosaics
-UID:event_317635307@meetup.com
-SEQUENCE:1
-DTSTAMP:20261213T102219Z
-DTSTART;TZID=America/Los_Angeles:20261219T150000
-DTEND;TZID=America/Los_Angeles:20261219T160000
-SUMMARY:Mosaics Beginning Tai Chi
-DESCRIPTION:Intercultural Mosaics\n**Discover Intercultural Mosaics Hub 
- – Summer 2026!**\nJoin us for a vibrant and uplifting season of virtual 
- learning and community from **June 20 to August 29\, 2026**—all from the
-  comfort of your home on Zoom!\n**Zoom Link:** [https://zoom.us/j/58967646
- 3](https://zoom.us/j/589676463)\n**Bi-Weekly Friday Zoom Sessions** *(Ever
- y 2nd and 4th Friday)*\n• **4:00 PM** – Advanced Korean with Stephen\n
- • **5:00 PM** – Intermediate Conversational Chinese with Sam\n• **6:
- 00 PM** – Bible Study & Meditation Group with Stephen\n• **7:00 PM** 
- – Beginning Chinese with Jane\n**Weekly Saturday Zoom Sessions** (total 
- of 10 sessions)\n• **4:00 PM** – Beginning Spanish with Viviana\n• *
- *5:00 PM** – Beginning to Intermediate Korean with Stephen\n• **6:00 P
- M** – Beginning to Intermediate Japanese with Norio\n• **7:00 PM** –
-  English Learners Group with Linda & Chad\n___\n**Important Notes:**\n1. *
- *No Zoom sessions** on **July 3–4\, 2026** (Independence Day) and **Sept
- ember 4–5\, 2026** (Labor Day).\n2. All classes will be conducted **excl
- usively via Zoom** during the summer session.\n3. **Return to In-Person Me
- etings:**\nWe will resume our **regular in-person gatherings on September 
- 12\, 2026** at the **2nd floor rooms of Phoenix Hall\, Davis Community Chu
- rch**.\nFor more information about Intercultural Mosaics classes and activ
- ities\, visit [www.nextg.org](http://www.nextg.org/) or contact Dr. Stephe
- n Moon at 916-217-5470\nor email to: [catalyst@nextg.org](mailto:catalyst@
- nextg.org). Thank you!
-URL;VALUE=URI:https://www.meetup.com/mosaics/events/317635307/
-STATUS:CONFIRMED
-CREATED:20261129T231635Z
-LAST-MODIFIED:20261129T231635Z
-CLASS:PUBLIC
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/sip-yolo-with-yolo-county-wines/2026-12-19/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T180000
+DTSTAMP:20251117T171126Z
+CREATED:20251117T171126Z
+LAST-MODIFIED:20251117T171126Z
+UID:10013343-1797678000-1797703200@visityolo.com
+SUMMARY:Sip Yolo with Yolo County Wines
+DESCRIPTION:Discover the charm of Yolo County’s wine country this season by visiting our Yolo Wines wineries. From cozy tasting rooms to stunning vineyard views\, each tasting room offers award-winning wines\, hometown hospitality\, and wines perfect for gifting.  Gather your friends\, sip something new\, and make this season a little more delicious. \nVisit https://www.yolocountywines.com/events to see holiday winery events and to plan your wine trail! \n@berryessagapvineyards @collinadebella @elevationten @fjordoakwinery @greatbearvineyards @grindstonewines @heringerestates @juliettawinery @matchbookwines @sekahills @siltwineco @taberranch @turkovichwines  \n 
+URL:https://visityolo.com/event/sip-yolo-with-yolo-county-wines/2026-12-19/
+LOCATION:Yolo County Vineyard and Winery Association\, 13 winery locations!
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/yolo-county-wines.jpeg
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-19/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261219T113000
+DTEND;TZID=America/Los_Angeles:20261219T170000
+DTSTAMP:20260928T180906Z
+CREATED:20260928T180906Z
+LAST-MODIFIED:20260928T180906Z
+UID:10014973-1797679800-1797699600@visityolo.com
+SUMMARY:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill
+DESCRIPTION:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill at Pence Gallery in Davis \nExhibit: October 9 – November 29\, 2026 \nReception: Friday\, October 9\, 6-9 PM (Free) \nArtist Talk: Sunday\, November 8\, 2-3:30 PM (Free) \n  \nInterdisciplinary artist Gioia Fonda has long collected colorful toys\, both for their intrinsic charm and as creative inspiration. As a student at California College of the Arts\, she arranged small collectibles into still-life compositions\, captured them on film\, and processed the photos at a local drugstore. Captivated by these arrangements\, her advisor\, Charlie Gill\, painted spare compositions based on her photographs—works that now hang alongside hers. For this exhibition\, Fonda has created a series of new paintings featuring similar arrangements of toys and found objects. She is also offering an opportunity for members of the public to exhibit their own small works on paper\, riffing on some of her recent photos. Artists may add to this display throughout the duration of the show.  \n  \nSponsored by the Pence Community Curatorial Fund. \n  \nImage: Gioia Fonda\, “Holding It Together”
+URL:https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-19/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Gioia-Fonda-Holding-It-Together-copy.jpeg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-19/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261219T113000
+DTEND;TZID=America/Los_Angeles:20261219T170000
+DTSTAMP:20261023T162643Z
+CREATED:20261023T162643Z
+LAST-MODIFIED:20261023T162643Z
+UID:10015363-1797679800-1797699600@visityolo.com
+SUMMARY:Pence Gallery Holiday Market
+DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
+URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-19/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-19/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261219T113000
+DTEND;TZID=America/Los_Angeles:20261219T170000
+DTSTAMP:20261105T204409Z
+CREATED:20261105T204409Z
+LAST-MODIFIED:20261105T204409Z
+UID:10015758-1797679800-1797699600@visityolo.com
+SUMMARY:Tiny Show at The Pence Gallery
+DESCRIPTION:Tiny Show at the Pence Gallery in Davis \nExhibit: December 5-30\, 2026 \nReception: Friday\, December 11\, 6-9 PM (Free) \n  \nThe Tiny Show returns to the Pence\, celebrating artists who have created work at a small scale. Continuing in the spirit of our last Tiny Show\, which was held in 2025\, this exhibit highlights the enormous talent behind tiny works of art. From pocket-size paintings to delicate sculptures\, every work of art encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. Participating artists include José Arenas\, Federica Armstrong\, Jody Barbuta\, Alaine Blase\, LeeAnne Chappell\, Manuel Fernando Rios\, Marsha Schindler\, Carrie Ziser\, and many others. \n  \nThis exhibit is sponsored by Joe & Haven DePietro. \n  \nImage: Eunyoung Park\, “Woody Collage”
+URL:https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-19/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Eunyoung-Park-Woody-Collage-copy.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
 END:VEVENT
 BEGIN:VEVENT
 X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317635915/"}
@@ -299,36 +651,91 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317635915@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102219Z
+DTSTAMP:20261214T110616Z
 DTSTART;TZID=America/Los_Angeles:20261219T160000
 DTEND;TZID=America/Los_Angeles:20261219T170000
-SUMMARY:Mosaics Beginning Mandarin Chinese in Person
-DESCRIPTION:Intercultural Mosaics\n**Discover Intercultural Mosaics Hub 
- – Summer 2026!**\nJoin us for a vibrant and uplifting season of virtual 
- learning and community from **June 20 to August 29\, 2026**—all from the
-  comfort of your home on Zoom!\n**Zoom Link:** [https://zoom.us/j/58967646
- 3](https://zoom.us/j/589676463)\n**Bi-Weekly Friday Zoom Sessions** *(Ever
- y 2nd and 4th Friday)*\n• **4:00 PM** – Advanced Korean with Stephen\n
- • **5:00 PM** – Intermediate Conversational Chinese with Sam\n• **6:
- 00 PM** – Bible Study & Meditation Group with Stephen\n• **7:00 PM** 
- – Beginning Chinese with Jane\n**Weekly Saturday Zoom Sessions** (total 
- of 10 sessions)\n• **4:00 PM** – Beginning Spanish with Viviana\n• *
- *5:00 PM** – Beginning to Intermediate Korean with Stephen\n• **6:00 P
- M** – Beginning to Intermediate Japanese with Norio\n• **7:00 PM** –
-  English Learners Group with Linda & Chad\n___\n**Important Notes:**\n1. *
- *No Zoom sessions** on **July 3–4\, 2026** (Independence Day) and **Sept
- ember 4–5\, 2026** (Labor Day).\n2. All classes will be conducted **excl
- usively via Zoom** during the summer session.\n3. **Return to In-Person Me
- etings:**\nWe will resume our **regular in-person gatherings on September 
- 12\, 2026** at the **2nd floor rooms of Phoenix Hall\, Davis Community Chu
- rch**.\nFor more information about Intercultural Mosaics classes and activ
- ities\, visit [www.nextg.org](http://www.nextg.org/) or contact Dr. Stephe
- n Moon at 916-217-5470\nor email to: [catalyst@nextg.org](mailto:catalyst@
- nextg.org). Thank you!
+SUMMARY:Mosaics Beginning Mandarin Chinese Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
 URL;VALUE=URI:https://www.meetup.com/mosaics/events/317635915/
 STATUS:CONFIRMED
 CREATED:20261130T001735Z
 LAST-MODIFIED:20261130T001735Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/park-winters-presents-holiday-farm-dinner-concert-2/2026-12-19/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261219T163000
+DTEND;TZID=America/Los_Angeles:20261219T210000
+DTSTAMP:20260923T225543Z
+CREATED:20260923T225543Z
+LAST-MODIFIED:20260923T225543Z
+UID:10014908-1797697800-1797714000@visityolo.com
+SUMMARY:Park Winters Presents: Holiday Farm Dinner Concert
+DESCRIPTION:Celebrate the Festive season with Todd Murray’s rich\, velvety baritone in a dazzling live concert filled with beloved holiday classics\, swinging seasonal favorites\, and original songs. Heard regularly on SiriusXM’s Seriously Sinatra and hailed as “The Real Deal” and “Impeccable” by The New York Times\, Todd commands the stage with warmth\, wit\, and effortless style—delivering a festive evening of joyful surprises\, and plenty of Christmas cheer.
+URL:https://visityolo.com/event/park-winters-presents-holiday-farm-dinner-concert-2/2026-12-19/
+LOCATION:Park Winters\, Park Winters\, 27850 County Road 26 Winters\, CA 95694
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/DJI_0496-11.jpg
+ORGANIZER;CN="Park Winters":MAILTO:info@parkwinters.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317636613/"}
+X-SOURCE-ID:meetup_mosaics
+X-SOURCE:Meetup: Mosaics
+UID:event_317636613@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20261219T170000
+DTEND;TZID=America/Los_Angeles:20261219T180000
+SUMMARY:Mosaics Beginning Spanish Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/mosaics/events/317636613/
+STATUS:CONFIRMED
+CREATED:20261130T012322Z
+LAST-MODIFIED:20261130T012322Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
@@ -337,12 +744,32 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317636045@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102219Z
-DTSTART;TZID=America/Los_Angeles:20261219T160000
-DTEND;TZID=America/Los_Angeles:20261219T170000
-SUMMARY:Mosaics Beginning Japanese in Person
-DESCRIPTION:Intercultural Mosaics\nhttps://nextg.org/mosaics-spring-into-e
- arly-summer-classes/
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20261219T180000
+DTEND;TZID=America/Los_Angeles:20261219T190000
+SUMMARY:Mosaics Beginning Japanese Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
 URL;VALUE=URI:https://www.meetup.com/mosaics/events/317636045/
 STATUS:CONFIRMED
 CREATED:20261130T001912Z
@@ -350,160 +777,142 @@ LAST-MODIFIED:20261130T001912Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/317636614/"}
-X-SOURCE-ID:meetup_intercultural_mosaics
-X-SOURCE:Meetup Intercultural Mosaics
-UID:event_317636614@meetup.com
-SEQUENCE:1
-DTSTAMP:20261213T102219Z
-DTSTART;TZID=America/Los_Angeles:20261219T170000
-DTEND;TZID=America/Los_Angeles:20261219T180000
-SUMMARY:Mosaics Acoustic Guitar & Singing Group
-DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n**Discover Inte
- rcultural Mosaics Hub – Summer 2026!**\nJoin us for a vibrant and uplift
- ing season of virtual learning and community from **June 20 to August 29\,
-  2026**—all from the comfort of your home on Zoom!\n**Zoom Link:** [http
- s://zoom.us/j/589676463](https://zoom.us/j/589676463)\n**Bi-Weekly Friday 
- Zoom Sessions** *(Every 2nd and 4th Friday)*\n• **4:00 PM** – Advanced
-  Korean with Stephen\n• **5:00 PM** – Intermediate Conversational Chin
- ese with Sam\n• **6:00 PM** – Bible Study & Meditation Group with Step
- hen\n• **7:00 PM** – Beginning Chinese with Jane\n**Weekly Saturday Zo
- om Sessions** (total of 10 sessions)\n• **4:00 PM** – Beginning Spanis
- h with Viviana\n• **5:00 PM** – Beginning to Intermediate Korean with 
- Stephen\n• **6:00 PM** – Beginning to Intermediate Japanese with Norio
- \n• **7:00 PM** – English Learners Group with Linda & Chad\n___\n**Imp
- ortant Notes:**\n1. **No Zoom sessions** on **July 3–4\, 2026** (Indepen
- dence Day) and **September 4–5\, 2026** (Labor Day).\n2. All classes wil
- l be conducted **exclusively via Zoom** during the summer session.\n3. **R
- eturn to In-Person Meetings:**\nWe will resume our **regular in-person gat
- herings on September 12\, 2026** at the **2nd floor rooms of Phoenix Hall\
- , Davis Community Church**.\nFor more information about Intercultural Mosa
- ics classes and activities\, visit [www.nextg.org](http://www.nextg.org/) 
- or contact Dr. Stephen Moon at 916-217-5470\nor email to: [catalyst@nextg.
- org](mailto:catalyst@nextg.org). Thank you!
-URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/31763661
- 4/
-STATUS:CONFIRMED
-CREATED:20261130T012323Z
-LAST-MODIFIED:20261130T012323Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317636613/"}
+X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317818946/"}
 X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
-UID:event_317636613@meetup.com
+UID:event_317818946@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102219Z
-DTSTART;TZID=America/Los_Angeles:20261219T170000
-DTEND;TZID=America/Los_Angeles:20261219T180000
-SUMMARY:Mosaics Beginning Spanish in Person
-DESCRIPTION:Intercultural Mosaics\n**Discover Intercultural Mosaics Hub 
- – Summer 2026!**\nJoin us for a vibrant and uplifting season of virtual 
- learning and community from **June 20 to August 29\, 2026**—all from the
-  comfort of your home on Zoom!\n**Zoom Link:** [https://zoom.us/j/58967646
- 3](https://zoom.us/j/589676463)\n**Bi-Weekly Friday Zoom Sessions** *(Ever
- y 2nd and 4th Friday)*\n• **4:00 PM** – Advanced Korean with Stephen\n
- • **5:00 PM** – Intermediate Conversational Chinese with Sam\n• **6:
- 00 PM** – Bible Study & Meditation Group with Stephen\n• **7:00 PM** 
- – Beginning Chinese with Jane\n**Weekly Saturday Zoom Sessions** (total 
- of 10 sessions)\n• **4:00 PM** – Beginning Spanish with Viviana\n• *
- *5:00 PM** – Beginning to Intermediate Korean with Stephen\n• **6:00 P
- M** – Beginning to Intermediate Japanese with Norio\n• **7:00 PM** –
-  English Learners Group with Linda & Chad\n___\n**Important Notes:**\n1. *
- *No Zoom sessions** on **July 3–4\, 2026** (Independence Day) and **Sept
- ember 4–5\, 2026** (Labor Day).\n2. All classes will be conducted **excl
- usively via Zoom** during the summer session.\n3. **Return to In-Person Me
- etings:**\nWe will resume our **regular in-person gatherings on September 
- 12\, 2026** at the **2nd floor rooms of Phoenix Hall\, Davis Community Chu
- rch**.\nFor more information about Intercultural Mosaics classes and activ
- ities\, visit [www.nextg.org](http://www.nextg.org/) or contact Dr. Stephe
- n Moon at 916-217-5470\nor email to: [catalyst@nextg.org](mailto:catalyst@
- nextg.org). Thank you!
-URL;VALUE=URI:https://www.meetup.com/mosaics/events/317636613/
-STATUS:CONFIRMED
-CREATED:20261130T012322Z
-LAST-MODIFIED:20261130T012322Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/317637273/", "Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317637272/"}
-X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/317637273/"}
-X-SOURCE-ID:meetup_intercultural_mosaics
-X-SOURCE:Meetup Intercultural Mosaics, Meetup: Mosaics
-UID:event_317637273@meetup.com
-SEQUENCE:1
-DTSTAMP:20261213T102219Z
-DTSTART;TZID=America/Los_Angeles:20261219T180000
-DTEND;TZID=America/Los_Angeles:20261219T190000
-SUMMARY:Mosaics Intercultural Dinner Fellowship
-DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n**Discover Inte
- rcultural Mosaics Hub – Summer 2026!**\nJoin us for a vibrant and uplift
- ing season of virtual learning and community from **June 20 to August 29\,
-  2026**—all from the comfort of your home on Zoom!\n**Zoom Link:** [http
- s://zoom.us/j/589676463](https://zoom.us/j/589676463)\n**Bi-Weekly Friday 
- Zoom Sessions** *(Every 2nd and 4th Friday)*\n• **4:00 PM** – Advanced
-  Korean with Stephen\n• **5:00 PM** – Intermediate Conversational Chin
- ese with Sam\n• **6:00 PM** – Bible Study & Meditation Group with Step
- hen\n• **7:00 PM** – Beginning Chinese with Jane\n**Weekly Saturday Zo
- om Sessions** (total of 10 sessions)\n• **4:00 PM** – Beginning Spanis
- h with Viviana\n• **5:00 PM** – Beginning to Intermediate Korean with 
- Stephen\n• **6:00 PM** – Beginning to Intermediate Japanese with Norio
- \n• **7:00 PM** – English Learners Group with Linda & Chad\n___\n**Imp
- ortant Notes:**\n1. **No Zoom sessions** on **July 3–4\, 2026** (Indepen
- dence Day) and **September 4–5\, 2026** (Labor Day).\n2. All classes wil
- l be conducted **exclusively via Zoom** during the summer session.\n3. **R
- eturn to In-Person Meetings:**\nWe will resume our **regular in-person gat
- herings on September 12\, 2026** at the **2nd floor rooms of Phoenix Hall\
- , Davis Community Church**.\nFor more information about Intercultural Mosa
- ics classes and activities\, visit [www.nextg.org](http://www.nextg.org/) 
- or contact Dr. Stephen Moon at 916-217-5470\nor email to: [catalyst@nextg.
- org](mailto:catalyst@nextg.org). Thank you!
-URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/31763727
- 3/
-STATUS:CONFIRMED
-CREATED:20261130T022508Z
-LAST-MODIFIED:20261130T022508Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/317638265/"}
-X-SOURCE-ID:meetup_intercultural_mosaics
-X-SOURCE:Meetup Intercultural Mosaics
-UID:event_317638265@meetup.com
-SEQUENCE:1
-DTSTAMP:20261213T102219Z
+DTSTAMP:20261214T110616Z
 DTSTART;TZID=America/Los_Angeles:20261219T190000
 DTEND;TZID=America/Los_Angeles:20261219T200000
-SUMMARY:Mosaics Water & Acrylic Painting
-DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n**Discover Inte
- rcultural Mosaics Hub – Summer 2026!**\nJoin us for a vibrant and uplift
- ing season of virtual learning and community from **June 20 to August 29\,
-  2026**—all from the comfort of your home on Zoom!\n**Zoom Link:** [http
- s://zoom.us/j/589676463](https://zoom.us/j/589676463)\n**Bi-Weekly Friday 
- Zoom Sessions** *(Every 2nd and 4th Friday)*\n• **4:00 PM** – Advanced
-  Korean with Stephen\n• **5:00 PM** – Intermediate Conversational Chin
- ese with Sam\n• **6:00 PM** – Bible Study & Meditation Group with Step
- hen\n• **7:00 PM** – Beginning Chinese with Jane\n**Weekly Saturday Zo
- om Sessions** (total of 10 sessions)\n• **4:00 PM** – Beginning Spanis
- h with Viviana\n• **5:00 PM** – Beginning to Intermediate Korean with 
- Stephen\n• **6:00 PM** – Beginning to Intermediate Japanese with Norio
- \n• **7:00 PM** – English Learners Group with Linda & Chad\n___\n**Imp
- ortant Notes:**\n1. **No Zoom sessions** on **July 3–4\, 2026** (Indepen
- dence Day) and **September 4–5\, 2026** (Labor Day).\n2. All classes wil
- l be conducted **exclusively via Zoom** during the summer session.\n3. **R
- eturn to In-Person Meetings:**\nWe will resume our **regular in-person gat
- herings on September 12\, 2026** at the **2nd floor rooms of Phoenix Hall\
- , Davis Community Church**.\nFor more information about Intercultural Mosa
- ics classes and activities\, visit [www.nextg.org](http://www.nextg.org/) 
- or contact Dr. Stephen Moon at 916-217-5470\nor email to: [catalyst@nextg.
- org](mailto:catalyst@nextg.org). Thank you!
-URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/31763826
- 5/
+SUMMARY:Mosaics English Learners Group Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/mosaics/events/317818946/
 STATUS:CONFIRMED
-CREATED:20261130T032131Z
-LAST-MODIFIED:20261130T032131Z
+CREATED:20261214T041540Z
+LAST-MODIFIED:20261214T041540Z
 CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/sip-yolo-with-yolo-county-wines/2026-12-20/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261220T110000
+DTEND;TZID=America/Los_Angeles:20261220T180000
+DTSTAMP:20251117T171126Z
+CREATED:20251117T171126Z
+LAST-MODIFIED:20251117T171126Z
+UID:10013344-1797764400-1797789600@visityolo.com
+SUMMARY:Sip Yolo with Yolo County Wines
+DESCRIPTION:Discover the charm of Yolo County’s wine country this season by visiting our Yolo Wines wineries. From cozy tasting rooms to stunning vineyard views\, each tasting room offers award-winning wines\, hometown hospitality\, and wines perfect for gifting.  Gather your friends\, sip something new\, and make this season a little more delicious. \nVisit https://www.yolocountywines.com/events to see holiday winery events and to plan your wine trail! \n@berryessagapvineyards @collinadebella @elevationten @fjordoakwinery @greatbearvineyards @grindstonewines @heringerestates @juliettawinery @matchbookwines @sekahills @siltwineco @taberranch @turkovichwines  \n 
+URL:https://visityolo.com/event/sip-yolo-with-yolo-county-wines/2026-12-20/
+LOCATION:Yolo County Vineyard and Winery Association\, 13 winery locations!
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/yolo-county-wines.jpeg
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-20/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261220T113000
+DTEND;TZID=America/Los_Angeles:20261220T170000
+DTSTAMP:20260928T180906Z
+CREATED:20260928T180906Z
+LAST-MODIFIED:20260928T180906Z
+UID:10014974-1797766200-1797786000@visityolo.com
+SUMMARY:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill
+DESCRIPTION:Portraits of Things: Paintings by Gioia Fonda and Charlie Gill at Pence Gallery in Davis \nExhibit: October 9 – November 29\, 2026 \nReception: Friday\, October 9\, 6-9 PM (Free) \nArtist Talk: Sunday\, November 8\, 2-3:30 PM (Free) \n  \nInterdisciplinary artist Gioia Fonda has long collected colorful toys\, both for their intrinsic charm and as creative inspiration. As a student at California College of the Arts\, she arranged small collectibles into still-life compositions\, captured them on film\, and processed the photos at a local drugstore. Captivated by these arrangements\, her advisor\, Charlie Gill\, painted spare compositions based on her photographs—works that now hang alongside hers. For this exhibition\, Fonda has created a series of new paintings featuring similar arrangements of toys and found objects. She is also offering an opportunity for members of the public to exhibit their own small works on paper\, riffing on some of her recent photos. Artists may add to this display throughout the duration of the show.  \n  \nSponsored by the Pence Community Curatorial Fund. \n  \nImage: Gioia Fonda\, “Holding It Together”
+URL:https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-20/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Gioia-Fonda-Holding-It-Together-copy.jpeg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-20/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261220T113000
+DTEND;TZID=America/Los_Angeles:20261220T170000
+DTSTAMP:20261023T162643Z
+CREATED:20261023T162643Z
+LAST-MODIFIED:20261023T162643Z
+UID:10015364-1797766200-1797786000@visityolo.com
+SUMMARY:Pence Gallery Holiday Market
+DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
+URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-20/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-20/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261220T113000
+DTEND;TZID=America/Los_Angeles:20261220T170000
+DTSTAMP:20261105T204409Z
+CREATED:20261105T204409Z
+LAST-MODIFIED:20261105T204409Z
+UID:10015759-1797766200-1797786000@visityolo.com
+SUMMARY:Tiny Show at The Pence Gallery
+DESCRIPTION:Tiny Show at the Pence Gallery in Davis \nExhibit: December 5-30\, 2026 \nReception: Friday\, December 11\, 6-9 PM (Free) \n  \nThe Tiny Show returns to the Pence\, celebrating artists who have created work at a small scale. Continuing in the spirit of our last Tiny Show\, which was held in 2025\, this exhibit highlights the enormous talent behind tiny works of art. From pocket-size paintings to delicate sculptures\, every work of art encourages the viewer to take the time to look closer and discover the incredible details and imagination of small-scale artistry. Participating artists include José Arenas\, Federica Armstrong\, Jody Barbuta\, Alaine Blase\, LeeAnne Chappell\, Manuel Fernando Rios\, Marsha Schindler\, Carrie Ziser\, and many others. \n  \nThis exhibit is sponsored by Joe & Haven DePietro. \n  \nImage: Eunyoung Park\, “Woody Collage”
+URL:https://visityolo.com/event/tiny-show-at-the-pence-gallery/2026-12-20/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/Eunyoung-Park-Woody-Collage-copy.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/park-winters-presents-branden-and-james-with-special-guest-effie-passero/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261220T163000
+DTEND;TZID=America/Los_Angeles:20261220T210000
+DTSTAMP:20261105T225407Z
+CREATED:20261105T225407Z
+LAST-MODIFIED:20261105T225407Z
+UID:10016091-1797784200-1797800400@visityolo.com
+SUMMARY:Park Winters Presents: Branden and James with special guest Effie Passero
+DESCRIPTION:Park Winters Presents: Branden and James! You are invited to join us for an intimate concert featuring the acclaimed duo with special guest Effie Passero. Enjoy a Holiday curated performance in our intimate Event Barn\, perfectly decorated for the season! Your experience will include cocktail hour starting at 4:30\, followed by a multi-course Farm Dinner at 6 – Music starts at 7:30pm!\n*tickets are non-refundable \nFor tickets and more info: https://www.parkwinters.com/concerts
+URL:https://visityolo.com/event/park-winters-presents-branden-and-james-with-special-guest-effie-passero/
+LOCATION:Park Winters\, Park Winters\, 27850 County Road 26 Winters\, CA 95694
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/IMG_0035.jpeg
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/live-music-at-carbonis-ristorante-2/2026-12-20/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261220T173000
+DTEND;TZID=America/Los_Angeles:20261220T203000
+DTSTAMP:20260813T194113Z
+CREATED:20260813T194113Z
+LAST-MODIFIED:20260813T194113Z
+UID:10014730-1797787800-1797798600@visityolo.com
+SUMMARY:Live Music at Carboni's Ristorante
+DESCRIPTION:Enjoy live music at Carboni’s Ristorante in Historic Downtown Winters. \nFor more information: https://www.hotelwinters.com/calendar/
+URL:https://visityolo.com/event/live-music-at-carbonis-ristorante-2/2026-12-20/
+LOCATION:Carboni’s Ristorante\, 316 Railroad Ave\, Winters\, CA\, 95694\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HWICarbonis-32-scaled.jpg
+ORGANIZER;CN="Hotel Winters":MAILTO:info@visityolo.com
 END:VEVENT
 BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/mary-l-stephens-davis-library-english-conversation-group/2026-12-21/"}
@@ -527,7 +936,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317666720@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261221T180000
 DTEND;TZID=America/Los_Angeles:20261221T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -559,7 +968,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317675459@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261222T100000
 DTEND;TZID=America/Los_Angeles:20261222T110000
 SUMMARY:Gentle yoga
@@ -650,7 +1059,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317710090@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261224T180000
 DTEND;TZID=America/Los_Angeles:20261224T190000
 SUMMARY:Free Yoga Practice
@@ -754,6 +1163,22 @@ CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Kwanzaa.png
 END:VEVENT
 BEGIN:VEVENT
+X-SOURCE-URLS:{"Visit Davis": "https://visitdavis.org/event/davis-farmers-market-88/2026-12-26/"}
+X-SOURCE-ID:visitdavis
+X-SOURCE:Visit Davis
+DTSTART;TZID=America/Los_Angeles:20261226T080000
+DTEND;TZID=America/Los_Angeles:20261226T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002943-1798272000-1798290000@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2026-12-26/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/together-again-1960-2026-perspectives-from-uc-davis-fine-arts-collection/2026-12-26/"}
 X-SOURCE-ID:hatefreetogether
 X-SOURCE:Hate-Free Together
@@ -771,21 +1196,41 @@ CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
 END:VEVENT
 BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317729957/"}
+X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/wkxjcvyjcqbjc/"}
 X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
-UID:event_317729957@meetup.com
+UID:event_wkxjcvyjcqbjc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102219Z
+DTSTAMP:20261214T110616Z
 DTSTART;TZID=America/Los_Angeles:20261226T160000
 DTEND;TZID=America/Los_Angeles:20261226T170000
-SUMMARY:Mosaics Beginning Japanese in Person
-DESCRIPTION:Intercultural Mosaics\nhttps://nextg.org/mosaics-spring-into-e
- arly-summer-classes/
-URL;VALUE=URI:https://www.meetup.com/mosaics/events/317729957/
+SUMMARY:Mosaics Beginning Mandarin Chinese Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/mosaics/events/wkxjcvyjcqbjc/
 STATUS:CONFIRMED
-CREATED:20261207T003009Z
-LAST-MODIFIED:20261207T003009Z
+CREATED:20261213T195423Z
+LAST-MODIFIED:20261213T195423Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
@@ -794,36 +1239,112 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317730262@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102219Z
+DTSTAMP:20261214T110616Z
 DTSTART;TZID=America/Los_Angeles:20261226T170000
 DTEND;TZID=America/Los_Angeles:20261226T180000
-SUMMARY:Mosaics Beginning Spanish in Person
-DESCRIPTION:Intercultural Mosaics\n**Discover Intercultural Mosaics Hub 
- – Summer 2026!**\nJoin us for a vibrant and uplifting season of virtual 
- learning and community from **June 20 to August 29\, 2026**—all from the
-  comfort of your home on Zoom!\n**Zoom Link:** [https://zoom.us/j/58967646
- 3](https://zoom.us/j/589676463)\n**Bi-Weekly Friday Zoom Sessions** *(Ever
- y 2nd and 4th Friday)*\n• **4:00 PM** – Advanced Korean with Stephen\n
- • **5:00 PM** – Intermediate Conversational Chinese with Sam\n• **6:
- 00 PM** – Bible Study & Meditation Group with Stephen\n• **7:00 PM** 
- – Beginning Chinese with Jane\n**Weekly Saturday Zoom Sessions** (total 
- of 10 sessions)\n• **4:00 PM** – Beginning Spanish with Viviana\n• *
- *5:00 PM** – Beginning to Intermediate Korean with Stephen\n• **6:00 P
- M** – Beginning to Intermediate Japanese with Norio\n• **7:00 PM** –
-  English Learners Group with Linda & Chad\n___\n**Important Notes:**\n1. *
- *No Zoom sessions** on **July 3–4\, 2026** (Independence Day) and **Sept
- ember 4–5\, 2026** (Labor Day).\n2. All classes will be conducted **excl
- usively via Zoom** during the summer session.\n3. **Return to In-Person Me
- etings:**\nWe will resume our **regular in-person gatherings on September 
- 12\, 2026** at the **2nd floor rooms of Phoenix Hall\, Davis Community Chu
- rch**.\nFor more information about Intercultural Mosaics classes and activ
- ities\, visit [www.nextg.org](http://www.nextg.org/) or contact Dr. Stephe
- n Moon at 916-217-5470\nor email to: [catalyst@nextg.org](mailto:catalyst@
- nextg.org). Thank you!
+SUMMARY:Mosaics Beginning Spanish Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
 URL;VALUE=URI:https://www.meetup.com/mosaics/events/317730262/
 STATUS:CONFIRMED
 CREATED:20261207T010707Z
 LAST-MODIFIED:20261207T010707Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317729957/"}
+X-SOURCE-ID:meetup_mosaics
+X-SOURCE:Meetup: Mosaics
+UID:event_317729957@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20261226T180000
+DTEND;TZID=America/Los_Angeles:20261226T190000
+SUMMARY:Mosaics Beginning Japanese Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/mosaics/events/317729957/
+STATUS:CONFIRMED
+CREATED:20261207T003009Z
+LAST-MODIFIED:20261207T003009Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/lkxjcvyjcqbjc/"}
+X-SOURCE-ID:meetup_mosaics
+X-SOURCE:Meetup: Mosaics
+UID:event_lkxjcvyjcqbjc@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20261226T190000
+DTEND;TZID=America/Los_Angeles:20261226T200000
+SUMMARY:Mosaics English Learners Group Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/mosaics/events/lkxjcvyjcqbjc/
+STATUS:CONFIRMED
+CREATED:20261213T195147Z
+LAST-MODIFIED:20261213T195147Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
@@ -848,7 +1369,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317741355@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261228T180000
 DTEND;TZID=America/Los_Angeles:20261228T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -880,7 +1401,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317764646@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261229T100000
 DTEND;TZID=America/Los_Angeles:20261229T110000
 SUMMARY:Gentle yoga
@@ -938,7 +1459,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_317783493@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261230T170000
 DTEND;TZID=America/Los_Angeles:20261230T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -987,7 +1508,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317796332@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20261231T180000
 DTEND;TZID=America/Los_Angeles:20261231T190000
 SUMMARY:Free Yoga Practice
@@ -1057,59 +1578,79 @@ LOCATION:Arthur F Turner Community Library\, 1212 Merkley Avenue\, West Sacramen
 ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Arthur-F-Turner-Library.jpg
 END:VEVENT
 BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/gptsbvykccbdb/"}
+X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317816757/"}
 X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
-UID:event_gptsbvykccbdb@meetup.com
+UID:event_317816757@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102219Z
+DTSTAMP:20261214T110616Z
 DTSTART;TZID=America/Los_Angeles:20270102T160000
 DTEND;TZID=America/Los_Angeles:20270102T170000
-SUMMARY:Mosaics Beginning Japanese in Person
-DESCRIPTION:Intercultural Mosaics\nhttps://nextg.org/mosaics-spring-into-e
- arly-summer-classes/
-URL;VALUE=URI:https://www.meetup.com/mosaics/events/gptsbvykccbdb/
+SUMMARY:Mosaics Beginning Mandarin Chinese Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/mosaics/events/317816757/
 STATUS:CONFIRMED
-CREATED:20261024T003928Z
-LAST-MODIFIED:20261024T003928Z
+CREATED:20261214T002453Z
+LAST-MODIFIED:20261214T002453Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/jlccbvykccbdb/"}
+X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/317817371/"}
 X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
-UID:event_jlccbvykccbdb@meetup.com
+UID:event_317817371@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102219Z
+DTSTAMP:20261214T110616Z
 DTSTART;TZID=America/Los_Angeles:20270102T170000
 DTEND;TZID=America/Los_Angeles:20270102T180000
-SUMMARY:Mosaics Beginning Spanish in Person
-DESCRIPTION:Intercultural Mosaics\n**Discover Intercultural Mosaics Hub 
- – Summer 2026!**\nJoin us for a vibrant and uplifting season of virtual 
- learning and community from **June 20 to August 29\, 2026**—all from the
-  comfort of your home on Zoom!\n**Zoom Link:** [https://zoom.us/j/58967646
- 3](https://zoom.us/j/589676463)\n**Bi-Weekly Friday Zoom Sessions** *(Ever
- y 2nd and 4th Friday)*\n• **4:00 PM** – Advanced Korean with Stephen\n
- • **5:00 PM** – Intermediate Conversational Chinese with Sam\n• **6:
- 00 PM** – Bible Study & Meditation Group with Stephen\n• **7:00 PM** 
- – Beginning Chinese with Jane\n**Weekly Saturday Zoom Sessions** (total 
- of 10 sessions)\n• **4:00 PM** – Beginning Spanish with Viviana\n• *
- *5:00 PM** – Beginning to Intermediate Korean with Stephen\n• **6:00 P
- M** – Beginning to Intermediate Japanese with Norio\n• **7:00 PM** –
-  English Learners Group with Linda & Chad\n___\n**Important Notes:**\n1. *
- *No Zoom sessions** on **July 3–4\, 2026** (Independence Day) and **Sept
- ember 4–5\, 2026** (Labor Day).\n2. All classes will be conducted **excl
- usively via Zoom** during the summer session.\n3. **Return to In-Person Me
- etings:**\nWe will resume our **regular in-person gatherings on September 
- 12\, 2026** at the **2nd floor rooms of Phoenix Hall\, Davis Community Chu
- rch**.\nFor more information about Intercultural Mosaics classes and activ
- ities\, visit [www.nextg.org](http://www.nextg.org/) or contact Dr. Stephe
- n Moon at 916-217-5470\nor email to: [catalyst@nextg.org](mailto:catalyst@
- nextg.org). Thank you!
-URL;VALUE=URI:https://www.meetup.com/mosaics/events/jlccbvykccbdb/
+SUMMARY:Mosaics Beginning Spanish Online
+DESCRIPTION:Intercultural Mosaics\n## ***Discover Intercultural Mosaics Th
+ is Winter!***\n\nJoin us for a vibrant and uplifting season of learning an
+ d community\, **December 19\, 2026 – March 20\, 2027**\, all from the co
+ mfort of your home on Zoom.\n\n### Bi-Weekly Friday Sessions *(Every 2nd a
+ nd 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean with Stephen\n* **5:00 
+ PM**: Bible Study & Meditation Group with Stephen\n* **6:00 PM**: Intermed
+ iate Conversational Chinese with Sam\n* **7:00 PM**: Beginning Chinese wit
+ h Jane\n\n### Weekly Saturday Sessions *(12 sessions in total)*\n\n* **4:0
+ 0 PM**: Beginning Mandarin Chinese with Nelly\n* **5:00 PM**: Beginning to
+  Intermediate Spanish with Viviana\n* **6:00 PM**: Beginning to Intermedia
+ te Japanese with Norio\n* **7:00 PM**: English Learners Group with Linda &
+  Chad\n\n### Important Notes\n\n1. **No Zoom sessions** on Friday\, Decemb
+ er 25\, 2026 (Christmas Day)\; Saturday\, January 2\, 2027 (New Year)\; Sa
+ turday\, February 6\, 2027 (Lunar New Year)\; and Friday–Saturday\, Marc
+ h 26–27\, 2027 (Good Friday and Easter weekend).\n2. **Special Gathering
+  (tentative):** Join us for an in-person Lunar New Year celebration on Feb
+ ruary 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Davis Community Church.\n3.
+  **Return to in-person meetings:** We will resume our regular in-person ga
+ therings on April 3\, 2027\, in the 2nd-floor rooms of Phoenix Hall\, Davi
+ s Community Church.\n\n**Learn more:** Visit [www.nextg.org](https://www.n
+ extg.org/) or contact Dr. Stephen Moon at 916-217-5470 or [catalyst@nextg.
+ org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/mosaics/events/317817371/
 STATUS:CONFIRMED
-CREATED:20260905T004138Z
-LAST-MODIFIED:20260905T004138Z
+CREATED:20261214T013023Z
+LAST-MODIFIED:20261214T013023Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
@@ -1133,7 +1674,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_ftxfcvykccbhb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270105T100000
 DTEND;TZID=America/Los_Angeles:20270105T110000
 SUMMARY:Gentle yoga
@@ -1173,7 +1714,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_mxnqstykccbjb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270106T170000
 DTEND;TZID=America/Los_Angeles:20270106T210000
 SUMMARY:Blood on the Clocktower at Blue Note
@@ -1226,30 +1767,12 @@ LOCATION:Arthur F Turner Community Library\, 1212 Merkley Avenue\, West Sacramen
 ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Arthur-F-Turner-Library.jpg
 END:VEVENT
 BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup: Mosaics": "https://www.meetup.com/mosaics/events/gptsbvykccbmb/"}
-X-SOURCE-ID:meetup_mosaics
-X-SOURCE:Meetup: Mosaics
-UID:event_gptsbvykccbmb@meetup.com
-SEQUENCE:1
-DTSTAMP:20261213T102219Z
-DTSTART;TZID=America/Los_Angeles:20270109T160000
-DTEND;TZID=America/Los_Angeles:20270109T170000
-SUMMARY:Mosaics Beginning Japanese in Person
-DESCRIPTION:Intercultural Mosaics\nhttps://nextg.org/mosaics-spring-into-e
- arly-summer-classes/
-URL;VALUE=URI:https://www.meetup.com/mosaics/events/gptsbvykccbmb/
-STATUS:CONFIRMED
-CREATED:20261024T003928Z
-LAST-MODIFIED:20261024T003928Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 X-SOURCE-URLS:{"Meetup Yolo County Board Game Gathering": "https://www.meetup.com/yolo-county-board-game-gathering/events/vwnqstykccbrb/"}
 X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_vwnqstykccbrb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270113T170000
 DTEND;TZID=America/Los_Angeles:20270113T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1281,7 +1804,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_kwnqstykccbbc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270120T170000
 DTEND;TZID=America/Los_Angeles:20270120T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1313,7 +1836,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_rwnqstykccbkc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270127T170000
 DTEND;TZID=America/Los_Angeles:20270127T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1345,7 +1868,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_mxnqstykcdbfb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270203T170000
 DTEND;TZID=America/Los_Angeles:20270203T210000
 SUMMARY:Blood on the Clocktower at Blue Note
@@ -1371,7 +1894,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_vwnqstykcdbnb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270210T170000
 DTEND;TZID=America/Los_Angeles:20270210T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1403,7 +1926,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_kwnqstykcdbwb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270217T170000
 DTEND;TZID=America/Los_Angeles:20270217T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1435,7 +1958,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_rwnqstykcdbgc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261213T102220Z
+DTSTAMP:20261214T110617Z
 DTSTART;TZID=America/Los_Angeles:20270224T170000
 DTEND;TZID=America/Los_Angeles:20270224T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1459,6 +1982,396 @@ URL;VALUE=URI:https://www.meetup.com/yolo-county-board-game-gathering/even
 STATUS:CONFIRMED
 CREATED:20250814T213526Z
 LAST-MODIFIED:20250814T213526Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/317637273/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_317637273@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270403T180000
+DTEND;TZID=America/Los_Angeles:20270403T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/31763727
+ 3/
+STATUS:CONFIRMED
+CREATED:20261130T022508Z
+LAST-MODIFIED:20261130T022508Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykcgbnb/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykcgbnb@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270410T180000
+DTEND;TZID=America/Los_Angeles:20270410T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ cgbnb/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykcgbwb/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykcgbwb@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270417T180000
+DTEND;TZID=America/Los_Angeles:20270417T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ cgbwb/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykcgbgc/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykcgbgc@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270424T180000
+DTEND;TZID=America/Los_Angeles:20270424T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ cgbgc/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykchbcb/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykchbcb@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270501T180000
+DTEND;TZID=America/Los_Angeles:20270501T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ chbcb/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykchblb/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykchblb@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270508T180000
+DTEND;TZID=America/Los_Angeles:20270508T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ chblb/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykchbtb/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykchbtb@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270515T180000
+DTEND;TZID=America/Los_Angeles:20270515T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ chbtb/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykchbdc/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykchbdc@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270522T180000
+DTEND;TZID=America/Los_Angeles:20270522T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ chbdc/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykchbmc/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykchbmc@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270529T180000
+DTEND;TZID=America/Los_Angeles:20270529T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ chbmc/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Intercultural Mosaics": "https://www.meetup.com/intercultural-mosaics/events/kmxjcvykcjbhb/"}
+X-SOURCE-ID:meetup_intercultural_mosaics
+X-SOURCE:Meetup Intercultural Mosaics
+UID:event_kmxjcvykcjbhb@meetup.com
+SEQUENCE:1
+DTSTAMP:20261214T110616Z
+DTSTART;TZID=America/Los_Angeles:20270605T180000
+DTEND;TZID=America/Los_Angeles:20270605T190000
+SUMMARY:Mosaics Intercultural Dinner Fellowship
+DESCRIPTION:Davis Art\, Music & Outdoor Activities Meetup\n## ***Discover 
+ Intercultural Mosaics This Winter!***\n\nJoin us for a vibrant and uplifti
+ ng season of learning and community\, **December 19\, 2026 – March 20\, 
+ 2027**\, all from the comfort of your home on Zoom.\n\n### Bi-Weekly Frida
+ y Sessions *(Every 2nd and 4th Fridays)*\n\n* **4:00 PM**: Advanced Korean
+  with Stephen\n* **5:00 PM**: Bible Study & Meditation Group with Stephen\
+ n* **6:00 PM**: Intermediate Conversational Chinese with Sam\n* **7:00 PM*
+ *: Beginning Chinese with Jane\n\n### Weekly Saturday Sessions *(12 sessio
+ ns in total)*\n\n* **4:00 PM**: Beginning Mandarin Chinese with Nelly\n* *
+ *5:00 PM**: Beginning to Intermediate Spanish with Viviana\n* **6:00 PM**:
+  Beginning to Intermediate Japanese with Norio\n* **7:00 PM**: English Lea
+ rners Group with Linda & Chad\n\n### Important Notes\n\n1. **No Zoom sessi
+ ons** on Friday\, December 25\, 2026 (Christmas Day)\; Saturday\, January 
+ 2\, 2027 (New Year)\; Saturday\, February 6\, 2027 (Lunar New Year)\; and 
+ Friday–Saturday\, March 26–27\, 2027 (Good Friday and Easter weekend).
+ \n2. **Special Gathering (tentative):** Join us for an in-person Lunar New
+  Year celebration on February 6\, 2027\, at Phoenix Hall\, 2nd Floor\, Dav
+ is Community Church.\n3. **Return to in-person meetings:** We will resume 
+ our regular in-person gatherings on April 3\, 2027\, in the 2nd-floor room
+ s of Phoenix Hall\, Davis Community Church.\n\n**Learn more:** Visit [www.
+ nextg.org](https://www.nextg.org/) or contact Dr. Stephen Moon at 916-217-
+ 5470 or [catalyst@nextg.org](mailto:catalyst@nextg.org).
+URL;VALUE=URI:https://www.meetup.com/intercultural-mosaics/events/kmxjcvyk
+ cjbhb/
+STATUS:CONFIRMED
+CREATED:20261213T200717Z
+LAST-MODIFIED:20261213T200717Z
 CLASS:PUBLIC
 END:VEVENT
 END:VCALENDAR
