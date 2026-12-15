@@ -7,77 +7,12 @@ X-WR-CALNAME:Lancaster Community Calendar
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-14/"}
-X-SOURCE-ID:visityolo_event
-X-SOURCE:Visityolo Event
-DTSTART;TZID=America/Los_Angeles:20261214T113000
-DTEND;TZID=America/Los_Angeles:20261214T170000
-DTSTAMP:20261023T162643Z
-CREATED:20261023T162643Z
-LAST-MODIFIED:20261023T162643Z
-UID:10015358-1797247800-1797267600@visityolo.com
-SUMMARY:Pence Gallery Holiday Market
-DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
-URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-14/
-LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
-ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
-ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
-END:VEVENT
-BEGIN:VEVENT
-X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/mary-l-stephens-davis-library-english-conversation-group/2026-12-14/"}
-X-SOURCE-ID:hatefreetogether
-X-SOURCE:Hate-Free Together
-DTSTART;TZID=UTC:20261214T150000
-DTEND;TZID=UTC:20261214T160000
-DTSTAMP:20261022T223936Z
-CREATED:20261022T200822Z
-LAST-MODIFIED:20261022T223936Z
-UID:10000827-1797260400-1797264000@hatefreetogether.org
-SUMMARY:Yolo County Library: English Conversation Group
-DESCRIPTION:Join the Yolo County Davis Branch Library’s adult Conversation Group to practice your English in a fun and relaxed way with help from a group facilitator. Drop in visitors are welcome! For adults 18+. Location is the Mary L. Stephens Library’ Blanchard Room on Monday’s at 3:00 p.m. until the end of 2026.
-URL:https://hatefreetogether.org/event/mary-l-stephens-davis-library-english-conversation-group/2026-12-14/
-LOCATION:Mary L Stephens Davis Branch Library\, 315 E 14th Street\, Davis\, CA\, 95616\, United States
-ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Mary-L.-Stephens-Davis-Library-scaled.jpg
-END:VEVENT
-BEGIN:VEVENT
-X-SOURCE-URLS:{"Meetup Mindful Embodied Spirituality": "https://www.meetup.com/mindful-embodied-spirituality/events/317574876/"}
-X-SOURCE-ID:meetup_mindful_embodied_spirituality
-X-SOURCE:Meetup Mindful Embodied Spirituality
-UID:event_317574876@meetup.com
-SEQUENCE:1
-DTSTAMP:20261214T110617Z
-DTSTART;TZID=America/Los_Angeles:20261214T180000
-DTEND;TZID=America/Los_Angeles:20261214T200000
-SUMMARY:Conscious Conversations & Somatic Practices  
-DESCRIPTION:Iama Embodied Community\nThis is a spiritual community that ho
- nors the body’s wisdom and lived experience. Whether you’re healing fr
- om religious trauma\, deconstructing beliefs\, exploring spirituality\, or
-  just want to be with other conscious persons\, this space is for you.\n\n
- Expect conscious conversations\, meditation\, breathwork\, sound healing\,
-  and other somatic practices to help reconnect with ourselves and each oth
- er.\n\nwe share a potluck dinner every last Monday of the month.\n\n📅 *
- *Date & Time**: Mondays 6-8 PM\n📍 **Location**: 727 T St. Sacramento\, 
- Ca\, 95811\n💜 **All our events are free\, donations supported.**\n✨ *
- *No prior experience or spiritual beliefs necessary.**\n📩 **RSVP/ Quest
- ions? Reach out at** embody.iama@gmail.com\n🔗 **Follow us on Instagram:
- ** [@embody.iama](https://www.instagram.com/embody.iama)\n\nPS: we meet in
-  the social hall of Parkview Presbyterian Church. Please find us through t
- he back entrance\, the brown gate on Solons alley. You may park in the bac
- k\, move the orange post to park and please return it when you leave.
-URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
- 317574876/
-STATUS:CONFIRMED
-CREATED:20261125T021055Z
-LAST-MODIFIED:20261125T021055Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 X-SOURCE-URLS:{"Meetup Mindful Embodied Spirituality": "https://www.meetup.com/mindful-embodied-spirituality/events/317582575/"}
 X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317582575@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20261215T100000
 DTEND;TZID=America/Los_Angeles:20261215T110000
 SUMMARY:Gentle yoga
@@ -95,6 +30,23 @@ STATUS:CONFIRMED
 CREATED:20261125T181246Z
 LAST-MODIFIED:20261125T181246Z
 CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-ID:gcal_davisbikeclubwww
+X-SOURCE:Gcal Davisbikeclubwww
+DTSTART;TZID=America/Los_Angeles:20261215T110000
+DTEND;TZID=America/Los_Angeles:20261215T130000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20270428T065959Z;BYDAY=TU
+DTSTAMP:20261215T170818Z
+UID:49v86f39t7b0v1h9o2brlb3vb4@google.com
+CREATED:20261214T190551Z
+DESCRIPTION:https://davisbikeclub.org/taco-ride-tuesday/
+LAST-MODIFIED:20261215T051233Z
+LOCATION:Veterans Memorial Center\, 203 E 14th St\, Davis\, CA 95616\, USA
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Taco Ride
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/portraits-of-things-paintings-by-gioia-fonda-and-charlie-gill/2026-12-15/"}
@@ -237,7 +189,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_317600948@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20261216T170000
 DTEND;TZID=America/Los_Angeles:20261216T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -354,7 +306,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317613694@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T190000
 SUMMARY:Free Yoga Practice
@@ -527,21 +479,37 @@ ATTACH;FMTTYPE=image/png:https://visityolo.com/wp-content/uploads/fb.png
 ORGANIZER;CN="Winters Open Mic":MAILTO:wintersopenmic@gmail.com
 END:VEVENT
 BEGIN:VEVENT
-X-SOURCE-URLS:{"Visit Davis": "https://visitdavis.org/event/labrats-live-the-melon-ball/", "Visityolo Event": "https://visityolo.com/event/labrats-live-the-melon-ball/"}
 X-SOURCE-URLS:{"Visit Davis": "https://visitdavis.org/event/labrats-live-the-melon-ball/"}
 X-SOURCE-ID:visitdavis
-X-SOURCE:Visit Davis, Visityolo Event
+X-SOURCE:Visit Davis
 DTSTART;TZID=America/Los_Angeles:20261218T193000
 DTEND;TZID=America/Los_Angeles:20261218T213000
-DTSTAMP:20261213T180029Z
+DTSTAMP:20261214T180025Z
 CREATED:20261113T183033Z
-LAST-MODIFIED:20261213T180029Z
+LAST-MODIFIED:20261214T180025Z
 UID:10003105-1797622200-1797629400@visitdavis.org
 SUMMARY:LabRats Live @ The Melon Ball
 DESCRIPTION:Your Favorite Rapper’s Favorite Band in Davis! \nLabRats is a dynamic group of multi-instrumentalists specializing in many forms of popular American music. A year after the band’s formation\, the band has proven itself to be an integral part of their hometown music scene. LabRats\, performing all over Sacramento and the Bay Area\, has their growing fanbase clamoring for more of their smooth yet psychedelic sounds. \nWebsite\nYouTube Channel \n“LabRats – an extremely versatile jazz/hip hop fusion band that is both a stand-alone act and a favored companion to vocalists and instrumentalists of all genres.”\n– Jennifer Reason\, Capadio \n$25 General Admission\nDoors open at 7:00pm\nCash or Venmo only at the door \n 
 URL:https://visitdavis.org/event/labrats-live-the-melon-ball/
 LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
 ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/LabRats_Web-76hhXi.jpg
+ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/labrats-live-the-melon-ball/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261218T193000
+DTEND;TZID=America/Los_Angeles:20261218T213000
+DTSTAMP:20261214T233543Z
+CREATED:20261113T180451Z
+LAST-MODIFIED:20261214T233543Z
+UID:10016099-1797622200-1797629400@visityolo.com
+SUMMARY:LabRats Live @ The Melon Ball Cancelled
+DESCRIPTION:Lab Rates have cancelled their appearance at the Melon Ball scheduled for Frdiay Dec 18th.  If you purchased tickets\, your purchase will be refunded to you.  We were really looking forward to this show and apologize to you for any inconvenience this may cause \n 
+URL:https://visityolo.com/event/labrats-live-the-melon-ball/
+LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/png:https://visityolo.com/wp-content/uploads/lab-rats-melon-ball.png
 ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
 END:VEVENT
 BEGIN:VEVENT
@@ -651,7 +619,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317635915@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20261219T160000
 DTEND;TZID=America/Los_Angeles:20261219T170000
 SUMMARY:Mosaics Beginning Mandarin Chinese Online
@@ -706,7 +674,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317636613@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20261219T170000
 DTEND;TZID=America/Los_Angeles:20261219T180000
 SUMMARY:Mosaics Beginning Spanish Online
@@ -744,7 +712,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317636045@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20261219T180000
 DTEND;TZID=America/Los_Angeles:20261219T190000
 SUMMARY:Mosaics Beginning Japanese Online
@@ -782,7 +750,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317818946@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20261219T190000
 DTEND;TZID=America/Los_Angeles:20261219T200000
 SUMMARY:Mosaics English Learners Group Online
@@ -915,6 +883,23 @@ ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HWICarbonis-3
 ORGANIZER;CN="Hotel Winters":MAILTO:info@visityolo.com
 END:VEVENT
 BEGIN:VEVENT
+X-SOURCE-URLS:{"Visityolo Event": "https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-21/"}
+X-SOURCE-ID:visityolo_event
+X-SOURCE:Visityolo Event
+DTSTART;TZID=America/Los_Angeles:20261221T113000
+DTEND;TZID=America/Los_Angeles:20261221T170000
+DTSTAMP:20261023T162643Z
+CREATED:20261023T162643Z
+LAST-MODIFIED:20261023T162643Z
+UID:10015365-1797852600-1797872400@visityolo.com
+SUMMARY:Pence Gallery Holiday Market
+DESCRIPTION:Pence Gallery Holiday Market in Davis \nNovember 13 – December 24\, 11:30 AM – 5 PM (Open daily*) \nReception: November 13\, 6-9 PM (Free) \nOur Holiday Market is a treasure trove of hand-crafted items created by regional artists and artisans\, perfect for holiday gift giving. Visitors can enjoy shopping for unique ceramics\, cozy knit scarves\, handmade jewelry\, amazing paintings\, and more! There are over 50 artists participating this year\, and our gallery will be overflowing with fun items that will make great gifts for loved ones. \n  \nHoliday Market Member Opening \nFriday\, November 13\, 10:30-11:30 AM (Free) \nPence Members are invited to enjoy a private opening of the Holiday Market from 10:30-11:30 AM. Enjoy delicious treats and coffee\, while getting first dibs on shopping for holiday treasures. Pence Members receive 10% off Holiday Market purchases. Not a Member? Sign up online at pencegallery.org or in person at the gallery. \n  \n*The Holiday Market is open daily from 11:30 AM – 5 PM (including Mondays)\, with the following exceptions: \nNov. 25: Closes at 3 PM \nNov. 26: Closed for Thanksgiving Day \nDec. 24: Closes at 3 PM (final day)
+URL:https://visityolo.com/event/pence-gallery-holiday-market-3/2026-12-21/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visityolo.com/wp-content/uploads/HM-2026-postcard-copy-scaled.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
 X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/mary-l-stephens-davis-library-english-conversation-group/2026-12-21/"}
 X-SOURCE-ID:hatefreetogether
 X-SOURCE:Hate-Free Together
@@ -936,7 +921,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317666720@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20261221T180000
 DTEND;TZID=America/Los_Angeles:20261221T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -968,7 +953,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317675459@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20261222T100000
 DTEND;TZID=America/Los_Angeles:20261222T110000
 SUMMARY:Gentle yoga
@@ -1059,7 +1044,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317710090@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20261224T180000
 DTEND;TZID=America/Los_Angeles:20261224T190000
 SUMMARY:Free Yoga Practice
@@ -1201,7 +1186,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_wkxjcvyjcqbjc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20261226T160000
 DTEND;TZID=America/Los_Angeles:20261226T170000
 SUMMARY:Mosaics Beginning Mandarin Chinese Online
@@ -1239,7 +1224,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317730262@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20261226T170000
 DTEND;TZID=America/Los_Angeles:20261226T180000
 SUMMARY:Mosaics Beginning Spanish Online
@@ -1277,7 +1262,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317729957@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20261226T180000
 DTEND;TZID=America/Los_Angeles:20261226T190000
 SUMMARY:Mosaics Beginning Japanese Online
@@ -1315,7 +1300,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_lkxjcvyjcqbjc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T200000
 SUMMARY:Mosaics English Learners Group Online
@@ -1369,7 +1354,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317741355@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20261228T180000
 DTEND;TZID=America/Los_Angeles:20261228T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -1401,7 +1386,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317764646@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20261229T100000
 DTEND;TZID=America/Los_Angeles:20261229T110000
 SUMMARY:Gentle yoga
@@ -1459,7 +1444,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_317783493@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20261230T170000
 DTEND;TZID=America/Los_Angeles:20261230T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1508,7 +1493,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_317796332@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20261231T180000
 DTEND;TZID=America/Los_Angeles:20261231T190000
 SUMMARY:Free Yoga Practice
@@ -1583,7 +1568,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317816757@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20270102T160000
 DTEND;TZID=America/Los_Angeles:20270102T170000
 SUMMARY:Mosaics Beginning Mandarin Chinese Online
@@ -1621,7 +1606,7 @@ X-SOURCE-ID:meetup_mosaics
 X-SOURCE:Meetup: Mosaics
 UID:event_317817371@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170811Z
 DTSTART;TZID=America/Los_Angeles:20270102T170000
 DTEND;TZID=America/Los_Angeles:20270102T180000
 SUMMARY:Mosaics Beginning Spanish Online
@@ -1674,7 +1659,7 @@ X-SOURCE-ID:meetup_mindful_embodied_spirituality
 X-SOURCE:Meetup Mindful Embodied Spirituality
 UID:event_ftxfcvykccbhb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170813Z
 DTSTART;TZID=America/Los_Angeles:20270105T100000
 DTEND;TZID=America/Los_Angeles:20270105T110000
 SUMMARY:Gentle yoga
@@ -1714,7 +1699,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_mxnqstykccbjb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270106T170000
 DTEND;TZID=America/Los_Angeles:20270106T210000
 SUMMARY:Blood on the Clocktower at Blue Note
@@ -1732,6 +1717,34 @@ URL;VALUE=URI:https://www.meetup.com/yolo-county-board-game-gathering/even
 STATUS:CONFIRMED
 CREATED:20250814T213807Z
 LAST-MODIFIED:20250814T213807Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+X-SOURCE-URLS:{"Meetup Mindful Embodied Spirituality": "https://www.meetup.com/mindful-embodied-spirituality/events/cbwkztykccbkb/"}
+X-SOURCE-ID:meetup_mindful_embodied_spirituality
+X-SOURCE:Meetup Mindful Embodied Spirituality
+UID:event_cbwkztykccbkb@meetup.com
+SEQUENCE:1
+DTSTAMP:20261215T170813Z
+DTSTART;TZID=America/Los_Angeles:20270107T180000
+DTEND;TZID=America/Los_Angeles:20270107T190000
+SUMMARY:Free Yoga Practice
+DESCRIPTION:Iama Embodied Community\n🌀 **Move with intention. Connect w
+ ith your body. Celebrate community.**\n\nJoin us every **Thursday at 6 PM*
+ * for an embodied yoga practice designed to help you release tension\, gro
+ und yourself\, and cultivate presence. This is a trauma-informed\, all-lev
+ els class\, no prior yoga experience needed. Expect a Hatha-Vinyasa flow\,
+  breathwork\, and a space to listen to your body’s wisdom.\n\n🌿 **Eve
+ ry last Thursday of the month\, stay after class for a community potluck d
+ inner!**\n\n📍 **Location**: 727 T St. Sacramento CA 95811\n✨ **All ou
+ r events are free. Donations are welcome.**\n📩 **Questions? Reach out a
+ t** embody.iama@gmail.com\n🔗 **Follow us on Instagram:** [@embody.iama]
+ (https://www.instagram.com/embody.iama)
+URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
+ cbwkztykccbkb/
+STATUS:CONFIRMED
+CREATED:20260720T204641Z
+LAST-MODIFIED:20260720T204641Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
@@ -1772,7 +1785,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_vwnqstykccbrb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270113T170000
 DTEND;TZID=America/Los_Angeles:20270113T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1799,12 +1812,28 @@ LAST-MODIFIED:20250814T213602Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+X-SOURCE-URLS:{"Hate-Free Together": "https://hatefreetogether.org/event/davis-city-council-meetings/2027-01-14/"}
+X-SOURCE-ID:hatefreetogether
+X-SOURCE:Hate-Free Together
+DTSTART;TZID=UTC:20270114T183000
+DTEND;TZID=UTC:20270114T200000
+DTSTAMP:20260424T163204Z
+CREATED:20260424T163204Z
+LAST-MODIFIED:20260424T163204Z
+UID:10000375-1799951400-1799956800@hatefreetogether.org
+SUMMARY:Davis City Council Meetings
+DESCRIPTION:The Davis City Council provides policy direction\, establishes goals\, and sets priorities for City government. City Council holds regular meetings beginning at 6:30 p.m. on Tuesdays. Most commonly\, meetings are held on the first and third Tuesdays of the month\, with additional meetings scheduled as needed. The City Council meeting schedule is subject to change. \n  \nThe Davis City Council meets in the Community Chambers at City Hall\, 23 Russell Boulevard. All regular meeting materials are posted at least 72 hours in advance and special meeting materials at least 24 hours in advance. \n  \nVisit the City Council site for information on agenda\, special meetings\, and more.
+URL:https://hatefreetogether.org/event/davis-city-council-meetings/2027-01-14/
+LOCATION:City Hall Community Chambers\, 23 Russell Blvd\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/newmayor_ci_EVERETT_SMITH-scaled-e1777048191300.webp
+END:VEVENT
+BEGIN:VEVENT
 X-SOURCE-URLS:{"Meetup Yolo County Board Game Gathering": "https://www.meetup.com/yolo-county-board-game-gathering/events/kwnqstykccbbc/"}
 X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_kwnqstykccbbc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270120T170000
 DTEND;TZID=America/Los_Angeles:20270120T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1836,7 +1865,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_rwnqstykccbkc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270127T170000
 DTEND;TZID=America/Los_Angeles:20270127T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1868,7 +1897,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_mxnqstykcdbfb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270203T170000
 DTEND;TZID=America/Los_Angeles:20270203T210000
 SUMMARY:Blood on the Clocktower at Blue Note
@@ -1894,7 +1923,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_vwnqstykcdbnb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270210T170000
 DTEND;TZID=America/Los_Angeles:20270210T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1926,7 +1955,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_kwnqstykcdbwb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270217T170000
 DTEND;TZID=America/Los_Angeles:20270217T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1958,7 +1987,7 @@ X-SOURCE-ID:meetup_yolo_county_board_game_gathering
 X-SOURCE:Meetup Yolo County Board Game Gathering
 UID:event_rwnqstykcdbgc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110617Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270224T170000
 DTEND;TZID=America/Los_Angeles:20270224T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -1990,7 +2019,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_317637273@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270403T180000
 DTEND;TZID=America/Los_Angeles:20270403T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2029,7 +2058,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykcgbnb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270410T180000
 DTEND;TZID=America/Los_Angeles:20270410T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2068,7 +2097,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykcgbwb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270417T180000
 DTEND;TZID=America/Los_Angeles:20270417T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2107,7 +2136,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykcgbgc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270424T180000
 DTEND;TZID=America/Los_Angeles:20270424T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2146,7 +2175,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykchbcb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270501T180000
 DTEND;TZID=America/Los_Angeles:20270501T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2185,7 +2214,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykchblb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270508T180000
 DTEND;TZID=America/Los_Angeles:20270508T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2224,7 +2253,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykchbtb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270515T180000
 DTEND;TZID=America/Los_Angeles:20270515T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2263,7 +2292,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykchbdc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270522T180000
 DTEND;TZID=America/Los_Angeles:20270522T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2302,7 +2331,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykchbmc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270529T180000
 DTEND;TZID=America/Los_Angeles:20270529T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship
@@ -2341,7 +2370,7 @@ X-SOURCE-ID:meetup_intercultural_mosaics
 X-SOURCE:Meetup Intercultural Mosaics
 UID:event_kmxjcvykcjbhb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261214T110616Z
+DTSTAMP:20261215T170812Z
 DTSTART;TZID=America/Los_Angeles:20270605T180000
 DTEND;TZID=America/Los_Angeles:20270605T190000
 SUMMARY:Mosaics Intercultural Dinner Fellowship

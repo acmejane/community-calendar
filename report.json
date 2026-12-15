@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T11:06:30.741391",
+  "generated": "2026-12-15T17:08:21.729879",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35047,6 +35047,10 @@
             {
               "date": "2026-12-14",
               "count": 0
+            },
+            {
+              "date": "2026-12-15",
+              "count": 2
             }
           ]
         },
@@ -36170,6 +36174,10 @@
             },
             {
               "date": "2026-12-14",
+              "count": 30
+            },
+            {
+              "date": "2026-12-15",
               "count": 30
             }
           ]
@@ -37295,6 +37303,10 @@
             {
               "date": "2026-12-14",
               "count": 0
+            },
+            {
+              "date": "2026-12-15",
+              "count": 0
             }
           ]
         },
@@ -38418,6 +38430,10 @@
             },
             {
               "date": "2026-12-14",
+              "count": 10
+            },
+            {
+              "date": "2026-12-15",
               "count": 10
             }
           ]
@@ -39543,6 +39559,10 @@
             {
               "date": "2026-12-14",
               "count": 10
+            },
+            {
+              "date": "2026-12-15",
+              "count": 10
             }
           ]
         },
@@ -40666,6 +40686,10 @@
             },
             {
               "date": "2026-12-14",
+              "count": 10
+            },
+            {
+              "date": "2026-12-15",
               "count": 10
             }
           ]
@@ -41791,6 +41815,10 @@
             {
               "date": "2026-12-14",
               "count": 0
+            },
+            {
+              "date": "2026-12-15",
+              "count": 0
             }
           ]
         },
@@ -42914,6 +42942,10 @@
             },
             {
               "date": "2026-12-14",
+              "count": 0
+            },
+            {
+              "date": "2026-12-15",
               "count": 0
             }
           ]
@@ -44039,6 +44071,10 @@
             {
               "date": "2026-12-14",
               "count": 10
+            },
+            {
+              "date": "2026-12-15",
+              "count": 10
             }
           ]
         },
@@ -45162,6 +45198,10 @@
             },
             {
               "date": "2026-12-14",
+              "count": 0
+            },
+            {
+              "date": "2026-12-15",
               "count": 0
             }
           ]
@@ -46287,6 +46327,10 @@
             {
               "date": "2026-12-14",
               "count": 0
+            },
+            {
+              "date": "2026-12-15",
+              "count": 0
             }
           ]
         },
@@ -47410,6 +47454,10 @@
             },
             {
               "date": "2026-12-14",
+              "count": 3
+            },
+            {
+              "date": "2026-12-15",
               "count": 3
             }
           ]
@@ -48535,6 +48583,10 @@
             {
               "date": "2026-12-14",
               "count": 30
+            },
+            {
+              "date": "2026-12-15",
+              "count": 30
             }
           ]
         }
@@ -48550,27 +48602,27 @@
         },
         {
           "category": "Education / Workshops",
-          "count": 19
+          "count": 18
         },
         {
           "category": "Health / Wellness",
-          "count": 7
+          "count": 8
         },
         {
           "category": "Music / Concerts",
-          "count": 7
+          "count": 8
         },
         {
-          "category": "Religion / Spirituality",
-          "count": 6
+          "category": "Government / Civic",
+          "count": 5
         },
         {
           "category": "Food / Drink",
           "count": 5
         },
         {
-          "category": "Government / Civic",
-          "count": 4
+          "category": "Religion / Spirituality",
+          "count": 5
         },
         {
           "category": "Family / Kids",
@@ -48579,11 +48631,15 @@
         {
           "category": "History / Heritage",
           "count": 2
+        },
+        {
+          "category": "Nature / Outdoors / Recreation",
+          "count": 1
         }
       ],
       "images": {
-        "total": 101,
-        "with_image": 61,
+        "total": 103,
+        "with_image": 62,
         "by_source": [
           {
             "source": "Hate-Free Together",
@@ -48592,25 +48648,25 @@
           },
           {
             "source": "Visityolo Event",
-            "total": 28,
-            "with_image": 28
+            "total": 29,
+            "with_image": 29
           },
           {
-            "source": "Visit Davis, Visityolo Event",
+            "source": "Visit Davis",
             "total": 2,
             "with_image": 2
           },
           {
-            "source": "Visit Davis",
+            "source": "Visit Davis, Visityolo Event",
             "total": 1,
             "with_image": 1
           }
         ]
       },
       "url_quality": {
-        "total_with_url": 101,
-        "total_events": 101,
-        "unique_urls": 101,
+        "total_with_url": 102,
+        "total_events": 103,
+        "unique_urls": 102,
         "generic_count": 0,
         "generic_domains": [],
         "http_count": 0,
@@ -48624,8 +48680,8 @@
           },
           {
             "source": "Visityolo Event",
-            "events": 28,
-            "unique_urls": 28,
+            "events": 29,
+            "unique_urls": 29,
             "specificity_pct": 100
           },
           {
@@ -48653,13 +48709,13 @@
             "specificity_pct": 100
           },
           {
-            "source": "Visit Davis, Visityolo Event",
+            "source": "Visit Davis",
             "events": 2,
             "unique_urls": 2,
             "specificity_pct": 100
           },
           {
-            "source": "Visit Davis",
+            "source": "Visit Davis, Visityolo Event",
             "events": 1,
             "unique_urls": 1,
             "specificity_pct": 100
