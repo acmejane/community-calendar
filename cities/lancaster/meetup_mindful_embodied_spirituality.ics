@@ -25,34 +25,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event_317582575@meetup.com
-SEQUENCE:1
-DTSTAMP:20261215T170813Z
-DTSTART;TZID=America/Los_Angeles:20261215T100000
-DTEND;TZID=America/Los_Angeles:20261215T110000
-SUMMARY:Gentle yoga
-DESCRIPTION:Iama Embodied Community\nThis is a slow and mindful practice t
- hat emphasizes deep breathing\, body awareness\, and nervous system regula
- tion. This class is accessible to all abilities\, providing a supportive a
- nd trauma-informed space to reconnect with the body.\n\nSessions alternate
-  between floor yoga and chair yoga (on the 2nd and 4th Tuesday). Stay a bi
- t longer on the last Tuesday of the month and join us for coffee or tea af
- terward!\n\nLike all our events\, this class is free\, donations are welco
- me.
-URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
- 317582575/
-STATUS:CONFIRMED
-CREATED:20261125T181246Z
-LAST-MODIFIED:20261125T181246Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:event_317613694@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T190000
-SUMMARY:Free Yoga Practice
+SUMMARY:Free Yoga Practice & Holiday dinner 
 DESCRIPTION:Iama Embodied Community\n🌀 **Move with intention. Connect w
  ith your body. Celebrate community.**\n\nJoin us every **Thursday at 6 PM*
  * for an embodied yoga practice designed to help you release tension\, gro
@@ -74,10 +52,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317666720@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20261221T180000
 DTEND;TZID=America/Los_Angeles:20261221T200000
-SUMMARY:Conscious Conversations & Somatic Practices  
+SUMMARY:Holiday Celebration & Sound Bath
 DESCRIPTION:Iama Embodied Community\nThis is a spiritual community that ho
  nors the body’s wisdom and lived experience. Whether you’re healing fr
  om religious trauma\, deconstructing beliefs\, exploring spirituality\, or
@@ -103,7 +81,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317675459@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20261222T100000
 DTEND;TZID=America/Los_Angeles:20261222T110000
 SUMMARY:Gentle yoga
@@ -125,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317710090@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20261224T180000
 DTEND;TZID=America/Los_Angeles:20261224T190000
 SUMMARY:Free Yoga Practice
@@ -150,7 +128,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317741355@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20261228T180000
 DTEND;TZID=America/Los_Angeles:20261228T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -179,7 +157,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317764646@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20261229T100000
 DTEND;TZID=America/Los_Angeles:20261229T110000
 SUMMARY:Gentle yoga
@@ -201,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317796332@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20261231T180000
 DTEND;TZID=America/Los_Angeles:20261231T190000
 SUMMARY:Free Yoga Practice
@@ -226,7 +204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_ftxfcvykccbhb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20270105T100000
 DTEND;TZID=America/Los_Angeles:20270105T110000
 SUMMARY:Gentle yoga
@@ -248,7 +226,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_cbwkztykccbkb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261215T170813Z
+DTSTAMP:20261216T102143Z
 DTSTART;TZID=America/Los_Angeles:20270107T180000
 DTEND;TZID=America/Los_Angeles:20270107T190000
 SUMMARY:Free Yoga Practice
@@ -268,6 +246,28 @@ URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
 STATUS:CONFIRMED
 CREATED:20260720T204641Z
 LAST-MODIFIED:20260720T204641Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:event_ftxfcvykccbqb@meetup.com
+SEQUENCE:1
+DTSTAMP:20261216T102143Z
+DTSTART;TZID=America/Los_Angeles:20270112T100000
+DTEND;TZID=America/Los_Angeles:20270112T110000
+SUMMARY:Gentle yoga
+DESCRIPTION:Iama Embodied Community\nThis is a slow and mindful practice t
+ hat emphasizes deep breathing\, body awareness\, and nervous system regula
+ tion. This class is accessible to all abilities\, providing a supportive a
+ nd trauma-informed space to reconnect with the body.\n\nSessions alternate
+  between floor yoga and chair yoga (on the 2nd and 4th Tuesday). Stay a bi
+ t longer on the last Tuesday of the month and join us for coffee or tea af
+ terward!\n\nLike all our events\, this class is free\, donations are welco
+ me.
+URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
+ ftxfcvykccbqb/
+STATUS:CONFIRMED
+CREATED:20261130T190249Z
+LAST-MODIFIED:20261130T190249Z
 CLASS:PUBLIC
 END:VEVENT
 X-ORIGINAL-URL:https://www.meetup.com/mindful-embodied-spirituality/events

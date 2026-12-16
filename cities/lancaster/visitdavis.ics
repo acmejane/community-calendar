@@ -51,15 +51,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 DTSTART;TZID=America/Los_Angeles:20261218T193000
 DTEND;TZID=America/Los_Angeles:20261218T213000
-DTSTAMP:20261214T180025Z
+DTSTAMP:20261215T183020Z
 CREATED:20261113T183033Z
-LAST-MODIFIED:20261214T180025Z
+LAST-MODIFIED:20261215T183020Z
 UID:10003105-1797622200-1797629400@visitdavis.org
-SUMMARY:LabRats Live @ The Melon Ball
-DESCRIPTION:Your Favorite Rapper’s Favorite Band in Davis! \nLabRats is a dynamic group of multi-instrumentalists specializing in many forms of popular American music. A year after the band’s formation\, the band has proven itself to be an integral part of their hometown music scene. LabRats\, performing all over Sacramento and the Bay Area\, has their growing fanbase clamoring for more of their smooth yet psychedelic sounds. \nWebsite\nYouTube Channel \n“LabRats – an extremely versatile jazz/hip hop fusion band that is both a stand-alone act and a favored companion to vocalists and instrumentalists of all genres.”\n– Jennifer Reason\, Capadio \n$25 General Admission\nDoors open at 7:00pm\nCash or Venmo only at the door \n 
+SUMMARY:LabRats Live @ The Melon Ball Cancelled
+DESCRIPTION:Lab Rates have cancelled their appearance at the Melon Ball scheduled for Frdiay Dec 18th.  If you purchased tickets\, your purchase will be refunded to you.  We were really looking forward to this show and apologize to you for any inconvenience this may cause \n 
 URL:https://visitdavis.org/event/labrats-live-the-melon-ball/
 LOCATION:The Melon Ball – Watermelon Music\, 1970 Lake Blvd.\, Davis\, CA\, 95616\, United States
-ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/LabRats_Web-76hhXi.jpg
+ATTACH;FMTTYPE=image/png:https://visitdavis.org/wp-content/uploads/lab-rats-melon-ball-A3fInA.png
 ORGANIZER;CN="Watermelon Music":MAILTO:info@watermelonmusic.com
 END:VEVENT
 BEGIN:VEVENT
