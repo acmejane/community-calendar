@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T10:21:52.584242",
+  "generated": "2026-12-17T03:36:28.660692",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35055,6 +35055,10 @@
             {
               "date": "2026-12-16",
               "count": 2
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
             }
           ]
         },
@@ -36186,6 +36190,10 @@
             },
             {
               "date": "2026-12-16",
+              "count": 30
+            },
+            {
+              "date": "2026-12-17",
               "count": 30
             }
           ]
@@ -37319,6 +37327,10 @@
             {
               "date": "2026-12-16",
               "count": 0
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
             }
           ]
         },
@@ -38450,6 +38462,10 @@
             },
             {
               "date": "2026-12-16",
+              "count": 10
+            },
+            {
+              "date": "2026-12-17",
               "count": 10
             }
           ]
@@ -39583,6 +39599,10 @@
             {
               "date": "2026-12-16",
               "count": 10
+            },
+            {
+              "date": "2026-12-17",
+              "count": 10
             }
           ]
         },
@@ -40714,6 +40734,10 @@
             },
             {
               "date": "2026-12-16",
+              "count": 10
+            },
+            {
+              "date": "2026-12-17",
               "count": 10
             }
           ]
@@ -41847,6 +41871,10 @@
             {
               "date": "2026-12-16",
               "count": 0
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
             }
           ]
         },
@@ -42978,6 +43006,10 @@
             },
             {
               "date": "2026-12-16",
+              "count": 0
+            },
+            {
+              "date": "2026-12-17",
               "count": 0
             }
           ]
@@ -44111,6 +44143,10 @@
             {
               "date": "2026-12-16",
               "count": 10
+            },
+            {
+              "date": "2026-12-17",
+              "count": 10
             }
           ]
         },
@@ -45242,6 +45278,10 @@
             },
             {
               "date": "2026-12-16",
+              "count": 0
+            },
+            {
+              "date": "2026-12-17",
               "count": 0
             }
           ]
@@ -46375,6 +46415,10 @@
             {
               "date": "2026-12-16",
               "count": 0
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
             }
           ]
         },
@@ -47507,6 +47551,10 @@
             {
               "date": "2026-12-16",
               "count": 3
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
             }
           ]
         },
@@ -48639,15 +48687,15 @@
             {
               "date": "2026-12-16",
               "count": 30
+            },
+            {
+              "date": "2026-12-17",
+              "count": 0
             }
           ]
         }
       },
       "categories": [
-        {
-          "category": "Arts / Culture",
-          "count": 29
-        },
         {
           "category": "Community / Social",
           "count": 20
@@ -48657,19 +48705,15 @@
           "count": 18
         },
         {
+          "category": "Arts / Culture",
+          "count": 9
+        },
+        {
           "category": "Health / Wellness",
           "count": 8
         },
         {
-          "category": "Music / Concerts",
-          "count": 7
-        },
-        {
           "category": "Government / Civic",
-          "count": 5
-        },
-        {
-          "category": "Food / Drink",
           "count": 5
         },
         {
@@ -48677,48 +48721,29 @@
           "count": 5
         },
         {
+          "category": "History / Heritage",
+          "count": 3
+        },
+        {
           "category": "Family / Kids",
           "count": 2
-        },
-        {
-          "category": "History / Heritage",
-          "count": 2
-        },
-        {
-          "category": "Nature / Outdoors / Recreation",
-          "count": 1
         }
       ],
       "images": {
-        "total": 102,
-        "with_image": 61,
+        "total": 70,
+        "with_image": 30,
         "by_source": [
           {
             "source": "Hate-Free Together",
             "total": 30,
             "with_image": 30
-          },
-          {
-            "source": "Visityolo Event",
-            "total": 28,
-            "with_image": 28
-          },
-          {
-            "source": "Visit Davis, Visityolo Event",
-            "total": 2,
-            "with_image": 2
-          },
-          {
-            "source": "Visit Davis",
-            "total": 1,
-            "with_image": 1
           }
         ]
       },
       "url_quality": {
-        "total_with_url": 101,
-        "total_events": 102,
-        "unique_urls": 101,
+        "total_with_url": 70,
+        "total_events": 70,
+        "unique_urls": 70,
         "generic_count": 0,
         "generic_domains": [],
         "http_count": 0,
@@ -48728,12 +48753,6 @@
             "source": "Hate-Free Together",
             "events": 30,
             "unique_urls": 30,
-            "specificity_pct": 100
-          },
-          {
-            "source": "Visityolo Event",
-            "events": 28,
-            "unique_urls": 28,
             "specificity_pct": 100
           },
           {
@@ -48758,18 +48777,6 @@
             "source": "Meetup Intercultural Mosaics",
             "events": 10,
             "unique_urls": 10,
-            "specificity_pct": 100
-          },
-          {
-            "source": "Visit Davis, Visityolo Event",
-            "events": 2,
-            "unique_urls": 2,
-            "specificity_pct": 100
-          },
-          {
-            "source": "Visit Davis",
-            "events": 1,
-            "unique_urls": 1,
             "specificity_pct": 100
           }
         ]
@@ -50534,6 +50541,30 @@
       "message": "Feed returned 0 events (was 30)",
       "severity": "high",
       "date": "2026-12-13",
+      "city": "lancaster",
+      "feed": "visityolo_event"
+    },
+    {
+      "type": "zero_events",
+      "message": "Feed returned 0 events (was 2)",
+      "severity": "high",
+      "date": "2026-12-17",
+      "city": "lancaster",
+      "feed": "gcal_davisbikeclubwww"
+    },
+    {
+      "type": "zero_events",
+      "message": "Feed returned 0 events (was 3)",
+      "severity": "high",
+      "date": "2026-12-17",
+      "city": "lancaster",
+      "feed": "visitdavis"
+    },
+    {
+      "type": "zero_events",
+      "message": "Feed returned 0 events (was 30)",
+      "severity": "high",
+      "date": "2026-12-17",
       "city": "lancaster",
       "feed": "visityolo_event"
     }
