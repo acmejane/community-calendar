@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T03:36:28.660692",
+  "generated": "2026-12-18T02:50:37.297056",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35059,6 +35059,10 @@
             {
               "date": "2026-12-17",
               "count": 0
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
             }
           ]
         },
@@ -36194,6 +36198,10 @@
             },
             {
               "date": "2026-12-17",
+              "count": 30
+            },
+            {
+              "date": "2026-12-18",
               "count": 30
             }
           ]
@@ -37331,6 +37339,10 @@
             {
               "date": "2026-12-17",
               "count": 0
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
             }
           ]
         },
@@ -38466,6 +38478,10 @@
             },
             {
               "date": "2026-12-17",
+              "count": 10
+            },
+            {
+              "date": "2026-12-18",
               "count": 10
             }
           ]
@@ -39603,6 +39619,10 @@
             {
               "date": "2026-12-17",
               "count": 10
+            },
+            {
+              "date": "2026-12-18",
+              "count": 10
             }
           ]
         },
@@ -40738,6 +40758,10 @@
             },
             {
               "date": "2026-12-17",
+              "count": 10
+            },
+            {
+              "date": "2026-12-18",
               "count": 10
             }
           ]
@@ -41875,6 +41899,10 @@
             {
               "date": "2026-12-17",
               "count": 0
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
             }
           ]
         },
@@ -43010,6 +43038,10 @@
             },
             {
               "date": "2026-12-17",
+              "count": 0
+            },
+            {
+              "date": "2026-12-18",
               "count": 0
             }
           ]
@@ -44147,6 +44179,10 @@
             {
               "date": "2026-12-17",
               "count": 10
+            },
+            {
+              "date": "2026-12-18",
+              "count": 10
             }
           ]
         },
@@ -45282,6 +45318,10 @@
             },
             {
               "date": "2026-12-17",
+              "count": 0
+            },
+            {
+              "date": "2026-12-18",
               "count": 0
             }
           ]
@@ -46419,6 +46459,10 @@
             {
               "date": "2026-12-17",
               "count": 0
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
             }
           ]
         },
@@ -47554,6 +47598,10 @@
             },
             {
               "date": "2026-12-17",
+              "count": 0
+            },
+            {
+              "date": "2026-12-18",
               "count": 0
             }
           ]
@@ -48691,6 +48739,10 @@
             {
               "date": "2026-12-17",
               "count": 0
+            },
+            {
+              "date": "2026-12-18",
+              "count": 0
             }
           ]
         }
@@ -48702,22 +48754,22 @@
         },
         {
           "category": "Education / Workshops",
-          "count": 18
-        },
-        {
-          "category": "Arts / Culture",
-          "count": 9
+          "count": 19
         },
         {
           "category": "Health / Wellness",
           "count": 8
         },
         {
-          "category": "Government / Civic",
-          "count": 5
+          "category": "Arts / Culture",
+          "count": 8
         },
         {
           "category": "Religion / Spirituality",
+          "count": 5
+        },
+        {
+          "category": "Government / Civic",
           "count": 5
         },
         {
@@ -48756,12 +48808,6 @@
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Yolo County Board Game Gathering",
-            "events": 10,
-            "unique_urls": 10,
-            "specificity_pct": 100
-          },
-          {
             "source": "Meetup Mindful Embodied Spirituality",
             "events": 10,
             "unique_urls": 10,
@@ -48769,6 +48815,12 @@
           },
           {
             "source": "Meetup: Mosaics",
+            "events": 10,
+            "unique_urls": 10,
+            "specificity_pct": 100
+          },
+          {
+            "source": "Meetup Yolo County Board Game Gathering",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
