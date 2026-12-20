@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T02:46:59.302457",
+  "generated": "2026-12-20T02:29:15.184613",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35067,6 +35067,10 @@
             {
               "date": "2026-12-19",
               "count": 0
+            },
+            {
+              "date": "2026-12-20",
+              "count": 0
             }
           ]
         },
@@ -36210,6 +36214,10 @@
             },
             {
               "date": "2026-12-19",
+              "count": 30
+            },
+            {
+              "date": "2026-12-20",
               "count": 30
             }
           ]
@@ -37355,6 +37363,10 @@
             {
               "date": "2026-12-19",
               "count": 0
+            },
+            {
+              "date": "2026-12-20",
+              "count": 0
             }
           ]
         },
@@ -38498,6 +38510,10 @@
             },
             {
               "date": "2026-12-19",
+              "count": 10
+            },
+            {
+              "date": "2026-12-20",
               "count": 10
             }
           ]
@@ -39643,6 +39659,10 @@
             {
               "date": "2026-12-19",
               "count": 10
+            },
+            {
+              "date": "2026-12-20",
+              "count": 10
             }
           ]
         },
@@ -40786,6 +40806,10 @@
             },
             {
               "date": "2026-12-19",
+              "count": 10
+            },
+            {
+              "date": "2026-12-20",
               "count": 10
             }
           ]
@@ -41931,6 +41955,10 @@
             {
               "date": "2026-12-19",
               "count": 0
+            },
+            {
+              "date": "2026-12-20",
+              "count": 0
             }
           ]
         },
@@ -43074,6 +43102,10 @@
             },
             {
               "date": "2026-12-19",
+              "count": 0
+            },
+            {
+              "date": "2026-12-20",
               "count": 0
             }
           ]
@@ -44219,6 +44251,10 @@
             {
               "date": "2026-12-19",
               "count": 10
+            },
+            {
+              "date": "2026-12-20",
+              "count": 10
             }
           ]
         },
@@ -45362,6 +45398,10 @@
             },
             {
               "date": "2026-12-19",
+              "count": 0
+            },
+            {
+              "date": "2026-12-20",
               "count": 0
             }
           ]
@@ -46507,6 +46547,10 @@
             {
               "date": "2026-12-19",
               "count": 0
+            },
+            {
+              "date": "2026-12-20",
+              "count": 0
             }
           ]
         },
@@ -47650,6 +47694,10 @@
             },
             {
               "date": "2026-12-19",
+              "count": 2
+            },
+            {
+              "date": "2026-12-20",
               "count": 2
             }
           ]
@@ -48795,6 +48843,10 @@
             {
               "date": "2026-12-19",
               "count": 30
+            },
+            {
+              "date": "2026-12-20",
+              "count": 30
             }
           ]
         }
@@ -48802,11 +48854,11 @@
       "categories": [
         {
           "category": "Arts / Culture",
-          "count": 26
+          "count": 27
         },
         {
           "category": "Community / Social",
-          "count": 21
+          "count": 20
         },
         {
           "category": "Education / Workshops",
@@ -48817,7 +48869,7 @@
           "count": 8
         },
         {
-          "category": "Music / Concerts",
+          "category": "Food / Drink",
           "count": 6
         },
         {
@@ -48825,16 +48877,16 @@
           "count": 6
         },
         {
-          "category": "Food / Drink",
-          "count": 5
-        },
-        {
           "category": "Religion / Spirituality",
           "count": 5
         },
         {
+          "category": "Music / Concerts",
+          "count": 4
+        },
+        {
           "category": "History / Heritage",
-          "count": 3
+          "count": 4
         },
         {
           "category": "Family / Kids",
@@ -48856,12 +48908,12 @@
             "with_image": 29
           },
           {
-            "source": "Visit Davis, Visityolo Event",
+            "source": "Visit Davis",
             "total": 1,
             "with_image": 1
           },
           {
-            "source": "Visit Davis",
+            "source": "Visit Davis, Visityolo Event",
             "total": 1,
             "with_image": 1
           }
@@ -48913,13 +48965,13 @@
             "specificity_pct": 100
           },
           {
-            "source": "Visit Davis, Visityolo Event",
+            "source": "Visit Davis",
             "events": 1,
             "unique_urls": 1,
             "specificity_pct": 100
           },
           {
-            "source": "Visit Davis",
+            "source": "Visit Davis, Visityolo Event",
             "events": 1,
             "unique_urls": 1,
             "specificity_pct": 100
