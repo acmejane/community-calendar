@@ -25,38 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event_317666720@meetup.com
-SEQUENCE:1
-DTSTAMP:20261221T024723Z
-DTSTART;TZID=America/Los_Angeles:20261221T180000
-DTEND;TZID=America/Los_Angeles:20261221T200000
-SUMMARY:Holiday Celebration\, winter solstice ritual\, & Sound Bath
-DESCRIPTION:Iama Embodied Community\nThis is a spiritual community that ho
- nors the body’s wisdom and lived experience. Whether you’re healing fr
- om religious trauma\, deconstructing beliefs\, exploring spirituality\, or
-  just want to be with other conscious persons\, this space is for you.\n\n
- Expect conscious conversations\, meditation\, breathwork\, sound healing\,
-  and other somatic practices to help reconnect with ourselves and each oth
- er.\n\nwe share a potluck dinner every last Monday of the month.\n\n📅 *
- *Date & Time**: Mondays 6-8 PM\n📍 **Location**: 727 T St. Sacramento\, 
- Ca\, 95811\n💜 **All our events are free\, donations supported.**\n✨ *
- *No prior experience or spiritual beliefs necessary.**\n📩 **RSVP/ Quest
- ions? Reach out at** embody.iama@gmail.com\n🔗 **Follow us on Instagram:
- ** [@embody.iama](https://www.instagram.com/embody.iama)\n\nPS: we meet in
-  the social hall of Parkview Presbyterian Church. Please find us through t
- he back entrance\, the brown gate on Solons alley. You may park in the bac
- k\, move the orange post to park and please return it when you leave.
-URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
- 317666720/
-STATUS:CONFIRMED
-CREATED:20261202T023346Z
-LAST-MODIFIED:20261202T023346Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:event_317675459@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20261222T100000
 DTEND;TZID=America/Los_Angeles:20261222T110000
 SUMMARY:Gentle yoga
@@ -78,7 +49,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317710090@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20261224T180000
 DTEND;TZID=America/Los_Angeles:20261224T190000
 SUMMARY:Free Yoga Practice
@@ -103,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317741355@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20261228T180000
 DTEND;TZID=America/Los_Angeles:20261228T200000
 SUMMARY:Conscious Conversations & Somatic Practices  
@@ -132,7 +103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317764646@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20261229T100000
 DTEND;TZID=America/Los_Angeles:20261229T110000
 SUMMARY:Gentle yoga
@@ -154,7 +125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317796332@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20261231T180000
 DTEND;TZID=America/Los_Angeles:20261231T190000
 SUMMARY:Free Yoga Practice
@@ -179,7 +150,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317850904@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20270105T100000
 DTEND;TZID=America/Los_Angeles:20270105T110000
 SUMMARY:Gentle yoga
@@ -201,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317881141@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20270107T180000
 DTEND;TZID=America/Los_Angeles:20270107T190000
 SUMMARY:Free Yoga Practice
@@ -224,9 +195,36 @@ LAST-MODIFIED:20261219T020630Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
+UID:event_317905351@meetup.com
+SEQUENCE:1
+DTSTAMP:20261222T042819Z
+DTSTART;TZID=America/Los_Angeles:20270108T180000
+DTEND;TZID=America/Los_Angeles:20270108T193000
+SUMMARY:Beyond the Ordinary: An Arabic & Crystal Sound Journey
+DESCRIPTION:Iama Embodied Community\n**Your brain has never experienced th
+ is combination before! موسيقى عربية**\n\nWhat happens when crys
+ tal singing bowls meet Arabic vocals and breath?\n\nJoin Rola Al Ashkar fo
+ r an immersive journey through sound\, breath\, and the seasons of the sou
+ l.\n\nWe’ll move through a range of sensations and emotions\, reflecting
+  the seasons within us using breath\, vibration\, crystal singing bowls\, 
+ and the depth and richness of Arabic music.\n\n**THE PRACTICAL STUFF**\n\n
+ **📅 Friday\, January 8\, 2027**\n**🕕 6:00–7:30 PM**\n**📍 727 T 
+ Street\, Sacramento**\n\n**Suggested Donation:**\n\n* $30 for one person\n
+ * $50 for two people (bring a friend!)\n\nTo reserve your spot\, RSVP at e
+ mbody.iama@Gmail.com for cash or [venmo](https://venmo.com/u/Rola-Al-AshKa
+ r) @Rola-Al-Ashkar\n\nPs If cost is an issue\, please reach out. I’d lov
+ e to make this experience accessible to all.
+URL;VALUE=URI:https://www.meetup.com/mindful-embodied-spirituality/events/
+ 317905351/
+STATUS:CONFIRMED
+CREATED:20261221T060440Z
+LAST-MODIFIED:20261221T060440Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
 UID:event_ftxfcvykccbqb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20270112T100000
 DTEND;TZID=America/Los_Angeles:20270112T110000
 SUMMARY:Gentle yoga
@@ -248,7 +246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_ftxfcvykccbzb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261221T024723Z
+DTSTAMP:20261222T042819Z
 DTSTART;TZID=America/Los_Angeles:20270119T100000
 DTEND;TZID=America/Los_Angeles:20270119T110000
 SUMMARY:Gentle yoga
