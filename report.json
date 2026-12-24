@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T03:43:51.323996",
+  "generated": "2026-12-24T03:47:14.713455",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35083,6 +35083,10 @@
             {
               "date": "2026-12-23",
               "count": 0
+            },
+            {
+              "date": "2026-12-24",
+              "count": 0
             }
           ]
         },
@@ -36242,6 +36246,10 @@
             },
             {
               "date": "2026-12-23",
+              "count": 30
+            },
+            {
+              "date": "2026-12-24",
               "count": 30
             }
           ]
@@ -37403,6 +37411,10 @@
             {
               "date": "2026-12-23",
               "count": 0
+            },
+            {
+              "date": "2026-12-24",
+              "count": 0
             }
           ]
         },
@@ -38562,6 +38574,10 @@
             },
             {
               "date": "2026-12-23",
+              "count": 10
+            },
+            {
+              "date": "2026-12-24",
               "count": 10
             }
           ]
@@ -39723,6 +39739,10 @@
             {
               "date": "2026-12-23",
               "count": 10
+            },
+            {
+              "date": "2026-12-24",
+              "count": 10
             }
           ]
         },
@@ -40882,6 +40902,10 @@
             },
             {
               "date": "2026-12-23",
+              "count": 10
+            },
+            {
+              "date": "2026-12-24",
               "count": 10
             }
           ]
@@ -42043,6 +42067,10 @@
             {
               "date": "2026-12-23",
               "count": 0
+            },
+            {
+              "date": "2026-12-24",
+              "count": 0
             }
           ]
         },
@@ -43202,6 +43230,10 @@
             },
             {
               "date": "2026-12-23",
+              "count": 0
+            },
+            {
+              "date": "2026-12-24",
               "count": 0
             }
           ]
@@ -44363,6 +44395,10 @@
             {
               "date": "2026-12-23",
               "count": 10
+            },
+            {
+              "date": "2026-12-24",
+              "count": 10
             }
           ]
         },
@@ -45522,6 +45558,10 @@
             },
             {
               "date": "2026-12-23",
+              "count": 0
+            },
+            {
+              "date": "2026-12-24",
               "count": 0
             }
           ]
@@ -46683,6 +46723,10 @@
             {
               "date": "2026-12-23",
               "count": 0
+            },
+            {
+              "date": "2026-12-24",
+              "count": 0
             }
           ]
         },
@@ -47842,6 +47886,10 @@
             },
             {
               "date": "2026-12-23",
+              "count": 1
+            },
+            {
+              "date": "2026-12-24",
               "count": 1
             }
           ]
@@ -49003,6 +49051,10 @@
             {
               "date": "2026-12-23",
               "count": 30
+            },
+            {
+              "date": "2026-12-24",
+              "count": 30
             }
           ]
         }
@@ -49010,7 +49062,7 @@
       "categories": [
         {
           "category": "Arts / Culture",
-          "count": 29
+          "count": 27
         },
         {
           "category": "Community / Social",
@@ -49029,12 +49081,12 @@
           "count": 7
         },
         {
-          "category": "Music / Concerts",
-          "count": 4
+          "category": "Religion / Spirituality",
+          "count": 6
         },
         {
-          "category": "Religion / Spirituality",
-          "count": 4
+          "category": "Music / Concerts",
+          "count": 5
         },
         {
           "category": "Food / Drink",
@@ -49046,12 +49098,12 @@
         },
         {
           "category": "Family / Kids",
-          "count": 2
+          "count": 1
         }
       ],
       "images": {
         "total": 100,
-        "with_image": 60,
+        "with_image": 59,
         "by_source": [
           {
             "source": "Hate-Free Together",
@@ -49061,7 +49113,7 @@
           {
             "source": "Visityolo Event",
             "total": 29,
-            "with_image": 29
+            "with_image": 28
           },
           {
             "source": "Visit Davis, Visityolo Event",
