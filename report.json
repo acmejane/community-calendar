@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T03:47:14.713455",
+  "generated": "2026-12-25T03:30:42.773522",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35087,6 +35087,10 @@
             {
               "date": "2026-12-24",
               "count": 0
+            },
+            {
+              "date": "2026-12-25",
+              "count": 0
             }
           ]
         },
@@ -36250,6 +36254,10 @@
             },
             {
               "date": "2026-12-24",
+              "count": 30
+            },
+            {
+              "date": "2026-12-25",
               "count": 30
             }
           ]
@@ -37415,6 +37423,10 @@
             {
               "date": "2026-12-24",
               "count": 0
+            },
+            {
+              "date": "2026-12-25",
+              "count": 0
             }
           ]
         },
@@ -38578,6 +38590,10 @@
             },
             {
               "date": "2026-12-24",
+              "count": 10
+            },
+            {
+              "date": "2026-12-25",
               "count": 10
             }
           ]
@@ -39743,6 +39759,10 @@
             {
               "date": "2026-12-24",
               "count": 10
+            },
+            {
+              "date": "2026-12-25",
+              "count": 10
             }
           ]
         },
@@ -40906,6 +40926,10 @@
             },
             {
               "date": "2026-12-24",
+              "count": 10
+            },
+            {
+              "date": "2026-12-25",
               "count": 10
             }
           ]
@@ -42071,6 +42095,10 @@
             {
               "date": "2026-12-24",
               "count": 0
+            },
+            {
+              "date": "2026-12-25",
+              "count": 0
             }
           ]
         },
@@ -43234,6 +43262,10 @@
             },
             {
               "date": "2026-12-24",
+              "count": 0
+            },
+            {
+              "date": "2026-12-25",
               "count": 0
             }
           ]
@@ -44399,6 +44431,10 @@
             {
               "date": "2026-12-24",
               "count": 10
+            },
+            {
+              "date": "2026-12-25",
+              "count": 10
             }
           ]
         },
@@ -45562,6 +45598,10 @@
             },
             {
               "date": "2026-12-24",
+              "count": 0
+            },
+            {
+              "date": "2026-12-25",
               "count": 0
             }
           ]
@@ -46727,6 +46767,10 @@
             {
               "date": "2026-12-24",
               "count": 0
+            },
+            {
+              "date": "2026-12-25",
+              "count": 0
             }
           ]
         },
@@ -47890,6 +47934,10 @@
             },
             {
               "date": "2026-12-24",
+              "count": 1
+            },
+            {
+              "date": "2026-12-25",
               "count": 1
             }
           ]
@@ -49055,6 +49103,10 @@
             {
               "date": "2026-12-24",
               "count": 30
+            },
+            {
+              "date": "2026-12-25",
+              "count": 30
             }
           ]
         }
@@ -49062,7 +49114,7 @@
       "categories": [
         {
           "category": "Arts / Culture",
-          "count": 27
+          "count": 26
         },
         {
           "category": "Community / Social",
@@ -49070,7 +49122,7 @@
         },
         {
           "category": "Education / Workshops",
-          "count": 18
+          "count": 19
         },
         {
           "category": "Health / Wellness",
@@ -49085,11 +49137,11 @@
           "count": 6
         },
         {
-          "category": "Music / Concerts",
+          "category": "Food / Drink",
           "count": 5
         },
         {
-          "category": "Food / Drink",
+          "category": "Music / Concerts",
           "count": 4
         },
         {
@@ -49144,13 +49196,13 @@
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Mindful Embodied Spirituality",
+            "source": "Meetup: Mosaics",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
           },
           {
-            "source": "Meetup: Mosaics",
+            "source": "Meetup Mindful Embodied Spirituality",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
