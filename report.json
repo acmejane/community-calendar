@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T02:57:22.739363",
+  "generated": "2026-12-28T03:30:35.855581",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35099,6 +35099,10 @@
             {
               "date": "2026-12-27",
               "count": 0
+            },
+            {
+              "date": "2026-12-28",
+              "count": 0
             }
           ]
         },
@@ -36274,6 +36278,10 @@
             },
             {
               "date": "2026-12-27",
+              "count": 29
+            },
+            {
+              "date": "2026-12-28",
               "count": 29
             }
           ]
@@ -37451,6 +37459,10 @@
             {
               "date": "2026-12-27",
               "count": 0
+            },
+            {
+              "date": "2026-12-28",
+              "count": 0
             }
           ]
         },
@@ -38626,6 +38638,10 @@
             },
             {
               "date": "2026-12-27",
+              "count": 10
+            },
+            {
+              "date": "2026-12-28",
               "count": 10
             }
           ]
@@ -39803,6 +39819,10 @@
             {
               "date": "2026-12-27",
               "count": 10
+            },
+            {
+              "date": "2026-12-28",
+              "count": 10
             }
           ]
         },
@@ -40978,6 +40998,10 @@
             },
             {
               "date": "2026-12-27",
+              "count": 10
+            },
+            {
+              "date": "2026-12-28",
               "count": 10
             }
           ]
@@ -42155,6 +42179,10 @@
             {
               "date": "2026-12-27",
               "count": 0
+            },
+            {
+              "date": "2026-12-28",
+              "count": 0
             }
           ]
         },
@@ -43330,6 +43358,10 @@
             },
             {
               "date": "2026-12-27",
+              "count": 0
+            },
+            {
+              "date": "2026-12-28",
               "count": 0
             }
           ]
@@ -44507,6 +44539,10 @@
             {
               "date": "2026-12-27",
               "count": 10
+            },
+            {
+              "date": "2026-12-28",
+              "count": 10
             }
           ]
         },
@@ -45682,6 +45718,10 @@
             },
             {
               "date": "2026-12-27",
+              "count": 0
+            },
+            {
+              "date": "2026-12-28",
               "count": 0
             }
           ]
@@ -46859,6 +46899,10 @@
             {
               "date": "2026-12-27",
               "count": 0
+            },
+            {
+              "date": "2026-12-28",
+              "count": 0
             }
           ]
         },
@@ -48035,6 +48079,10 @@
             {
               "date": "2026-12-27",
               "count": 1
+            },
+            {
+              "date": "2026-12-28",
+              "count": 0
             }
           ]
         },
@@ -49211,6 +49259,10 @@
             {
               "date": "2026-12-27",
               "count": 30
+            },
+            {
+              "date": "2026-12-28",
+              "count": 30
             }
           ]
         }
@@ -49218,7 +49270,7 @@
       "categories": [
         {
           "category": "Arts / Culture",
-          "count": 24
+          "count": 25
         },
         {
           "category": "Community / Social",
@@ -49241,16 +49293,16 @@
           "count": 5
         },
         {
-          "category": "Food / Drink",
-          "count": 4
-        },
-        {
           "category": "Religion / Spirituality",
           "count": 4
         },
         {
           "category": "History / Heritage",
           "count": 4
+        },
+        {
+          "category": "Food / Drink",
+          "count": 2
         },
         {
           "category": "Family / Kids",
@@ -49266,8 +49318,8 @@
         }
       ],
       "images": {
-        "total": 100,
-        "with_image": 58,
+        "total": 99,
+        "with_image": 57,
         "by_source": [
           {
             "source": "Hate-Free Together",
@@ -49278,18 +49330,13 @@
             "source": "Visityolo Event",
             "total": 30,
             "with_image": 28
-          },
-          {
-            "source": "Visit Davis",
-            "total": 1,
-            "with_image": 1
           }
         ]
       },
       "url_quality": {
-        "total_with_url": 100,
-        "total_events": 100,
-        "unique_urls": 100,
+        "total_with_url": 99,
+        "total_events": 99,
+        "unique_urls": 99,
         "generic_count": 0,
         "generic_domains": [],
         "http_count": 0,
@@ -49308,12 +49355,6 @@
             "specificity_pct": 100
           },
           {
-            "source": "Meetup: Mosaics",
-            "events": 10,
-            "unique_urls": 10,
-            "specificity_pct": 100
-          },
-          {
             "source": "Meetup Mindful Embodied Spirituality",
             "events": 10,
             "unique_urls": 10,
@@ -49326,15 +49367,15 @@
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Intercultural Mosaics",
+            "source": "Meetup: Mosaics",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
           },
           {
-            "source": "Visit Davis",
-            "events": 1,
-            "unique_urls": 1,
+            "source": "Meetup Intercultural Mosaics",
+            "events": 10,
+            "unique_urls": 10,
             "specificity_pct": 100
           }
         ]
@@ -51125,6 +51166,14 @@
       "date": "2026-12-17",
       "city": "lancaster",
       "feed": "visityolo_event"
+    },
+    {
+      "type": "zero_events",
+      "message": "Feed returned 0 events (was 1)",
+      "severity": "high",
+      "date": "2026-12-28",
+      "city": "lancaster",
+      "feed": "visitdavis"
     }
   ],
   "errors": []
