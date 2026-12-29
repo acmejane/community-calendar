@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T03:30:35.855581",
+  "generated": "2026-12-29T05:01:23.096915",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35103,6 +35103,10 @@
             {
               "date": "2026-12-28",
               "count": 0
+            },
+            {
+              "date": "2026-12-29",
+              "count": 0
             }
           ]
         },
@@ -36282,6 +36286,10 @@
             },
             {
               "date": "2026-12-28",
+              "count": 29
+            },
+            {
+              "date": "2026-12-29",
               "count": 29
             }
           ]
@@ -37463,6 +37471,10 @@
             {
               "date": "2026-12-28",
               "count": 0
+            },
+            {
+              "date": "2026-12-29",
+              "count": 0
             }
           ]
         },
@@ -38642,6 +38654,10 @@
             },
             {
               "date": "2026-12-28",
+              "count": 10
+            },
+            {
+              "date": "2026-12-29",
               "count": 10
             }
           ]
@@ -39823,6 +39839,10 @@
             {
               "date": "2026-12-28",
               "count": 10
+            },
+            {
+              "date": "2026-12-29",
+              "count": 10
             }
           ]
         },
@@ -41002,6 +41022,10 @@
             },
             {
               "date": "2026-12-28",
+              "count": 10
+            },
+            {
+              "date": "2026-12-29",
               "count": 10
             }
           ]
@@ -42183,6 +42207,10 @@
             {
               "date": "2026-12-28",
               "count": 0
+            },
+            {
+              "date": "2026-12-29",
+              "count": 0
             }
           ]
         },
@@ -43362,6 +43390,10 @@
             },
             {
               "date": "2026-12-28",
+              "count": 0
+            },
+            {
+              "date": "2026-12-29",
               "count": 0
             }
           ]
@@ -44543,6 +44575,10 @@
             {
               "date": "2026-12-28",
               "count": 10
+            },
+            {
+              "date": "2026-12-29",
+              "count": 10
             }
           ]
         },
@@ -45722,6 +45758,10 @@
             },
             {
               "date": "2026-12-28",
+              "count": 0
+            },
+            {
+              "date": "2026-12-29",
               "count": 0
             }
           ]
@@ -46903,6 +46943,10 @@
             {
               "date": "2026-12-28",
               "count": 0
+            },
+            {
+              "date": "2026-12-29",
+              "count": 0
             }
           ]
         },
@@ -48082,6 +48126,10 @@
             },
             {
               "date": "2026-12-28",
+              "count": 0
+            },
+            {
+              "date": "2026-12-29",
               "count": 0
             }
           ]
@@ -49263,6 +49311,10 @@
             {
               "date": "2026-12-28",
               "count": 30
+            },
+            {
+              "date": "2026-12-29",
+              "count": 30
             }
           ]
         }
@@ -49270,7 +49322,7 @@
       "categories": [
         {
           "category": "Arts / Culture",
-          "count": 25
+          "count": 26
         },
         {
           "category": "Community / Social",
@@ -49278,27 +49330,27 @@
         },
         {
           "category": "Education / Workshops",
-          "count": 19
+          "count": 18
         },
         {
           "category": "Government / Civic",
-          "count": 9
+          "count": 10
         },
         {
           "category": "Health / Wellness",
-          "count": 8
+          "count": 9
         },
         {
           "category": "Music / Concerts",
-          "count": 5
-        },
-        {
-          "category": "Religion / Spirituality",
           "count": 4
         },
         {
           "category": "History / Heritage",
           "count": 4
+        },
+        {
+          "category": "Religion / Spirituality",
+          "count": 3
         },
         {
           "category": "Food / Drink",
