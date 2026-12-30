@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T05:01:23.096915",
+  "generated": "2026-12-30T03:50:41.858101",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35107,6 +35107,10 @@
             {
               "date": "2026-12-29",
               "count": 0
+            },
+            {
+              "date": "2026-12-30",
+              "count": 0
             }
           ]
         },
@@ -36290,6 +36294,10 @@
             },
             {
               "date": "2026-12-29",
+              "count": 29
+            },
+            {
+              "date": "2026-12-30",
               "count": 29
             }
           ]
@@ -37475,6 +37483,10 @@
             {
               "date": "2026-12-29",
               "count": 0
+            },
+            {
+              "date": "2026-12-30",
+              "count": 0
             }
           ]
         },
@@ -38658,6 +38670,10 @@
             },
             {
               "date": "2026-12-29",
+              "count": 10
+            },
+            {
+              "date": "2026-12-30",
               "count": 10
             }
           ]
@@ -39843,6 +39859,10 @@
             {
               "date": "2026-12-29",
               "count": 10
+            },
+            {
+              "date": "2026-12-30",
+              "count": 10
             }
           ]
         },
@@ -41026,6 +41046,10 @@
             },
             {
               "date": "2026-12-29",
+              "count": 10
+            },
+            {
+              "date": "2026-12-30",
               "count": 10
             }
           ]
@@ -42211,6 +42235,10 @@
             {
               "date": "2026-12-29",
               "count": 0
+            },
+            {
+              "date": "2026-12-30",
+              "count": 0
             }
           ]
         },
@@ -43394,6 +43422,10 @@
             },
             {
               "date": "2026-12-29",
+              "count": 0
+            },
+            {
+              "date": "2026-12-30",
               "count": 0
             }
           ]
@@ -44579,6 +44611,10 @@
             {
               "date": "2026-12-29",
               "count": 10
+            },
+            {
+              "date": "2026-12-30",
+              "count": 10
             }
           ]
         },
@@ -45762,6 +45798,10 @@
             },
             {
               "date": "2026-12-29",
+              "count": 0
+            },
+            {
+              "date": "2026-12-30",
               "count": 0
             }
           ]
@@ -46947,6 +46987,10 @@
             {
               "date": "2026-12-29",
               "count": 0
+            },
+            {
+              "date": "2026-12-30",
+              "count": 0
             }
           ]
         },
@@ -48130,6 +48174,10 @@
             },
             {
               "date": "2026-12-29",
+              "count": 0
+            },
+            {
+              "date": "2026-12-30",
               "count": 0
             }
           ]
@@ -49315,6 +49363,10 @@
             {
               "date": "2026-12-29",
               "count": 30
+            },
+            {
+              "date": "2026-12-30",
+              "count": 30
             }
           ]
         }
@@ -49322,7 +49374,7 @@
       "categories": [
         {
           "category": "Arts / Culture",
-          "count": 26
+          "count": 25
         },
         {
           "category": "Community / Social",
@@ -49342,7 +49394,7 @@
         },
         {
           "category": "Music / Concerts",
-          "count": 4
+          "count": 5
         },
         {
           "category": "History / Heritage",
@@ -49407,13 +49459,13 @@
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Mindful Embodied Spirituality",
+            "source": "Meetup Yolo County Board Game Gathering",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Yolo County Board Game Gathering",
+            "source": "Meetup Mindful Embodied Spirituality",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
