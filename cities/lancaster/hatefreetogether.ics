@@ -33,33 +33,6 @@ CATEGORIES:Season of Connection
 ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Kwanzaa.png
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;TZID=UTC:20261230T100000
-DTEND;TZID=UTC:20261230T170000
-DTSTAMP:20261028T183745Z
-CREATED:20261028T180021Z
-LAST-MODIFIED:20261028T183745Z
-UID:10000894-1798624800-1798650000@hatefreetogether.org
-SUMMARY:Manetti Shrem Museum: Together Again\, 1960–2026\, Perspectives from UC Davis’ Fine Arts Collection
-DESCRIPTION:Together Again inaugurates the Manetti Shrem Museum’s ongoing collection galleries. This exhibition highlighting the collection will be on long-term view\, accompanied by temporary exhibitions each fall and winter. \nThe ongoing collection galleries trace a history of art forged from UC Davis and throughout Northern California. By focusing on relationships of many kinds\, this presentation proposes that in order to understand an artwork in all its fullness\, chance encounters and long-standing friendships often matter as much as formal affiliations. UC Davis legends such as Wayne Thiebaud\, Deborah Butterfield and Bruce Nauman are exhibited alongside important regional voices that were once overlooked\, and the exhibition extends to the artists shaping Northern California today\, including Sadie Barnette\, Woody De Othello and Ruby Neri. Together Again builds bridges between who we were and who we are becoming at UC Davis\, and affirms the Manetti Shrem Museum as home to the complex story of Northern California art — rich in legacy and always in the process of becoming. \nThe collection will be open Wednesdays to Sundays\, 10 a.m. to 5 p.m. The location is the Jan Shrem and Maria Manetti Shrem Museum of Art at UC Davis. Admission is free.
-URL:https://hatefreetogether.org/event/together-again-1960-2026-perspectives-from-uc-davis-fine-arts-collection/2026-12-30/
-LOCATION:Jan Shrem and Maria Manetti Shrem Museum of Art at UC Davis\, 254 Old Davis Road\, Davis\, CA\, 95616\, United States
-CATEGORIES:Season of Connection
-ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/ta-title-social.webp
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=UTC:20261230T160000
-DTEND;TZID=UTC:20261230T170000
-DTSTAMP:20261022T211320Z
-CREATED:20261022T211320Z
-LAST-MODIFIED:20261022T211320Z
-UID:10000841-1798646400-1798650000@hatefreetogether.org
-SUMMARY:Yolo County Library: Craft Wednesdays
-DESCRIPTION:Join the Knights Landing Branch Library for different crafts every Wednesday at 4:00p.m.! All supplies will be provided.
-URL:https://hatefreetogether.org/event/yolo-county-library-craft-wednesdays/2026-12-30/
-LOCATION:Knights Landing Branch Library\, 42351 3rd St\, Knights Landing\, CA\, 95645\, United States
-ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Knights-Landing-Branch-Library-scaled.jpg
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;TZID=UTC:20261231T100000
 DTEND;TZID=UTC:20261231T170000
 DTSTAMP:20261028T183745Z
@@ -410,5 +383,31 @@ DESCRIPTION:The Davis Human Relations Commission (HRC) meetings aim to promote m
 URL:https://hatefreetogether.org/event/human-relations-commission-meetings/2027-02-25/
 LOCATION:City Hall Community Chambers\, 23 Russell Blvd\, Davis\, CA\, 95616\, United States
 ATTACH;FMTTYPE=image/webp:https://hatefreetogether.org/wp-content/uploads/humanrelations_ci_SACHA_CHICKERING-scaled-e1777049624821.webp
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=UTC:20270226T133000
+DTEND;TZID=UTC:20270226T143000
+DTSTAMP:20261022T230935Z
+CREATED:20261022T195355Z
+LAST-MODIFIED:20261022T230935Z
+UID:10000765-1803648600-1803652200@hatefreetogether.org
+SUMMARY:Yolo County Library: English Conversation Group
+DESCRIPTION:Practice speaking English with other learners in a relaxed and comfortable environment\, led by a native speaker. No registration is required\, and drop-in participants are always welcome. Location is the Arthur F. Turner Community Library in West Sacramento on Friday’s at 1:30 pm. For adults that are 18+ years old.
+URL:https://hatefreetogether.org/event/yolo-county-library-english-conversation-group-2/2027-02-26/
+LOCATION:Arthur F Turner Community Library\, 1212 Merkley Avenue\, West Sacramento\, CA\, 95691\, United States
+ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Arthur-F-Turner-Library.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+DTSTAMP:20261202T193034Z
+CREATED:20261202T193034Z
+LAST-MODIFIED:20261202T193034Z
+UID:10000937-1803859200-1803945599@hatefreetogether.org
+SUMMARY:Zero Discrimination Day
+DESCRIPTION:Zero Discrimination Day is a global observance led by the Joint United Nations Programme on HIV/AIDS (UNAIDS) to promote equality\, dignity\, and the right to live free from discrimination. The observance addresses HIV-related stigma alongside broader forms of discrimination based on identity\, health status\, disability\, and other personal characteristics. It encourages individuals and communities to challenge prejudice and foster environments where everyone feels respected and included. \nLearn more at UNAIDS.
+URL:https://hatefreetogether.org/event/zero-discrimination-day/
+LOCATION:CA
+ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/ti-1.png
 END:VEVENT
 END:VCALENDAR
