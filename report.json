@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T03:57:28.080185",
+  "generated": "2027-01-01T04:10:49.626475",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35115,6 +35115,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
@@ -36306,6 +36310,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 29
+            },
+            {
+              "date": "2027-01-01",
               "count": 29
             }
           ]
@@ -37499,6 +37507,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
@@ -38690,6 +38702,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 10
+            },
+            {
+              "date": "2027-01-01",
               "count": 10
             }
           ]
@@ -39883,6 +39899,10 @@
             {
               "date": "2026-12-31",
               "count": 10
+            },
+            {
+              "date": "2027-01-01",
+              "count": 10
             }
           ]
         },
@@ -41074,6 +41094,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 10
+            },
+            {
+              "date": "2027-01-01",
               "count": 10
             }
           ]
@@ -42267,6 +42291,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
@@ -43458,6 +43486,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -44651,6 +44683,10 @@
             {
               "date": "2026-12-31",
               "count": 10
+            },
+            {
+              "date": "2027-01-01",
+              "count": 10
             }
           ]
         },
@@ -45842,6 +45878,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -47035,6 +47075,10 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 0
             }
           ]
         },
@@ -48226,6 +48270,10 @@
             },
             {
               "date": "2026-12-31",
+              "count": 0
+            },
+            {
+              "date": "2027-01-01",
               "count": 0
             }
           ]
@@ -49419,29 +49467,41 @@
             {
               "date": "2026-12-31",
               "count": 0
+            },
+            {
+              "date": "2027-01-01",
+              "count": 30
             }
           ]
         }
       },
       "categories": [
         {
+          "category": "Arts / Culture",
+          "count": 23
+        },
+        {
           "category": "Community / Social",
-          "count": 21
+          "count": 22
         },
         {
           "category": "Education / Workshops",
-          "count": 19
-        },
-        {
-          "category": "Government / Civic",
-          "count": 10
+          "count": 20
         },
         {
           "category": "Health / Wellness",
           "count": 9
         },
         {
+          "category": "Government / Civic",
+          "count": 9
+        },
+        {
           "category": "History / Heritage",
+          "count": 5
+        },
+        {
+          "category": "Music / Concerts",
           "count": 4
         },
         {
@@ -49449,11 +49509,11 @@
           "count": 3
         },
         {
-          "category": "Arts / Culture",
-          "count": 1
+          "category": "Food / Drink",
+          "count": 2
         },
         {
-          "category": "Music / Concerts",
+          "category": "Nature / Outdoors / Recreation",
           "count": 1
         },
         {
@@ -49462,25 +49522,36 @@
         }
       ],
       "images": {
-        "total": 69,
-        "with_image": 29,
+        "total": 99,
+        "with_image": 57,
         "by_source": [
           {
             "source": "Hate-Free Together",
             "total": 29,
             "with_image": 29
+          },
+          {
+            "source": "Visityolo Event",
+            "total": 30,
+            "with_image": 28
           }
         ]
       },
       "url_quality": {
-        "total_with_url": 69,
-        "total_events": 69,
-        "unique_urls": 69,
+        "total_with_url": 99,
+        "total_events": 99,
+        "unique_urls": 99,
         "generic_count": 0,
         "generic_domains": [],
         "http_count": 0,
         "http_domains": 0,
         "source_specificity": [
+          {
+            "source": "Visityolo Event",
+            "events": 30,
+            "unique_urls": 30,
+            "specificity_pct": 100
+          },
           {
             "source": "Hate-Free Together",
             "events": 29,
@@ -49488,13 +49559,13 @@
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Yolo County Board Game Gathering",
+            "source": "Meetup Mindful Embodied Spirituality",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100
           },
           {
-            "source": "Meetup Mindful Embodied Spirituality",
+            "source": "Meetup Yolo County Board Game Gathering",
             "events": 10,
             "unique_urls": 10,
             "specificity_pct": 100

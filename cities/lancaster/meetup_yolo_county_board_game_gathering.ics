@@ -25,38 +25,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event_317783493@meetup.com
-SEQUENCE:1
-DTSTAMP:20261231T035721Z
-DTSTART;TZID=America/Los_Angeles:20261230T170000
-DTEND;TZID=America/Los_Angeles:20261230T210000
-SUMMARY:Weekly Game Night at Blue Note
-DESCRIPTION:Yolo County Board Game Gathering\nUpdate 8/14/25:\n**We're sti
- ll active**\, but we primarily use Discord to chat and plan events. (See g
- roup description for invite link.)\n\nWe still meet every Wednesday for bo
- ard games at Blue Note Brewing Company. We'll have a handful of tables res
- erved near the back\; just look for the pile of board games.\n\nPeople usu
- ally start arriving around 5pm\, and games start whenever people are ready
- . Blue Note closes at 9pm\, and although we have a 5-10 minute grace perio
- d there\, you should be in the process of final scoring by 9\, or else pac
- k it up and play again another day.\n\nGame night is open to all ages! Blu
- e Note is a brewery\, not a bar\, so there's no restriction against minors
- . In addition to their crafted-in-house beer selection\, water and sodas a
- re available.\n\nYou're not required to buy anything in order to join us\,
-  but we do encourage you to support local businesses. Blue Note's chef tea
- m makes a mean pizza\, and there are other nearby downtown restaurants and
-  businesses.
-URL;VALUE=URI:https://www.meetup.com/yolo-county-board-game-gathering/even
- ts/317783493/
-STATUS:CONFIRMED
-CREATED:20261211T012454Z
-LAST-MODIFIED:20261211T012454Z
-CLASS:PUBLIC
-END:VEVENT
-BEGIN:VEVENT
 UID:event_317868144@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270106T170000
 DTEND;TZID=America/Los_Angeles:20270106T210000
 SUMMARY:Blood on the Clocktower at Blue Note
@@ -79,7 +50,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_317951366@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270113T170000
 DTEND;TZID=America/Los_Angeles:20270113T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -106,9 +77,9 @@ LAST-MODIFIED:20261225T012304Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
-UID:event_kwnqstykccbbc@meetup.com
+UID:event_318038813@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270120T170000
 DTEND;TZID=America/Los_Angeles:20270120T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -128,16 +99,16 @@ DESCRIPTION:Yolo County Board Game Gathering\nUpdate 8/14/25:\n**We're sti
  m makes a mean pizza\, and there are other nearby downtown restaurants and
   businesses.
 URL;VALUE=URI:https://www.meetup.com/yolo-county-board-game-gathering/even
- ts/kwnqstykccbbc/
+ ts/318038813/
 STATUS:CONFIRMED
-CREATED:20250814T213413Z
-LAST-MODIFIED:20250814T213413Z
+CREATED:20270101T013213Z
+LAST-MODIFIED:20270101T013213Z
 CLASS:PUBLIC
 END:VEVENT
 BEGIN:VEVENT
 UID:event_rwnqstykccbkc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270127T170000
 DTEND;TZID=America/Los_Angeles:20270127T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -166,7 +137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_mxnqstykcdbfb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270203T170000
 DTEND;TZID=America/Los_Angeles:20270203T210000
 SUMMARY:Blood on the Clocktower at Blue Note
@@ -189,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_vwnqstykcdbnb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270210T170000
 DTEND;TZID=America/Los_Angeles:20270210T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -218,7 +189,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_kwnqstykcdbwb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270217T170000
 DTEND;TZID=America/Los_Angeles:20270217T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -247,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_rwnqstykcdbgc@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270224T170000
 DTEND;TZID=America/Los_Angeles:20270224T210000
 SUMMARY:Weekly Game Night at Blue Note
@@ -276,7 +247,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:event_mxnqstykcfbfb@meetup.com
 SEQUENCE:1
-DTSTAMP:20261231T035721Z
+DTSTAMP:20270101T041038Z
 DTSTART;TZID=America/Los_Angeles:20270303T170000
 DTEND;TZID=America/Los_Angeles:20270303T210000
 SUMMARY:Blood on the Clocktower at Blue Note
@@ -294,6 +265,35 @@ URL;VALUE=URI:https://www.meetup.com/yolo-county-board-game-gathering/even
 STATUS:CONFIRMED
 CREATED:20250814T213807Z
 LAST-MODIFIED:20250814T213807Z
+CLASS:PUBLIC
+END:VEVENT
+BEGIN:VEVENT
+UID:event_vwnqstykcfbnb@meetup.com
+SEQUENCE:1
+DTSTAMP:20270101T041038Z
+DTSTART;TZID=America/Los_Angeles:20270310T170000
+DTEND;TZID=America/Los_Angeles:20270310T210000
+SUMMARY:Weekly Game Night at Blue Note
+DESCRIPTION:Yolo County Board Game Gathering\nUpdate 8/14/25:\n**We're sti
+ ll active**\, but we primarily use Discord to chat and plan events. (See g
+ roup description for invite link.)\n\nWe still meet every Wednesday for bo
+ ard games at Blue Note Brewing Company. We'll have a handful of tables res
+ erved near the back\; just look for the pile of board games.\n\nPeople usu
+ ally start arriving around 5pm\, and games start whenever people are ready
+ . Blue Note closes at 9pm\, and although we have a 5-10 minute grace perio
+ d there\, you should be in the process of final scoring by 9\, or else pac
+ k it up and play again another day.\n\nGame night is open to all ages! Blu
+ e Note is a brewery\, not a bar\, so there's no restriction against minors
+ . In addition to their crafted-in-house beer selection\, water and sodas a
+ re available.\n\nYou're not required to buy anything in order to join us\,
+  but we do encourage you to support local businesses. Blue Note's chef tea
+ m makes a mean pizza\, and there are other nearby downtown restaurants and
+  businesses.
+URL;VALUE=URI:https://www.meetup.com/yolo-county-board-game-gathering/even
+ ts/vwnqstykcfbnb/
+STATUS:CONFIRMED
+CREATED:20250814T213602Z
+LAST-MODIFIED:20250814T213602Z
 CLASS:PUBLIC
 END:VEVENT
 X-ORIGINAL-URL:https://www.meetup.com/yolo-county-board-game-gathering/eve
