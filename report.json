@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T04:10:49.626475",
+  "generated": "2027-01-02T03:46:23.807107",
   "cities": {
     "santarosa": {
       "feeds": {
@@ -35119,6 +35119,10 @@
             {
               "date": "2027-01-01",
               "count": 0
+            },
+            {
+              "date": "2027-01-02",
+              "count": 0
             }
           ]
         },
@@ -36314,6 +36318,10 @@
             },
             {
               "date": "2027-01-01",
+              "count": 29
+            },
+            {
+              "date": "2027-01-02",
               "count": 29
             }
           ]
@@ -37511,6 +37519,10 @@
             {
               "date": "2027-01-01",
               "count": 0
+            },
+            {
+              "date": "2027-01-02",
+              "count": 0
             }
           ]
         },
@@ -38706,6 +38718,10 @@
             },
             {
               "date": "2027-01-01",
+              "count": 10
+            },
+            {
+              "date": "2027-01-02",
               "count": 10
             }
           ]
@@ -39903,6 +39919,10 @@
             {
               "date": "2027-01-01",
               "count": 10
+            },
+            {
+              "date": "2027-01-02",
+              "count": 10
             }
           ]
         },
@@ -41098,6 +41118,10 @@
             },
             {
               "date": "2027-01-01",
+              "count": 10
+            },
+            {
+              "date": "2027-01-02",
               "count": 10
             }
           ]
@@ -42295,6 +42319,10 @@
             {
               "date": "2027-01-01",
               "count": 0
+            },
+            {
+              "date": "2027-01-02",
+              "count": 0
             }
           ]
         },
@@ -43490,6 +43518,10 @@
             },
             {
               "date": "2027-01-01",
+              "count": 0
+            },
+            {
+              "date": "2027-01-02",
               "count": 0
             }
           ]
@@ -44687,6 +44719,10 @@
             {
               "date": "2027-01-01",
               "count": 10
+            },
+            {
+              "date": "2027-01-02",
+              "count": 10
             }
           ]
         },
@@ -45882,6 +45918,10 @@
             },
             {
               "date": "2027-01-01",
+              "count": 0
+            },
+            {
+              "date": "2027-01-02",
               "count": 0
             }
           ]
@@ -47079,6 +47119,10 @@
             {
               "date": "2027-01-01",
               "count": 0
+            },
+            {
+              "date": "2027-01-02",
+              "count": 0
             }
           ]
         },
@@ -48275,6 +48319,10 @@
             {
               "date": "2027-01-01",
               "count": 0
+            },
+            {
+              "date": "2027-01-02",
+              "count": 10
             }
           ]
         },
@@ -49471,6 +49519,10 @@
             {
               "date": "2027-01-01",
               "count": 30
+            },
+            {
+              "date": "2027-01-02",
+              "count": 30
             }
           ]
         }
@@ -49478,7 +49530,7 @@
       "categories": [
         {
           "category": "Arts / Culture",
-          "count": 23
+          "count": 24
         },
         {
           "category": "Community / Social",
@@ -49486,15 +49538,19 @@
         },
         {
           "category": "Education / Workshops",
-          "count": 20
+          "count": 19
+        },
+        {
+          "category": "Government / Civic",
+          "count": 10
         },
         {
           "category": "Health / Wellness",
           "count": 9
         },
         {
-          "category": "Government / Civic",
-          "count": 9
+          "category": "Food / Drink",
+          "count": 5
         },
         {
           "category": "History / Heritage",
@@ -49502,14 +49558,14 @@
         },
         {
           "category": "Music / Concerts",
-          "count": 4
+          "count": 3
         },
         {
           "category": "Religion / Spirituality",
           "count": 3
         },
         {
-          "category": "Food / Drink",
+          "category": "Dance / Performance",
           "count": 2
         },
         {
@@ -49522,8 +49578,8 @@
         }
       ],
       "images": {
-        "total": 99,
-        "with_image": 57,
+        "total": 104,
+        "with_image": 63,
         "by_source": [
           {
             "source": "Hate-Free Together",
@@ -49532,30 +49588,40 @@
           },
           {
             "source": "Visityolo Event",
-            "total": 30,
-            "with_image": 28
+            "total": 25,
+            "with_image": 24
+          },
+          {
+            "source": "Visit Davis, Visityolo Event",
+            "total": 5,
+            "with_image": 5
+          },
+          {
+            "source": "Visit Davis",
+            "total": 5,
+            "with_image": 5
           }
         ]
       },
       "url_quality": {
-        "total_with_url": 99,
-        "total_events": 99,
-        "unique_urls": 99,
+        "total_with_url": 104,
+        "total_events": 104,
+        "unique_urls": 104,
         "generic_count": 0,
         "generic_domains": [],
         "http_count": 0,
         "http_domains": 0,
         "source_specificity": [
           {
-            "source": "Visityolo Event",
-            "events": 30,
-            "unique_urls": 30,
-            "specificity_pct": 100
-          },
-          {
             "source": "Hate-Free Together",
             "events": 29,
             "unique_urls": 29,
+            "specificity_pct": 100
+          },
+          {
+            "source": "Visityolo Event",
+            "events": 25,
+            "unique_urls": 25,
             "specificity_pct": 100
           },
           {
@@ -49580,6 +49646,18 @@
             "source": "Meetup Intercultural Mosaics",
             "events": 10,
             "unique_urls": 10,
+            "specificity_pct": 100
+          },
+          {
+            "source": "Visit Davis, Visityolo Event",
+            "events": 5,
+            "unique_urls": 5,
+            "specificity_pct": 100
+          },
+          {
+            "source": "Visit Davis",
+            "events": 5,
+            "unique_urls": 5,
             "specificity_pct": 100
           }
         ]

@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Visit Davis - ECPv6.18.7//NONSGML v1.0//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Visit Davis
+X-ORIGINAL-URL:https://visitdavis.org
+X-WR-CALDESC:Events for Visit Davis
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-Robots-Tag:noindex
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:20260308T100000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:20261101T090000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:20270314T100000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:20271107T090000
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:20280312T100000
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:20281105T090000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270102T080000
+DTEND;TZID=America/Los_Angeles:20270102T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002944-1798876800-1798894800@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2027-01-02/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270108T100000
+DTEND;TZID=America/Los_Angeles:20270108T114500
+DTSTAMP:20261231T173016Z
+CREATED:20261204T173030Z
+LAST-MODIFIED:20261231T173016Z
+UID:10003120-1799402400-1799408700@visitdavis.org
+SUMMARY:Healing Arts 6-Session Workshop
+DESCRIPTION:Healing Arts 6-Session Workshop in Davis \nFridays\, 10-11:45 AM | Jan. 8\, 15\, 22\, 29 & Feb. 5\, 12 \n$25 Members\, $35 Non-Members (all materials included) \n  \nThe Pence’s 6-session Healing Arts workshop uses art as a healing language for those experiencing grief from the loss of a loved one. Through the process of art making\, participants will have opportunities for discussion\, education\, and connecting with peers in a safe and supportive space in the Pence Learning Center under the guidance of facilitator Lyndsey Rocca.  \n  \nRegistration is required in advance through our website\, and space is limited to the first 8 participants who register. Participants must be 18 or older\, and no art experience is necessary. This program is generously sponsored by Bob & Joanne Andresen. \n  \nRegister here (REQUIRED): https://pencegallery.org/education/programs/workshops-and-classes/ \n  \n[Please note that when registering for this program\, you are signing up for all 6 sessions. If you are unable to attend one or more of the sessions\, please let us know in advance.] \n  \nAny questions? Email pencegallery@gmail.com.
+URL:https://visitdavis.org/event/healing-arts-6-session-workshop/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Healing_Arts-copy-24-nd7w6y.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270108T180000
+DTEND;TZID=America/Los_Angeles:20270108T210000
+DTSTAMP:20261231T173019Z
+CREATED:20261221T190027Z
+LAST-MODIFIED:20261231T173019Z
+UID:10003123-1799431200-1799442000@visitdavis.org
+SUMMARY:2nd Friday ArtAbout at the Pence Gallery
+DESCRIPTION:Join us at the Pence Gallery in Davis for our 2nd Friday ArtAbout reception on January 8th\, 6-9 PM. Enjoy browsing multiple exhibits\, complimentary wine\, and a fun art-themed scavenger hunt. Free admission! \n  \nDayton Claudio: Abstraction Meets Tactile Reality | Dec. 11 – Feb. 3 \nClaudio creates three-dimensional\, clay-formed canvases that bridge the liminal space between nature and abstraction. He translates the expressive brushwork of the historic Bay Area Figurative Movement into deep surface relief. \n  \nMatthew Stansell: Self-Reflections | Jan. 8 – Feb. 28 \nStansell examines the complex relationship between mobile technology and modern social connection\, exploring how digital screens and illuminated urban environments offer an escape while creating a paradox of intimacy and isolation. \n  \nJoe Strickland & Stephanie Thwaites: Composing Nature | Jan. 8 – Feb. 28 \nStrickland and Thwaites draw upon their love of nature and experimentation to compose striking\, geometrically stylized landscapes. View a lyrical dance between nature and architecture\, a unique balance between organic shapes and bold geometric forms. \n  \nEunyoung Park: Places Lingering in Memory | Jan. 8 – Feb. 28 \nFeatured on the stairway\, Park’s watercolors reflect her approach of Lyrical Realism—transforming lived experiences and memories into visual poetry. Each painting reflects a place encountered and remembered from her travels. \n  \nScavenger Hunt: During our reception\, complete all of the clues by exploring our exhibits for the chance to win a special prize. \n  \n— \n  \nVisit the Pence and other venues in Downtown Davis for the 2nd Friday ArtAbout art walk. We will have printed ArtAbout guides available that week. Follow the ArtAbout’s Facebook page for more information: https://www.facebook.com/davisartabout. \n  \nImages: \nDayton Claudio\, “Slate #6 Muir Woods” \nMatthew Stansell\, “Selfie in Pink” \nJoe Strickland\, “Pescadero” \nEunyoung Park\, “Japan\, Kyoto”
+URL:https://visitdavis.org/event/2nd-friday-artabout-at-the-pence-gallery-21/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Jan-8-Reception-Banner-RpJJDz.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270108T193000
+DTEND;TZID=America/Los_Angeles:20270131T220000
+DTSTAMP:20261231T173023Z
+CREATED:20261102T180053Z
+LAST-MODIFIED:20261231T173023Z
+UID:10003101-1799436600-1801432800@visitdavis.org
+SUMMARY:Davis Musical Theatre Presents West Side Story
+DESCRIPTION:Davis Musical Theatre Presents West Side Story \nShakespeare’s Romeo and Juliet is transported to the streets of New York City\, where two rival gangs—the Jets and the Sharks—are locked in a bitter struggle for territory and belonging. When Tony\, a former Jet\, and Maria\, the sister of the Sharks’ leader\, fall in love\, their relationship challenges the hatred dividing their communities. \nFeaturing a celebrated score by Leonard Bernstein and Stephen Sondheim\, West Side Story is a powerful and heartbreaking exploration of love\, prejudice\, violence\, and the devastating cost of division. \n*West Side Story contains mature themes and racial content*
+URL:https://visitdavis.org/event/davis-musical-theatre-presents-west-side-story/
+LOCATION:Davis Musical Theatre Company (DMTC)\, The Jean Henderson Performing Arts Center\, 607 Pena Drive\, Davis
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/West-side-story-G7wqfW.jpg
+ORGANIZER;CN="Davis Musical Theatre Company (DMTC)":MAILTO:info@dmtc.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270109T080000
+DTEND;TZID=America/Los_Angeles:20270109T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002945-1799481600-1799499600@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2027-01-09/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270116T080000
+DTEND;TZID=America/Los_Angeles:20270116T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002946-1800086400-1800104400@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2027-01-16/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270116T140000
+DTEND;TZID=America/Los_Angeles:20270116T153000
+DTSTAMP:20261231T173013Z
+CREATED:20261204T173033Z
+LAST-MODIFIED:20261231T173013Z
+UID:10003121-1800108000-1800113400@visitdavis.org
+SUMMARY:Artist Talk with Dayton Claudio
+DESCRIPTION:Artist Talk with Dayton Claudio at Pence Gallery in Davis \nSaturday\, January 16\, 2-3:30 PM (Free) \n  \nDayton Claudio is a California artist creating three-dimensional\, clay-formed canvases that bridge the liminal space between nature and abstraction. Influenced by his mentors James Turrell and John McCracken\, Claudio translates the expressive brushwork of the historic Bay Area Figurative Movement into deep surface relief. By working with the primordial qualities of wet clay\, his textured panels freeze human gesture and actively interact with real-world light and space. \n  \nJoin Dayton Claudio on January 16th as he delves into his process of creating new work\, from conception of his idea\, his use of new materials\, into his finished pieces. His exhibit\, Abstraction Meets Tactile Reality\, is on display from December 11\, 2026 – February 3\, 2027.
+URL:https://visitdavis.org/event/artist-talk-with-dayton-claudio/
+LOCATION:Pence Gallery\, 212 D Street\, Davis\, CA 95616
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Dayton-Claudio-portrait-in-studio-copy-QOv4YK.jpg
+ORGANIZER;CN="Pence Gallery":MAILTO:pencesocialmedia@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270116T140000
+DTEND;TZID=America/Los_Angeles:20270207T160000
+DTSTAMP:20261231T173025Z
+CREATED:20261109T180050Z
+LAST-MODIFIED:20261231T173025Z
+UID:10003103-1800108000-1802016000@visitdavis.org
+SUMMARY:Davis Musical Theatre Presents Legally Blonde Jr
+DESCRIPTION:Davis Musical Theatre Presents: Legally Blonde \nElle Woods seems to have everything—but when her boyfriend\, Warner\, ends their relationship because he wants someone more “serious\,” Elle becomes determined to prove that she belongs in his future. She follows Warner to Harvard Law School\, where she faces skepticism\, snobbery\, and classmates who underestimate her at every turn. \nWith help from teaching assistant Emmett Forrest\, hairstylist Paulette\, and her loyal Delta Nu sisters\, Elle discovers that intelligence and individuality are not mutually exclusive. As she gains confidence and takes on a high-profile legal case\, Elle begins to recognize her own talents and build a future defined by her ambitions rather than someone else’s expectations. \nFeaturing memorable songs\, dynamic dances\, and plenty of humor\, Legally Blonde The Musical JR. is an energetic and heartwarming story about self-confidence\, determination\, friendship\, and refusing to let stereotypes determine your worth. \nRecommended for ages 11 and up.
+URL:https://visitdavis.org/event/davis-musical-theatre-presents-legally-blonde-jr/
+LOCATION:Davis Musical Theatre Company (DMTC)\, The Jean Henderson Performing Arts Center\, 607 Pena Drive\, Davis
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Legally-Blonde-1-UPtlYD.jpg
+ORGANIZER;CN="Davis Musical Theatre Company (DMTC)":MAILTO:info@dmtc.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270123T080000
+DTEND;TZID=America/Los_Angeles:20270123T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002947-1800691200-1800709200@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2027-01-23/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=America/Los_Angeles:20270130T080000
+DTEND;TZID=America/Los_Angeles:20270130T130000
+DTSTAMP:20260624T184342Z
+CREATED:20260103T234411Z
+LAST-MODIFIED:20260624T184342Z
+UID:10002948-1801296000-1801314000@visitdavis.org
+SUMMARY:Davis Farmers Market
+DESCRIPTION:Year-round at Central Park in downtown Davis\, thousands gather each week to shop for what is grown\, raised\, and made locally at our markets. We are dedicated to bringing farmers right to your table\, so we stay open rain or shine. \nWalk rows of stalls lined with an array of fruits and vegetables\, including certified organic produce\, choice meats\, chicken\, seafood\, wine\, local eggs and honey. Choose from a variety of fresh-baked goods\, plants\, flowers and gifts. Enjoy a picnic from one of our many food stands\, made from market ingredients.
+URL:https://visitdavis.org/event/davis-farmers-market-88/2027-01-30/
+LOCATION:Central Park\, 301 C Street\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://visitdavis.org/wp-content/uploads/Small_CapayCarrots-002-GYF3qf.tmp_.jpg
+END:VEVENT
+END:VCALENDAR

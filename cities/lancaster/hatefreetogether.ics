@@ -15,23 +15,9 @@ BEGIN:STANDARD
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 TZNAME:UTC
-DTSTART:20250101T000000
+DTSTART:20260101T000000
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20270102
-DTSTAMP:20261028T194137Z
-CREATED:20261028T194137Z
-LAST-MODIFIED:20261028T194137Z
-UID:10000909-1798243200-1798847999@hatefreetogether.org
-SUMMARY:Kwanzaa
-DESCRIPTION:Kwanzaa is a cultural celebration honoring African heritage\, community\, family\, and shared values. Observed by many African American families and others throughout the African diaspora\, it centers on seven principles\, including unity\, collective responsibility\, creativity\, and faith. The celebration recognizes the richness of African cultures and the importance of strengthening community bonds. \nLearn more at the Smithsonian National Museum of African American History and Culture.
-URL:https://hatefreetogether.org/event/kwanzaa-2/
-LOCATION:CA
-CATEGORIES:Season of Connection
-ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Kwanzaa.png
-END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270201
@@ -44,19 +30,6 @@ DESCRIPTION:Muslim American Heritage Month recognizes the history\, culture\, an
 URL:https://hatefreetogether.org/event/muslim-american-heritage-month/
 LOCATION:CA
 ATTACH;FMTTYPE=image/png:https://hatefreetogether.org/wp-content/uploads/Untitled-design-4.png
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=UTC:20270101T133000
-DTEND;TZID=UTC:20270101T143000
-DTSTAMP:20261022T230935Z
-CREATED:20261022T195355Z
-LAST-MODIFIED:20261022T230935Z
-UID:10000757-1798810200-1798813800@hatefreetogether.org
-SUMMARY:Yolo County Library: English Conversation Group
-DESCRIPTION:Practice speaking English with other learners in a relaxed and comfortable environment\, led by a native speaker. No registration is required\, and drop-in participants are always welcome. Location is the Arthur F. Turner Community Library in West Sacramento on Friday’s at 1:30 pm. For adults that are 18+ years old.
-URL:https://hatefreetogether.org/event/yolo-county-library-english-conversation-group-2/2027-01-01/
-LOCATION:Arthur F Turner Community Library\, 1212 Merkley Avenue\, West Sacramento\, CA\, 95691\, United States
-ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/Arthur-F-Turner-Library.jpg
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270104
@@ -408,5 +381,31 @@ DESCRIPTION:Developmental Disabilities Awareness Month recognizes individuals wi
 URL:https://hatefreetogether.org/event/developmental-disabilities-awareness-month/
 LOCATION:CA
 ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/developmental-disability1-scaled-1.jpeg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270401
+DTSTAMP:20261202T184011Z
+CREATED:20261202T184011Z
+LAST-MODIFIED:20261202T184011Z
+UID:10000924-1803859200-1806537599@hatefreetogether.org
+SUMMARY:Irish American Heritage Month
+DESCRIPTION:Irish American Heritage Month recognizes the history\, culture\, and contributions of Irish Americans. It is an opportunity to learn about their cultural traditions and immigration history and recognize their influence on American society. \nLearn more at the U.S. Census Bureau.
+URL:https://hatefreetogether.org/event/irish-american-heritage-month/
+LOCATION:CA
+ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/GettyImages-2197836811-600x338-1.jpg
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=UTC:20270304T183000
+DTEND;TZID=UTC:20270304T200000
+DTSTAMP:20260424T172314Z
+CREATED:20260424T172126Z
+LAST-MODIFIED:20260424T172314Z
+UID:10000683-1804185000-1804190400@hatefreetogether.org
+SUMMARY:DJUSD Board Meetings
+DESCRIPTION:DJUSD Board meetings offer insight on how the school district remains responsive to the community’s values\, beliefs\, and priorities. The Board meetings occur on every first and third Thursday\, in the City of Davis Community Chambers. 23 Russell Boulevard. Public session starts at 6:30 PM.  Meetings are cablecast live on Channel 17 (Comcast) or streamed on the DJUSD-TV website. \n  \nThe Davis Joint Unified School District’s Board of Education is comprised of five community members\, responsible for setting district policy\, approving the budget\, and hiring the superintendent for schools in Davis\, California. The agendas for the meetings are posted at least 72 hours in advance. \n  \nFor more information on special meetings\, agendas\, public comment\, and more\, visit the DJUSD Board site.
+URL:https://hatefreetogether.org/event/djusd-board-meetings/2027-03-04/
+LOCATION:City Hall Community Chambers\, 23 Russell Blvd\, Davis\, CA\, 95616\, United States
+ATTACH;FMTTYPE=image/jpeg:https://hatefreetogether.org/wp-content/uploads/499036487_1275464707915844_5079899038399820181_n.jpg
 END:VEVENT
 END:VCALENDAR
